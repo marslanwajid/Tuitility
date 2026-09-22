@@ -453,6 +453,10 @@ export const CALCULATOR_REGISTRY: Record<string, React.ComponentType<any>> = {
     () => import('./utility/ExifDataRemover'),
     { ssr: false }
   ),
+  '/utility-tools/json-formatter-validator': dynamic(
+    () => import('./utility/JsonFormatterValidator'),
+    { ssr: false }
+  ),
 };
 
 export default CALCULATOR_REGISTRY;

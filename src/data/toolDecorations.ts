@@ -930,4 +930,17 @@ const EXACT_TOOL_DECORATIONS: Record<string, ToolDecoration> = {
     visualization: 'Before/After Metadata Table',
     precision: 'N/A',
   },
+  '/utility-tools/json-formatter-validator': {
+    symbols: [
+      { text: '{ }', className: 'text-4xl font-extrabold rotate-12 animate-float-delayed' },
+      { text: '[ ]', className: 'text-5xl font-black -rotate-12 animate-float' },
+      { text: '"key":', className: 'text-3xl font-bold rotate-45 animate-float' },
+      { text: ': true', className: 'text-3xl font-black -rotate-45 animate-float-delayed' },
+      { text: 'null', className: 'text-4xl font-extrabold rotate-12' },
+      { text: 'JSON', className: 'text-4xl font-black' },
+    ],
+    method: 'RFC 8259 Parser & AST Validation',
+    visualization: 'Interactive Tree & Split-Pane Editor',
+    precision: 'Lossless Syntax Parsing & Path Query',
+  },
 };

@@ -565,6 +565,13 @@ export const allTools = [
     icon: "fab fa-markdown",
   },
   {
+    name: "JSON Formatter & Validator",
+    desc: "Pretty-print, validate, minify, repair, and inspect JSON with an interactive tree viewer, TypeScript generator, and real-time syntax linting",
+    url: "/utility-tools/json-formatter-validator",
+    category: "Utility",
+    icon: "fas fa-code",
+  },
+  {
     name: "English to IPA",
     desc: "Convert text to phonetic notation",
     url: "/utility-tools/english-to-ipa-translator",

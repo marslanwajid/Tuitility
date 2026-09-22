@@ -57,6 +57,23 @@ interface FormulaConfig {
 }
 
 const FORMULAS_BY_PATH: Record<string, FormulaConfig[]> = {
+  '/utility-tools/json-formatter-validator': [
+    {
+      title: 'RFC 8259 JSON Grammar Production (Grammar Rules)',
+      latex: '\\text{JSON} \\to \\text{Object} \\mid \\text{Array} \\mid \\text{String} \\mid \\text{Number} \\mid \\text{true} \\mid \\text{false} \\mid \\text{null}',
+      explanation: 'Under RFC 8259 and ECMA-404, valid JSON consists of hierarchical collections of name/value pairs (objects) or ordered lists of values (arrays) terminating in primitive values.'
+    },
+    {
+      title: 'Formal Object Grammar Specification',
+      latex: '\\text{Object} \\to \\{\\; [\\text{String} : \\text{Value} \\; (,\\; \\text{String} : \\text{Value})^* ] \\;\\}',
+      explanation: 'Keys must be enclosed in double quotes. A colon separates each key from its corresponding value, and elements are separated strictly by commas without trailing commas.'
+    },
+    {
+      title: 'Payload Minification & Compression Ratio',
+      latex: '\\text{Compression Ratio (\\%)} = \\left(1 - \\frac{\\text{Minified Bytes}}{\\text{Formatted Bytes}}\\right) \\times 100',
+      explanation: 'Removing extraneous whitespace, newlines, and indentation lowers HTTP payload size, cutting bandwidth consumption and network transfer latency.'
+    }
+  ],
   '/math/calculators/fraction-calculator': [
     {
       title: 'Addition of Fractions',
