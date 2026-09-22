@@ -35,7 +35,7 @@ const PRESETS: Record<string, PresetProfile> = {
   'twitter': { label: 'Twitter / X', options: { format: 'mp4', codec: 'h264', crf: 28, preset: 'medium', resolution: '720p', fps: 30, audioMode: 'reencode', audioBitrate: '64k', trimStart: 0, trimEnd: 0 } },
   'instagram': { label: 'Instagram', options: { format: 'mp4', codec: 'h264', crf: 26, preset: 'medium', resolution: '1080p', fps: 30, audioMode: 'reencode', audioBitrate: '128k', trimStart: 0, trimEnd: 0 } },
   'discord': { label: 'Discord', options: { format: 'mp4', codec: 'h264', crf: 28, preset: 'medium', resolution: '720p', fps: 30, audioMode: 'reencode', audioBitrate: '96k', trimStart: 0, trimEnd: 0 } },
-  'webm-web': { label: 'WebM Video', options: { format: 'webm', codec: 'vp9', crf: 30, preset: 'medium', resolution: '720p', fps: 30, audioMode: 'reencode', audioBitrate: '128k', trimStart: 0, trimEnd: 0 } },
+  'webm-web': { label: 'WebM Video', options: { format: 'webm', codec: 'vp9', crf: 30, preset: 'ultrafast', resolution: '720p', fps: 30, audioMode: 'reencode', audioBitrate: '128k', trimStart: 0, trimEnd: 0 } },
   'high-quality': { label: 'High Quality', options: { format: 'mp4', codec: 'h264', crf: 18, preset: 'slow', resolution: 'source', fps: 'source', audioMode: 'keep', audioBitrate: '192k', trimStart: 0, trimEnd: 0 } },
   'small-file': { label: 'Small File', options: { format: 'mp4', codec: 'h265', crf: 32, preset: 'medium', resolution: '480p', fps: 24, audioMode: 'reencode', audioBitrate: '64k', trimStart: 0, trimEnd: 0 } },
   'custom': { label: 'Custom', options: { format: 'mp4', codec: 'h264', crf: 23, preset: 'medium', resolution: '1080p', fps: 30, audioMode: 'reencode', audioBitrate: '128k', trimStart: 0, trimEnd: 0 } },
@@ -186,6 +186,7 @@ export default function VideoCompressor() {
   const [file, setFile] = useState<File | null>(null);
   const [fileUrl, setFileUrl] = useState('');
   const [fileDuration, setFileDuration] = useState(0);
+  const [fileDimensions, setFileDimensions] = useState<{ width: number; height: number }>({ width: 1920, height: 1080 });
   const [fileName, setFileName] = useState('');
   const [presetId, setPresetId] = useState('youtube');
   const [opts, setOpts] = useState<CompressOptions>(PRESETS['youtube'].options);
@@ -241,7 +242,10 @@ export default function VideoCompressor() {
   }, [ffmpeg, status]);
 
   const handleFile = (f: File) => {
-    if (!f.type.startsWith('video/') && !f.name.match(/\.(mp4|webm|mov|mkv|avi|flv|m4v)$/i)) {
+    if (!f) return;
+    const fileType = f.type || '';
+    const fileName = f.name || '';
+    if (!fileType.startsWith('video/') && !fileName.match(/\.(mp4|webm|mov|mkv|avi|flv|m4v)$/i)) {
       setError('Please select a valid video file (MP4, WebM, MOV, MKV, AVI).');
       return;
     }
@@ -260,6 +264,7 @@ export default function VideoCompressor() {
     video.preload = 'metadata';
     video.onloadedmetadata = () => {
       setFileDuration(video.duration || 0);
+      setFileDimensions({ width: video.videoWidth || 1920, height: video.videoHeight || 1080 });
       URL.revokeObjectURL(video.src);
     };
     video.src = url;
@@ -300,54 +305,87 @@ export default function VideoCompressor() {
     }
   };
 
-  // Live estimated file size calculation
-  const estimatedOutput = useMemo(() => {
-    if (!file || fileDuration <= 0) return { size: 0, percentChange: 0 };
+  // Accurate Rate Control & Estimated Size Calculation
+  const calculateBitrateAndEstimate = useCallback(() => {
+    if (!file || fileDuration <= 0) {
+      return { targetVideoBps: 0, targetAudioBps: 0, estTotalBytes: 0, percentChange: 0 };
+    }
 
     const effectiveDuration = (opts.trimEnd > opts.trimStart && opts.trimEnd <= fileDuration)
       ? (opts.trimEnd - opts.trimStart)
       : (fileDuration > opts.trimStart ? fileDuration - opts.trimStart : fileDuration);
 
-    if (effectiveDuration <= 0) return { size: file.size, percentChange: 0 };
+    if (effectiveDuration <= 0) {
+      return { targetVideoBps: 0, targetAudioBps: 0, estTotalBytes: file.size, percentChange: 0 };
+    }
 
-    const totalBps = (file.size * 8) / fileDuration;
+    // Source total bitrate in bits per second
+    const srcTotalBps = (file.size * 8) / fileDuration;
     const srcAudioBps = 128000;
-    const srcVideoBps = Math.max(100000, totalBps - srcAudioBps);
+    const srcVideoBps = Math.max(100000, srcTotalBps - srcAudioBps);
 
+    // Resolution factor
     let resFactor = 1.0;
-    if (opts.resolution === '480p') resFactor = 0.25;
-    else if (opts.resolution === '720p') resFactor = 0.45;
-    else if (opts.resolution === '1080p') resFactor = 0.75;
-    else if (opts.resolution === '4k') resFactor = 1.0;
+    const srcPixels = fileDimensions.width * fileDimensions.height || 1920 * 1080;
+    if (opts.resolution === '480p') {
+      resFactor = Math.min(1.0, (854 * 480) / srcPixels);
+    } else if (opts.resolution === '720p') {
+      resFactor = Math.min(1.0, (1280 * 720) / srcPixels);
+    } else if (opts.resolution === '1080p') {
+      resFactor = Math.min(1.0, (1920 * 1080) / srcPixels);
+    } else if (opts.resolution === '4k') {
+      resFactor = 1.0;
+    }
 
+    // CRF quality factor
     let crfFactor = 1.0;
     if (opts.codec === 'h264') {
       crfFactor = Math.pow(2, (23 - opts.crf) / 6.0);
     } else if (opts.codec === 'h265') {
-      crfFactor = Math.pow(2, (28 - opts.crf) / 6.0) * 0.7;
+      crfFactor = Math.pow(2, (28 - opts.crf) / 6.0) * 0.75;
     } else if (opts.codec === 'vp9') {
       crfFactor = Math.pow(2, (30 - opts.crf) / 7.0) * 0.8;
     }
 
+    // Speed preset multiplier
+    let presetFactor = 1.0;
+    if (opts.preset === 'ultrafast') presetFactor = 1.2;
+    else if (opts.preset === 'slow') presetFactor = 0.85;
+
+    // FPS factor
     let fpsFactor = 1.0;
     if (opts.fps !== 'source') {
-      fpsFactor = Number(opts.fps) / 30;
+      fpsFactor = Math.min(1.5, Number(opts.fps) / 30);
     }
 
-    const estVideoBps = Math.max(80000, Math.min(srcVideoBps * resFactor * crfFactor * fpsFactor, 40000000));
+    let targetVideoBps = srcVideoBps * resFactor * crfFactor * fpsFactor * presetFactor;
 
-    let estAudioBps = srcAudioBps;
+    // Rate Control Guard: If compressing (CRF >= 20), prevent output video from expanding larger than input
+    if (opts.crf >= 20 && opts.resolution === 'source') {
+      targetVideoBps = Math.min(targetVideoBps, srcVideoBps * 0.85);
+    } else if (opts.crf >= 20) {
+      targetVideoBps = Math.min(targetVideoBps, srcVideoBps * 0.95);
+    }
+
+    targetVideoBps = Math.max(80000, Math.min(targetVideoBps, 30000000));
+
+    let targetAudioBps = srcAudioBps;
     if (opts.audioMode === 'remove') {
-      estAudioBps = 0;
+      targetAudioBps = 0;
     } else if (opts.audioMode === 'reencode' || opts.format === 'webm') {
-      estAudioBps = (parseInt(opts.audioBitrate) || 128) * 1000;
+      targetAudioBps = (parseInt(opts.audioBitrate) || 128) * 1000;
     }
 
-    const estTotalBytes = Math.max(1024, Math.round((effectiveDuration * (estVideoBps + estAudioBps)) / 8));
+    const estTotalBytes = Math.max(1024, Math.round((effectiveDuration * (targetVideoBps + targetAudioBps)) / 8));
     const percentChange = Math.round(((estTotalBytes - file.size) / file.size) * 100);
 
+    return { targetVideoBps, targetAudioBps, estTotalBytes, percentChange };
+  }, [file, fileDuration, fileDimensions, opts]);
+
+  const estimatedOutput = useMemo(() => {
+    const { estTotalBytes, percentChange } = calculateBitrateAndEstimate();
     return { size: estTotalBytes, percentChange };
-  }, [file, fileDuration, opts]);
+  }, [calculateBitrateAndEstimate]);
 
   const compress = async () => {
     if (!file || status !== 'ready') return;
@@ -377,6 +415,11 @@ export default function VideoCompressor() {
         args.push('-ss', String(opts.trimStart));
       }
 
+      // Bitrate rate-control capping to enforce actual compression
+      const { targetVideoBps } = calculateBitrateAndEstimate();
+      const maxRate = Math.round(targetVideoBps > 0 ? targetVideoBps : 2000000);
+      const bufSize = Math.round(maxRate * 1.5);
+
       // Video Codec & Quality
       const codec = CODEC_MAP[opts.codec];
       args.push('-c:v', codec.lib);
@@ -384,14 +427,19 @@ export default function VideoCompressor() {
       if (opts.codec === 'h264' || opts.codec === 'h265') {
         args.push('-crf', String(opts.crf));
         args.push('-preset', opts.preset);
+        args.push('-maxrate', `${maxRate}`);
+        args.push('-bufsize', `${bufSize}`);
         args.push('-pix_fmt', 'yuv420p');
         if (opts.codec === 'h265') {
           args.push('-tag:v', 'hvc1');
         }
       } else if (opts.codec === 'vp9') {
         args.push('-crf', String(opts.crf));
-        args.push('-b:v', '0'); // Required for VP9 Constant Quality / CRF mode
-        args.push('-cpu-used', opts.preset === 'ultrafast' ? '5' : opts.preset === 'slow' ? '1' : '3');
+        args.push('-b:v', `${maxRate}`);
+        args.push('-maxrate', `${maxRate}`);
+        args.push('-bufsize', `${bufSize}`);
+        args.push('-deadline', 'realtime');
+        args.push('-cpu-used', opts.preset === 'ultrafast' ? '8' : opts.preset === 'slow' ? '2' : '5');
       }
 
       // Resolution scaling
@@ -473,6 +521,7 @@ export default function VideoCompressor() {
     setFileUrl('');
     setOriginalUrl('');
     setFileDuration(0);
+    setFileDimensions({ width: 1920, height: 1080 });
     setFileName('');
     setResultUrl('');
     setResultSize(0);
@@ -560,7 +609,7 @@ export default function VideoCompressor() {
               </svg>
               <div className="min-w-0">
                 <p className="text-sm font-semibold text-slate-800 truncate">{fileName}</p>
-                <p className="text-xs text-slate-400">{fmtBytes(file.size)} &middot; {fmtDuration(fileDuration)}</p>
+                <p className="text-xs text-slate-400">{fmtBytes(file.size)} &middot; {fmtDuration(fileDuration)} &middot; {fileDimensions.width}x{fileDimensions.height}</p>
               </div>
             </div>
             <button type="button" onClick={handleClear} className="text-xs text-slate-400 hover:text-slate-600 underline">Remove</button>
@@ -738,12 +787,16 @@ export default function VideoCompressor() {
               <span className="text-[10px] text-slate-400 font-extrabold uppercase tracking-wider block mb-2">Conversion Complete</span>
               <div className="flex items-center justify-center gap-4 text-base">
                 <span className="text-white/60">{fmtBytes(file!.size)}</span>
-                <svg className="w-5 h-5 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className={`w-5 h-5 ${resultSize <= file!.size ? 'text-green-400' : 'text-amber-400'}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
-                <span className="text-green-400 font-extrabold text-lg">{fmtBytes(resultSize)}</span>
-                <span className="text-white/40 text-xs">
-                  ({resultSize <= file!.size ? `${Math.round((1 - resultSize / file!.size) * 100)}% smaller` : `${Math.round((resultSize / file!.size - 1) * 100)}% larger`})
+                <span className={`font-extrabold text-lg ${resultSize <= file!.size ? 'text-green-400' : 'text-amber-400'}`}>
+                  {fmtBytes(resultSize)}
+                </span>
+                <span className={`text-xs px-2.5 py-0.5 rounded-full font-semibold ${resultSize <= file!.size ? 'bg-green-500/20 text-green-400' : 'bg-amber-500/20 text-amber-300'}`}>
+                  {resultSize <= file!.size 
+                    ? `${Math.round((1 - resultSize / file!.size) * 100)}% smaller` 
+                    : `${Math.round((resultSize / file!.size - 1) * 100)}% larger`}
                 </span>
               </div>
             </div>
