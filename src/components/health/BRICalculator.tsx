@@ -13,7 +13,6 @@ interface HealthRisk {
   risk: string;
   level: string;
   factors: string[];
-  score: number;
 }
 
 interface Recommendation {
@@ -46,13 +45,17 @@ const BMI_CATEGORIES = [
   { name: 'Obese', color: '#e74c3c' },
 ];
 
+// Fifths of 32,995 US adults in Zhang et al., JAMA Network Open 2024. These are
+// population groups, not clinical cut-offs. The study found a U-shaped link with mortality.
 const RISK_CATEGORIES = [
-  { key: 'veryLow', label: 'Very Low', range: '0 \u2013 < 1', color: 'text-emerald-400', bg: 'bg-emerald-500', prob: 'Lowest' },
-  { key: 'low', label: 'Low', range: '1 \u2013 < 2', color: 'text-lime-400', bg: 'bg-lime-500', prob: 'Low' },
-  { key: 'moderate', label: 'Moderate', range: '2 \u2013 < 3', color: 'text-amber-400', bg: 'bg-amber-500', prob: 'Moderate' },
-  { key: 'high', label: 'High', range: '3 \u2013 < 4', color: 'text-orange-400', bg: 'bg-orange-500', prob: 'High' },
-  { key: 'veryHigh', label: 'Very High', range: '4+', color: 'text-red-400', bg: 'bg-red-500', prob: 'Highest' },
+  { key: 'q1', label: 'Lowest fifth', range: 'Below 3.41', color: 'text-amber-500', bg: 'bg-amber-500', prob: '25% higher mortality than the middle fifth' },
+  { key: 'q2', label: 'Second fifth', range: '3.41 \u2013 < 4.45', color: 'text-emerald-500', bg: 'bg-emerald-500', prob: 'See study' },
+  { key: 'q3', label: 'Middle fifth', range: '4.45 \u2013 < 5.46', color: 'text-emerald-500', bg: 'bg-emerald-500', prob: 'Reference group' },
+  { key: 'q4', label: 'Fourth fifth', range: '5.46 \u2013 < 6.91', color: 'text-amber-500', bg: 'bg-amber-500', prob: 'See study' },
+  { key: 'q5', label: 'Highest fifth', range: '6.91+', color: 'text-red-500', bg: 'bg-red-500', prob: '49% higher mortality than the middle fifth' },
 ];
+
+const RISK_LIMITS = [3.41, 4.45, 5.46, 6.91];
 
 const getBmiCategory = (bmi: number): { name: string; color: string } => {
   if (bmi < 18.5) return BMI_CATEGORIES[0];
@@ -74,18 +77,9 @@ const getCmFromUnit = (unitMode: 'metric' | 'imperial', metricVal: number, imper
 };
 
 const getRiskCategory = (bri: number) => {
-  const cats = [
-    { key: 'veryLow', label: 'Very Low', range: '0 \u2013 < 1', color: 'text-emerald-400', bg: 'bg-emerald-500' },
-    { key: 'low', label: 'Low', range: '1 \u2013 < 2', color: 'text-lime-400', bg: 'bg-lime-500' },
-    { key: 'moderate', label: 'Moderate', range: '2 \u2013 < 3', color: 'text-amber-400', bg: 'bg-amber-500' },
-    { key: 'high', label: 'High', range: '3 \u2013 < 4', color: 'text-orange-400', bg: 'bg-orange-500' },
-    { key: 'veryHigh', label: 'Very High', range: '4+', color: 'text-red-400', bg: 'bg-red-500' },
-  ];
-  if (bri < 1) return { ...cats[0], index: 0 };
-  if (bri < 2) return { ...cats[1], index: 1 };
-  if (bri < 3) return { ...cats[2], index: 2 };
-  if (bri < 4) return { ...cats[3], index: 3 };
-  return { ...cats[4], index: 4 };
+  const found = RISK_LIMITS.findIndex((limit) => bri < limit);
+  const index = found === -1 ? RISK_CATEGORIES.length - 1 : found;
+  return { ...RISK_CATEGORIES[index], index };
 };
 
 const computeResult = (
@@ -106,9 +100,9 @@ const computeResult = (
   const whtr = waist / hCm;
   const whr = waist / hip;
 
-  const waistM = waist / 100;
-  const ratio = waistM / (2 * Math.PI * hM);
-  const eccentricity = Math.sqrt(1 - Math.pow(ratio, 2));
+  // Waist radius over half of height, both in cm (Thomas et al. 2013; JAMA Netw Open 2024 correction)
+  const ratio = (waist / (2 * Math.PI)) / (0.5 * hCm);
+  const eccentricity = Math.sqrt(Math.max(0, 1 - Math.pow(ratio, 2)));
   const bri = Math.max(0, Math.round((364.2 - 365.5 * eccentricity) * 100) / 100);
 
   const thresholds = gender === 'male' ? { pear: 0.85, avocado: 0.95 } : { pear: 0.75, avocado: 0.85 };
@@ -122,22 +116,15 @@ const computeResult = (
   }
 
   const riskCategory = getRiskCategory(bri);
-  let risk = riskCategory.label;
-  let level = riskCategory.index === 0 ? 'Excellent health profile' : riskCategory.index === 1 ? 'Good health profile' : riskCategory.index === 2 ? 'Increased health risk' : riskCategory.index === 3 ? 'High health risk' : 'Very high health risk';
+  const risk = riskCategory.label;
+  const level = `BRI ${riskCategory.range} among US adults`;
   const factors: string[] = [];
 
-  if (whtr > 0.6) { factors.push('High waist-to-height ratio'); if (risk === 'Low') risk = 'Moderate'; else if (risk === 'Very Low') risk = 'Low'; }
-  if (bmi >= 30) { factors.push('Obesity (BMI \u2265 30)'); if (risk === 'Low') risk = 'Moderate'; else if (risk === 'Moderate') risk = 'High'; }
+  if (whtr > 0.6) { factors.push('High waist-to-height ratio'); }
+  if (bmi >= 30) { factors.push('Obesity (BMI \u2265 30)'); }
   if (age >= 50) factors.push('Age-related risk factors');
   if (gender === 'male' && whr > 0.95) factors.push('High waist-to-hip ratio (male)');
   else if (gender === 'female' && whr > 0.85) factors.push('High waist-to-hip ratio (female)');
-
-  let score = Math.min(bri * 10, 40);
-  if (bmi >= 30) score += 25; else if (bmi >= 25) score += 15;
-  if (whtr > 0.6) score += 20; else if (whtr > 0.5) score += 10;
-  if (age >= 65) score += 10; else if (age >= 50) score += 5;
-  if (whr > 0.9) score += 5;
-  score = Math.min(Math.round(score), 100);
 
   const bsa = Math.round(Math.sqrt((hCm * wKg) / 3600) * 100) / 100;
   const idealWeightMin = Math.round(18.5 * hM * hM * 10) / 10;
@@ -156,14 +143,14 @@ const computeResult = (
 
   const recommendations: Recommendation[] = [];
 
-  if (bri < 1) {
-    recommendations.push({ category: 'Maintenance', title: 'Excellent Body Composition', items: ['Maintain your current healthy lifestyle', 'Continue regular physical activity (150+ min/week)', 'Keep following a balanced, nutrient-rich diet', 'Regular health check-ups for monitoring'] });
-  } else if (bri < 2) {
-    recommendations.push({ category: 'Optimization', title: 'Good Body Composition', items: ['Aim for 150-300 minutes of moderate exercise weekly', 'Include both cardio and strength training', 'Focus on whole foods, lean proteins, fruits, and vegetables', 'Monitor waist circumference regularly'] });
-  } else if (bri < 3) {
-    recommendations.push({ category: 'Improvement', title: 'Moderate Health Risk', items: ['Consult with a healthcare provider about your body composition', 'Target waist reduction through diet and exercise', 'Increase physical activity to 300+ minutes per week', 'Monitor blood pressure and blood sugar levels'] });
+  if (bri < 3.41) {
+    recommendations.push({ category: 'Lowest fifth', title: 'Smaller waist for your height than most US adults', items: ['This is normal for many lean or athletic people', 'Speak to a clinician if you have lost weight without trying or feel unwell', 'Strength training and enough protein help maintain muscle'] });
+  } else if (bri < 5.46) {
+    recommendations.push({ category: 'Middle range', title: 'Close to the middle of US adults', items: ['Keep up regular activity (150+ minutes a week)', 'Re-measure your waist every few months to spot a trend', 'Have routine blood pressure and cholesterol checks'] });
+  } else if (bri < 6.91) {
+    recommendations.push({ category: 'Above the middle', title: 'Larger waist for your height than most US adults', items: ['Build up to 150-300 minutes of activity a week', 'Watch your waist trend over months, not days', 'Ask about blood pressure, cholesterol and blood sugar at your next check-up'] });
   } else {
-    recommendations.push({ category: 'Action Required', title: 'High Health Risk - Take Action', items: ['Schedule an appointment with your healthcare provider immediately', 'Request screening for diabetes and cardiovascular disease', 'Focus on sustainable dietary changes', 'Start with gentle, regular physical activity'] });
+    recommendations.push({ category: 'Highest fifth', title: 'Worth discussing with a clinician', items: ['Book a routine check-up and mention your waist measurement', 'Ask about blood pressure, cholesterol and blood sugar tests', 'Agree gradual changes you can keep up'] });
   }
 
   if (bmi >= 30) {
@@ -180,7 +167,7 @@ const computeResult = (
   return {
     bri, bmi, whtr: Math.round(whtr * 100) / 100, whr: Math.round(whr * 100) / 100,
     bmiCategory: getBmiCategory(bmi),
-    bodyShape, healthRisk: { risk, level, factors, score }, riskCategory,
+    bodyShape, healthRisk: { risk, level, factors }, riskCategory,
     bsa, idealWeightMin, idealWeightMax, weightDifference: weightDiff, metabolicAge,
     recommendations,
   };
@@ -528,18 +515,18 @@ export default function BRICalculator() {
                   <div className="text-[10px] text-slate-400 mt-1 font-medium">{rc.bodyShape.description}</div>
                 </div>
                 <div className="bg-white/5 border border-white/10 rounded-2xl p-4 text-left">
-                  <span className="text-[10px] text-slate-400 font-extrabold uppercase tracking-wider block mb-2">Risk Score</span>
-                  <div className="text-2xl font-black text-white">{rc.healthRisk.score}/100</div>
+                  <span className="text-[10px] text-slate-400 font-extrabold uppercase tracking-wider block mb-2">Compared With</span>
+                  <div className="text-2xl font-black text-white">{rc.healthRisk.risk}</div>
                   <div className="text-[10px] text-slate-400 mt-1 font-medium">{rc.healthRisk.level}</div>
                 </div>
               </div>
 
               {/* Risk Gauge */}
               <div className="pb-6 border-b border-slate-800/80">
-                <span className="text-[10px] text-slate-400 font-extrabold uppercase tracking-widest block mb-3">BRI Risk Category</span>
+                <span className="text-[10px] text-slate-400 font-extrabold uppercase tracking-widest block mb-3">BRI Group (US adults)</span>
                 <div className="w-full bg-slate-800 rounded-full h-4 overflow-hidden flex">
                   {RISK_CATEGORIES.map((cat, idx) => (
-                    <div key={idx} className={`h-full ${cat.bg} transition-all duration-500 ${idx <= riskIdx ? '' : 'opacity-25'}`}
+                    <div key={idx} className={`h-full ${cat.bg} transition-all duration-500 ${idx === riskIdx ? '' : 'opacity-25'}`}
                       style={{ width: '20%' }} />
                   ))}
                 </div>
@@ -554,14 +541,14 @@ export default function BRICalculator() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-left">
                 <div className="bg-white/5 border border-white/10 rounded-2xl p-3">
                   <span className="text-[9px] text-slate-400 font-extrabold uppercase tracking-wider block">BSA</span>
-                  <span className="font-mono font-black text-sm text-white">{rc.bsa} m\u00B2</span>
+                  <span className="font-mono font-black text-sm text-white">{rc.bsa} m²</span>
                 </div>
                 <div className="bg-white/5 border border-white/10 rounded-2xl p-3">
                   <span className="text-[9px] text-slate-400 font-extrabold uppercase tracking-wider block">Ideal Weight</span>
-                  <span className="font-mono font-black text-sm text-white">{rc.idealWeightMin}\u2013{rc.idealWeightMax} kg</span>
+                  <span className="font-mono font-black text-sm text-white">{rc.idealWeightMin}–{rc.idealWeightMax} kg</span>
                 </div>
                 <div className="bg-white/5 border border-white/10 rounded-2xl p-3">
-                  <span className="text-[9px] text-slate-400 font-extrabold uppercase tracking-wider block">Weight \u0394</span>
+                  <span className="text-[9px] text-slate-400 font-extrabold uppercase tracking-wider block">Weight Δ</span>
                   <span className="font-mono font-black text-sm text-white">{rc.weightDifference > 0 ? '+' : ''}{rc.weightDifference} kg</span>
                 </div>
                 <div className="bg-white/5 border border-white/10 rounded-2xl p-3">
@@ -577,7 +564,7 @@ export default function BRICalculator() {
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <h3 className="text-lg font-extrabold text-slate-900 font-display flex items-center">
                 <i className="fas fa-table text-slate-800 mr-2.5 text-sm"></i>
-                BRI Risk Categories
+                BRI Groups in US Adults
               </h3>
               <span className="text-[10px] text-slate-400 font-mono">Body Roundness Index</span>
             </div>
@@ -586,8 +573,8 @@ export default function BRICalculator() {
                 <thead>
                   <tr className="bg-slate-50 border-b border-slate-200 text-slate-400 font-bold uppercase tracking-wider text-xs">
                     <th className="px-6 py-3.5">Score Range</th>
-                    <th className="px-6 py-3.5">Category</th>
-                    <th className="px-6 py-3.5">Risk Level</th>
+                    <th className="px-6 py-3.5">Group</th>
+                    <th className="px-6 py-3.5">Study Finding</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 text-slate-700">
@@ -662,7 +649,7 @@ export default function BRICalculator() {
               <div className="bg-slate-50 border border-slate-150 rounded-2xl p-5 space-y-2">
                 <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">Core Formulas</span>
                 <ul className="space-y-1.5 text-[10px] text-slate-600 font-medium">
-                  <li><span className="font-bold">BRI:</span> 364.2 - 365.5 × sqrt(1 - (Waist/(2π×Height))²)</li>
+                  <li><span className="font-bold">BRI:</span> 364.2 - 365.5 × sqrt(1 - ((Waist/2π) / (0.5×Height))²)</li>
                   <li><span className="font-bold">BMI:</span> Weight (kg) / Height (m)²</li>
                   <li><span className="font-bold">WHtR:</span> Waist / Height</li>
                   <li><span className="font-bold">WHR:</span> Waist / Hip</li>
@@ -675,7 +662,6 @@ export default function BRICalculator() {
                   <li><span className="font-bold">Pear:</span> WHR {'<'} threshold (lower body fat)</li>
                   <li><span className="font-bold">Avocado:</span> WHR between thresholds (balanced)</li>
                   <li><span className="font-bold">Apple:</span> WHR {'>'} threshold (upper body fat)</li>
-                  <li><span className="font-bold">Risk Score:</span> 0-100 composite of BRI, BMI, WHtR, age, WHR</li>
                   <li><span className="font-bold">Metabolic Age:</span> BMI + waist + WHtR adjustments</li>
                 </ul>
               </div>

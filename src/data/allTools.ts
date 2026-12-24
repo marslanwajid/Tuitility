@@ -274,7 +274,7 @@ export const allTools = [
   },
   {
     name: "Fiverr Fee Calculator",
-    desc: "Calculate Fiverr fees, seller earnings, and buyer total with 20% commission and 5.5% service fee breakdown",
+    desc: "Calculate Fiverr seller earnings and buyer total, including the 20% commission, 5.5% service fee and small-order fee",
     url: "/finance/calculators/fiverr-fee-calculator",
     category: "Finance",
     icon: "fas fa-handshake",

@@ -7,10 +7,11 @@ const fmt = (val: number) =>
 
 type OffsiteAdTier = 'none' | 'standard' | 'premium';
 const OFFSITE_RATES: Record<OffsiteAdTier, { label: string; rate: number }> = {
-  none: { label: 'Not enrolled', rate: 0 },
-  standard: { label: 'Under $10k (12%)', rate: 0.12 },
-  premium: { label: 'Over $10k (15%)', rate: 0.15 },
+  none: { label: 'No ad sale', rate: 0 },
+  standard: { label: 'Under $10k (15%)', rate: 0.15 },
+  premium: { label: 'Over $10k (12%)', rate: 0.12 },
 };
+const OFFSITE_FEE_CAP = 100; // Etsy caps the Offsite Ads fee at $100 per order
 const QUICK_PRESETS = [15, 25, 35, 45, 65, 100];
 
 export default function EtsyFeeCalculator() {
@@ -27,7 +28,7 @@ export default function EtsyFeeCalculator() {
     const trans = totalRev * 0.065;
     const list = 0.20;
     const proc = totalRev * 0.03 + 0.25;
-    const off = totalRev * OFFSITE_RATES[offsiteTier].rate;
+    const off = Math.min(totalRev * OFFSITE_RATES[offsiteTier].rate, OFFSITE_FEE_CAP);
     const total = trans + list + proc + off;
     const costs = itemCost + shippingCost;
     const profit = totalRev - total - costs;

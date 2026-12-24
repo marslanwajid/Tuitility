@@ -161,19 +161,22 @@ export default function DilutionCalculator() {
       ];
     }
 
-    const df = solveMode === 'c2' || solveMode === 'v2'
-      ? (c2_SI > 0 ? c1_SI / c2_SI : 0)
-      : (v2_SI > 0 ? v2_SI / v1_SI : 0);
+    // Replace the unknown with the solved value so the results never show the old input.
+    const finalC1 = solveMode === 'c1' ? solvedVal : c1_SI;
+    const finalV1 = solveMode === 'v1' ? solvedVal : v1_SI;
+    const finalC2 = solveMode === 'c2' ? solvedVal : c2_SI;
+    const finalV2 = solveMode === 'v2' ? solvedVal : v2_SI;
+    const df = finalC2 > 0 ? finalC1 / finalC2 : 0;
     steps.push(`**Dilution Factor:** The solution is diluted **${df.toFixed(2)}-fold**.`);
 
     confetti({ particleCount: 80, spread: 70, origin: { y: 0.6 }, colors: ['#1a1a1a', '#ffffff', '#a1a1a1'] });
 
     const makeRes = (): DilutionResult => ({
       solveMode,
-      c1: targetC1, c1Formatted: fmtConc(c1_SI),
-      v1: targetV1, v1Formatted: fmtVol(v1_SI),
-      c2: targetC2, c2Formatted: fmtConc(c2_SI),
-      v2: targetV2, v2Formatted: fmtVol(v2_SI),
+      c1: targetC1, c1Formatted: fmtConc(finalC1),
+      v1: targetV1, v1Formatted: fmtVol(finalV1),
+      c2: targetC2, c2Formatted: fmtConc(finalC2),
+      v2: targetV2, v2Formatted: fmtVol(finalV2),
       dilutionFactor: df,
       steps,
     });
@@ -413,8 +416,7 @@ export default function DilutionCalculator() {
               </text>
               {result && (
                 <text x="75" y="205" textAnchor="middle" fill="#4b5563" fontSize="6" fontFamily="monospace">
-                  {fmtVol(result.c1 * CONC_UNITS[c1u] > 0 ? result.v1 * VOL_UNITS[v1u] : 1)} {/* placeholder text */}
-                  {result.solveMode === 'c1' || result.solveMode === 'v1' ? '?' : `${result.v1Formatted}`}
+                  {result.v1Formatted}
                 </text>
               )}
             </g>

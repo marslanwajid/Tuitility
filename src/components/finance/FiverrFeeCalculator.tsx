@@ -8,28 +8,32 @@ const fmt = (val: number) =>
 const QUICK_PRESETS = [5, 10, 25, 50, 100, 500, 1000];
 const FIVERR_COMMISSION = 0.20;
 const BUYER_SERVICE_FEE_RATE = 0.055;
+const SMALL_ORDER_FEE = 3.5; // added to the buyer's bill on orders under $200
+const SMALL_ORDER_LIMIT = 200;
 
-type WithdrawalMethod = 'bank' | 'paypal' | 'payoneer' | 'direct';
+type WithdrawalMethod = 'paypal' | 'payoneer' | 'bankLocal' | 'bankUsd';
 
-const WITHDRAWAL_METHODS: Record<WithdrawalMethod, { label: string; fee: (amount: number) => number }> = {
-  bank: { label: 'Bank Transfer (Free)', fee: () => 0 },
-  paypal: { label: 'PayPal ($2)', fee: () => 2 },
-  payoneer: { label: 'Payoneer (1%)', fee: (a) => a * 0.01 },
-  direct: { label: 'Direct Deposit ($0.50)', fee: () => 0.5 },
+const WITHDRAWAL_METHODS: Record<WithdrawalMethod, { label: string; fee: number }> = {
+  paypal: { label: 'PayPal ($0)', fee: 0 },
+  payoneer: { label: 'Payoneer Account ($3)', fee: 3 },
+  bankLocal: { label: 'Bank, Local Currency ($3)', fee: 3 },
+  bankUsd: { label: 'Bank, USD Wire ($1)', fee: 1 },
 };
 
 export default function FiverrFeeCalculator() {
   const [gigPrice, setGigPrice] = useState(25);
   const [extras, setExtras] = useState(0);
   const [sellerCosts, setSellerCosts] = useState(0);
-  const [withdrawalMethod, setWithdrawalMethod] = useState<WithdrawalMethod>('bank');
+  const [withdrawalMethod, setWithdrawalMethod] = useState<WithdrawalMethod>('paypal');
 
   const fees = useMemo(() => {
     const orderSubtotal = gigPrice + extras;
     const fiverrCommission = orderSubtotal * FIVERR_COMMISSION;
-    const buyerServiceFee = orderSubtotal * BUYER_SERVICE_FEE_RATE;
-    const withdrawalFee = WITHDRAWAL_METHODS[withdrawalMethod].fee(orderSubtotal);
-    const totalFees = fiverrCommission + buyerServiceFee + withdrawalFee;
+    const smallOrderFee = orderSubtotal > 0 && orderSubtotal < SMALL_ORDER_LIMIT ? SMALL_ORDER_FEE : 0;
+    const buyerServiceFee = orderSubtotal * BUYER_SERVICE_FEE_RATE + smallOrderFee;
+    const withdrawalFee = WITHDRAWAL_METHODS[withdrawalMethod].fee;
+    // Buyer fees are paid on top of the order, so they are not part of the seller's deductions.
+    const totalFees = fiverrCommission + withdrawalFee;
     const totalDeductions = totalFees + sellerCosts;
     const sellerNet = orderSubtotal - fiverrCommission - withdrawalFee - sellerCosts;
     const buyerTotal = orderSubtotal + buyerServiceFee;
@@ -99,7 +103,7 @@ export default function FiverrFeeCalculator() {
           <div className="space-y-2">
             <label className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 block">Withdrawal Method</label>
             <div className="flex flex-wrap gap-2 text-sm">
-              {(Object.entries(WITHDRAWAL_METHODS) as [WithdrawalMethod, { label: string; fee: (amount: number) => number }][]).map(([key, opt]) => (
+              {(Object.entries(WITHDRAWAL_METHODS) as [WithdrawalMethod, { label: string; fee: number }][]).map(([key, opt]) => (
                 <button key={key} type="button" onClick={() => setWithdrawalMethod(key)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all border ${
                     withdrawalMethod === key
@@ -118,7 +122,6 @@ export default function FiverrFeeCalculator() {
             {[
               { label: 'Order Subtotal', value: fees.orderSubtotal, isTotal: false, isSub: false },
               { label: `Fiverr Commission (${(FIVERR_COMMISSION * 100).toFixed(0)}%)`, value: fees.fiverrCommission, isTotal: false, isSub: false },
-              { label: `Buyer Service Fee (${(BUYER_SERVICE_FEE_RATE * 100).toFixed(1)}%)`, value: fees.buyerServiceFee, isTotal: false, isSub: false },
               { label: `Withdrawal Fee (${WITHDRAWAL_METHODS[withdrawalMethod].label.replace(/\(.*\)/, '').trim()})`, value: fees.withdrawalFee, isTotal: false, isSub: false },
               { label: 'Seller Costs', value: fees.sellerCosts, isTotal: false, isSub: false },
             ].map((item, i) => (
@@ -128,7 +131,7 @@ export default function FiverrFeeCalculator() {
               </div>
             ))}
             <div className="flex justify-between border-t-2 border-slate-300 pt-2">
-              <span className="font-extrabold text-slate-800 uppercase text-xs tracking-wider">Total Fees & Costs</span>
+              <span className="font-extrabold text-slate-800 uppercase text-xs tracking-wider">Total Seller Deductions</span>
               <span className="font-black font-mono text-lg text-slate-900">{fmt(fees.totalDeductions)}</span>
             </div>
           </div>
@@ -170,7 +173,7 @@ export default function FiverrFeeCalculator() {
                   <span className="font-mono font-black text-base text-slate-100">{fmt(fees.fiverrCommission)}</span>
                 </div>
                 <div>
-                  <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">Buyer Service Fee</span>
+                  <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">Buyer Fees (paid by buyer)</span>
                   <span className="font-mono font-black text-base text-slate-100">{fmt(fees.buyerServiceFee)}</span>
                 </div>
                 <div>

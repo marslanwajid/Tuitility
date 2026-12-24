@@ -32,9 +32,9 @@ const PERMITTIVITY_PRESETS: Record<string, string> = {
   Vacuum: '8.854',
   Air: '8.854',
   Glass: '50',
-  Silicon: '117',
+  Silicon: '103.6',
   Water: '710',
-  'Teflon (PTFE)': '21',
+  'Teflon (PTFE)': '18.6',
 };
 
 interface Example {

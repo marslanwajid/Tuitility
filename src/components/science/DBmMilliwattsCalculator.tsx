@@ -49,7 +49,7 @@ const POWER_BENCHMARKS: Benchmark[] = [
   { value: 0, label: '1 mW Reference', desc: 'Zero dBm reference level', icon: 'fa-dot-circle' },
   { value: -10, label: 'Bluetooth Class 3', desc: '0.1 mW low-power radio', icon: 'fa-bluetooth' },
   { value: -30, label: 'Strong Rx Signal', desc: '1 µW receiver input (0.001 mW)', icon: 'fa-arrow-down' },
-  { value: -70, label: 'Good Wi-Fi / LTE', desc: '100 pW reliable signal (0.0001 mW)', icon: 'fa-check-circle' },
+  { value: -70, label: 'Good Wi-Fi / LTE', desc: '100 pW reliable signal (0.0000001 mW)', icon: 'fa-check-circle' },
   { value: -90, label: 'Wi-Fi Rx Limit', desc: '1 pW sensitivity threshold', icon: 'fa-exclamation-circle' },
   { value: -110, label: 'LTE Out-of-Service', desc: '10 fW cell edge drop', icon: 'fa-times-circle' },
   { value: -174, label: 'Thermal Noise Floor', desc: '1 Hz bandwidth limit at room temp', icon: 'fa-snowflake' },
