@@ -148,7 +148,7 @@ export default function Home() {
           <div>
             <div className="inline-flex items-center space-x-1.5 bg-slate-100 border border-slate-200 text-slate-800 rounded-full px-4 py-1 text-[10px] font-extrabold uppercase tracking-wider mb-3">
               <i className="fas fa-fire text-[9px]"></i>
-              <span>High Traffic Showcase</span>
+              <span>Quick Access</span>
             </div>
             <h2 className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
               Everyday Tools

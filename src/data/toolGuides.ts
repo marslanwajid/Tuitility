@@ -443,7 +443,7 @@ export const toolGuides: Record<string, ToolGuide> = {
       rows: [
         ['Rearrange', 'V₁ = C₂ × V₂ ÷ C₁'],
         ['Substitute', '0.01 × 50 ÷ 1'],
-        ['Stock needed', '0.5 mL'],
+        ['Stock needed', '0.5 mL (500 µL)'],
         ['Solvent to add', '50 − 0.5 = 49.5 mL'],
         ['Dilution factor', '50 ÷ 0.5 = 100×'],
       ],
