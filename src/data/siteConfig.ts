@@ -87,21 +87,16 @@ export const featuredToolPaths = [
   '/knowledge/calculators/age-calculator',
 ];
 
-export interface PopularOverride {
-  rating: number;
-  usage: string;
-}
-
-export const popularToolOverrides: Record<string, PopularOverride> = {
-  '/math/calculators/fraction-calculator': { rating: 4.8, usage: '50K+' },
-  '/health/calculators/bmi-calculator': { rating: 4.9, usage: '75K+' },
-  '/utility-tools/converter-tools/pdf-to-image-converter': { rating: 4.9, usage: '60K+' },
-  '/utility-tools/password-generator': { rating: 4.6, usage: '25K+' },
-  '/math/calculators/percentage-calculator': { rating: 4.8, usage: '45K+' },
-  '/finance/calculators/mortgage-calculator': { rating: 4.8, usage: '42K+' },
-  '/finance/calculators/currency-calculator': { rating: 4.8, usage: '45K+' },
-  '/knowledge/calculators/age-calculator': { rating: 4.5, usage: '20K+' },
-};
+export const popularToolPaths = [
+  '/math/calculators/fraction-calculator',
+  '/health/calculators/bmi-calculator',
+  '/utility-tools/converter-tools/pdf-to-image-converter',
+  '/utility-tools/password-generator',
+  '/math/calculators/percentage-calculator',
+  '/finance/calculators/mortgage-calculator',
+  '/finance/calculators/currency-calculator',
+  '/knowledge/calculators/age-calculator',
+];
 
 export const allIndexablePaths = [
   '/',

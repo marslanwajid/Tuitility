@@ -5,35 +5,14 @@ import Calculator from '../components/Calculator';
 import HomepageToolGrid from '../components/HomepageToolGrid';
 import { toolCategories } from '../data/toolCategories';
 import { allTools } from '../data/allTools';
-import { featuredToolPaths, popularToolOverrides } from '../data/siteConfig';
+import { featuredToolPaths, popularToolPaths } from '../data/siteConfig';
 
 const InteractivePlayground = dynamic(() => import('../components/InteractivePlayground'));
 
-function renderStars(rating: number) {
-  const stars = [];
-  const fullStars = Math.floor(rating);
-  const hasHalfStar = rating % 1 !== 0;
-
-  for (let i = 0; i < fullStars; i++) {
-    stars.push(<i key={`full-${i}`} className="fas fa-star text-slate-800"></i>);
-  }
-  if (hasHalfStar) {
-    stars.push(<i key="half" className="fas fa-star-half-alt text-slate-800"></i>);
-  }
-  const emptyStars = 5 - Math.ceil(rating);
-  for (let i = 0; i < emptyStars; i++) {
-    stars.push(<i key={`empty-${i}`} className="fas fa-star text-slate-200"></i>);
-  }
-  return stars;
-}
-
 export default function Home() {
-  const popularTools = Object.entries(popularToolOverrides)
-    .map(([path, meta]) => {
-      const tool = allTools.find((entry) => entry.url === path);
-      return tool ? { ...tool, ...meta } : null;
-    })
-    .filter((item): item is NonNullable<typeof item> => item !== null);
+  const popularTools = popularToolPaths
+    .map((path) => allTools.find((tool) => tool.url === path))
+    .filter((item): item is NonNullable<typeof item> => item !== null && item !== undefined);
 
   const featuredTools = featuredToolPaths
     .map((path) => allTools.find((tool) => tool.url === path))
@@ -172,15 +151,14 @@ export default function Home() {
               <span>High Traffic Showcase</span>
             </div>
             <h2 className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
-              Most Popular Solutions
+              Everyday Tools
             </h2>
             <p className="text-slate-500 mt-3.5 text-base font-medium max-w-md">
-              The daily go-to utilities and loan planners representing our highest user satisfaction.
+              Calculators and converters for common daily tasks.
             </p>
           </div>
           <span className="text-[10px] uppercase tracking-wider font-extrabold text-slate-800 bg-slate-50 border border-slate-200 px-4.5 py-2 rounded-full flex items-center w-fit h-fit shadow-sm">
-            <i className="fas fa-fire mr-1.5 text-xs animate-bounce text-slate-800"></i>
-            High Demand
+            Start here
           </span>
         </div>
 
@@ -202,21 +180,6 @@ export default function Home() {
               <p className="text-xs text-slate-400 font-medium leading-relaxed mt-2.5 group-hover:text-slate-500 transition-colors duration-300 line-clamp-2">
                 {tool.desc}
               </p>
-
-              <div className="flex items-center space-x-2 mt-5">
-                <div className="flex items-center space-x-0.5 text-[10px]">
-                  {renderStars(tool.rating)}
-                </div>
-                <span className="text-xs font-bold text-slate-500 pt-0.5">{tool.rating}</span>
-              </div>
-
-              <div className="flex items-center justify-between mt-5 pt-3.5 border-t border-slate-50 text-[9px] font-extrabold text-slate-400 uppercase tracking-wider">
-                <span>{tool.usage} users</span>
-                <span className="text-slate-800 flex items-center font-black">
-                  <i className="fas fa-fire mr-1 text-[10px]"></i>
-                  Popular
-                </span>
-              </div>
             </Link>
           ))}
         </div>

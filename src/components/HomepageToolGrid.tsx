@@ -82,7 +82,7 @@ export default function HomepageToolGrid() {
           Search &amp; Filter Tools
         </h2>
         <p className="text-slate-500 mt-3.5 text-base font-medium max-w-xl mx-auto">
-          Instantly filter through our entire programmatic registry of calculators, PDF utilities, and translators.
+          Search every calculator, converter and PDF tool by name or category.
         </p>
       </div>
 

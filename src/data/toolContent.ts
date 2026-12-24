@@ -1,148 +1,65 @@
 import { allTools } from './allTools';
 import { SITE_NAME, SITE_URL } from './siteConfig';
 import { toolCategories } from './toolCategories';
+import { toolGuides } from './toolGuides';
 
-const CATEGORY_PLAYBOOK = {
+const CATEGORY_COPY = {
   Math: {
+    intro: 'Calculators for fractions, decimals, percentages, number bases, statistics and calculus. Most show their working, so you can follow the method as well as check the answer.',
     audience: ['students checking homework', 'teachers building examples', 'parents reviewing answers', 'professionals validating quick calculations'],
     reasons: ['reduce arithmetic mistakes', 'understand formulas faster', 'double-check manual work', 'get results quickly on mobile and desktop'],
-    useCases: ['classroom practice', 'exam preparation', 'worksheet checking', 'everyday number conversions'],
-    searchTerms: ['step by step', 'formula', 'solver', 'examples'],
-    pitfalls: ['typing the wrong sign', 'mixing units or formats', 'rounding too early', 'skipping validation of the final result'],
-    tips: ['check whether the input expects decimals, fractions, or whole numbers', 'compare two scenarios when you want to study patterns', 'use related tools to cross-check conversions and percentages'],
   },
   Finance: {
+    intro: 'Calculators for mortgages, loans, savings, tax, budgeting and marketplace seller fees. Results are estimates for planning, so confirm rates and fees with your lender or platform.',
     audience: ['borrowers comparing offers', 'home buyers planning costs', 'investors estimating growth', 'households managing budgets'],
     reasons: ['compare scenarios quickly', 'estimate payments and returns', 'plan around realistic assumptions', 'make financial decisions with more clarity'],
-    useCases: ['loan planning', 'investment analysis', 'monthly budgeting', 'purchase comparisons'],
-    searchTerms: ['payment estimate', 'interest', 'amortization', 'financial planning'],
-    pitfalls: ['ignoring fees and taxes', 'using unrealistic rates', 'forgetting contribution frequency', 'treating estimates as advice instead of planning support'],
-    tips: ['run a conservative, expected, and aggressive scenario', 'check the effect of changing only one variable at a time', 'use the result as a planning estimate before final decisions'],
   },
   Science: {
+    intro: 'Calculators for physics, electronics, radio power and chemistry. Each handles unit conversion and shows the formula it uses.',
     audience: ['students solving assignments', 'teachers preparing lessons', 'lab users checking values', 'curious learners exploring formulas'],
     reasons: ['translate equations into usable answers', 'verify hand calculations', 'save time during study sessions', 'keep units and inputs organized'],
-    useCases: ['physics homework', 'lab preparation', 'engineering study', 'concept review'],
-    searchTerms: ['equation', 'formula', 'unit conversion', 'physics calculator'],
-    pitfalls: ['mixing incompatible units', 'using the wrong symbol meaning', 'forgetting exponents or scientific notation', 'entering values without checking assumptions'],
-    tips: ['confirm every unit before calculating', 'use the page to validate manual work line by line', 'compare examples with known textbook values when possible'],
   },
   Health: {
+    intro: 'Calculators for body measurements, energy needs and hydration. They give estimates from published formulas and do not replace advice from a clinician.',
     audience: ['people tracking wellness goals', 'fitness beginners', 'coaches creating estimates', 'users monitoring daily habits'],
     reasons: ['turn health inputs into practical estimates', 'support goal setting', 'compare progress over time', 'get fast guidance before deeper research'],
-    useCases: ['weight planning', 'hydration tracking', 'nutrition planning', 'wellness check-ins'],
-    searchTerms: ['health calculator', 'body metrics', 'daily intake', 'fitness planning'],
-    pitfalls: ['treating estimates as diagnosis', 'using old body measurements', 'ignoring activity level changes', 'making decisions without context from a professional when needed'],
-    tips: ['update measurements regularly', 'compare estimates across time instead of relying on one reading', 'use health calculators for planning and awareness, not diagnosis'],
   },
   Utility: {
+    intro: 'Tools for PDFs, images, audio, video, text, colours and code.',
     audience: ['creators working with files', 'students handling documents', 'teams sharing quick conversions', 'everyday users solving digital tasks'],
     reasons: ['finish common digital tasks in one place', 'avoid installing extra software', 'handle routine conversions quickly', 'keep workflows simple and browser-based'],
-    useCases: ['document conversion', 'text cleanup', 'download preparation', 'file organization'],
-    searchTerms: ['converter', 'generator', 'browser tool', 'free online utility'],
-    pitfalls: ['using the wrong input format', 'expecting unsupported formatting to stay intact', 'forgetting output settings', 'not checking privacy behavior for file workflows'],
-    tips: ['review the output before downloading or reusing it', 'use related tools for cleanup after conversion', 'keep a source copy when you are processing documents or media'],
   },
   Knowledge: {
+    intro: 'Calculators for age, grades, time, fuel and habits, plus self-assessment questionnaires for reflection rather than diagnosis.',
     audience: ['students organizing study plans', 'users exploring self-assessments', 'professionals tracking habits', 'learners improving productivity'],
     reasons: ['make abstract topics easier to measure', 'turn inputs into practical feedback', 'support planning and reflection', 'surface useful next steps quickly'],
-    useCases: ['study planning', 'self-assessment', 'habit tracking', 'productivity improvement'],
-    searchTerms: ['assessment', 'tracker', 'productivity tool', 'educational calculator'],
-    pitfalls: ['answering too quickly', 'using incomplete context', 'treating estimates as definitive outcomes', 'ignoring trends across time'],
-    tips: ['revisit the tool when inputs change', 'use results to guide reflection and planning', 'combine this tool with related pages for a fuller workflow'],
   },
 };
 
-const FUNCTIONALITY_PLAYBOOK = {
-  calculator: {
-    schemaType: 'WebApplication',
-    featureLead: 'interactive calculation',
-    outputLabel: 'results panel',
-    workflow: ['enter values', 'choose an option or mode if needed', 'calculate instantly', 'review the result and compare scenarios'],
-  },
-  converter: {
-    schemaType: 'WebApplication',
-    featureLead: 'browser-based conversion',
-    outputLabel: 'converted output',
-    workflow: ['paste or upload the source input', 'set the target format or output preference', 'convert instantly', 'copy, review, or download the output'],
-  },
-  generator: {
-    schemaType: 'WebApplication',
-    featureLead: 'instant generation',
-    outputLabel: 'generated output',
-    workflow: ['define the content or settings', 'adjust generation options', 'generate the output', 'download, copy, or reuse the result'],
-  },
-  translator: {
-    schemaType: 'WebApplication',
-    featureLead: 'fast browser translation',
-    outputLabel: 'translated output',
-    workflow: ['enter the source text', 'choose settings or tone if available', 'translate instantly', 'review and copy the result'],
-  },
-  downloader: {
-    schemaType: 'WebApplication',
-    featureLead: 'download preparation',
-    outputLabel: 'download result',
-    workflow: ['paste the source link', 'validate the format or supported source', 'process the request', 'download or reuse the final file'],
-  },
-  scanner: {
-    schemaType: 'WebApplication',
-    featureLead: 'live or uploaded scanning',
-    outputLabel: 'decoded result',
-    workflow: ['upload an image or enable the camera', 'scan the input', 'read the decoded result', 'copy or open the extracted content'],
-  },
-  organizer: {
-    schemaType: 'WebApplication',
-    featureLead: 'file arrangement',
-    outputLabel: 'organized file',
-    workflow: ['upload the source file', 'set ordering or structure changes', 'apply the changes', 'download the updated file'],
-  },
-  merger: {
-    schemaType: 'WebApplication',
-    featureLead: 'file combining',
-    outputLabel: 'merged file',
-    workflow: ['upload the source files', 'confirm order and settings', 'merge them in the browser', 'download the final file'],
-  },
-  splitter: {
-    schemaType: 'WebApplication',
-    featureLead: 'file splitting',
-    outputLabel: 'split files',
-    workflow: ['upload the source file', 'choose page ranges or split mode', 'split the file', 'download the outputs'],
-  },
-};
+interface SeoOverride {
+  focusKeywords?: string[];
+  customTitle?: string;
+  customDescription?: string;
+}
 
-const SEO_PRIORITY_OVERRIDES = {
+const SEO_OVERRIDES: Record<string, SeoOverride> = {
   '/math/calculators/decimal-to-fraction-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Consistent academic search volume for decimal and fraction conversions with step-by-step division breakdowns.',
     focusKeywords: ['decimal to fraction calculator', 'convert decimal to fraction', 'decimal to fraction converter', 'repeating decimal to fraction'],
     customTitle: 'Decimal to Fraction Calculator | Step-by-Step Converter',
     customDescription: 'Convert terminating or repeating decimals to simplified fractions step-by-step. Includes division explanations and greatest common divisor reduction.',
   },
   '/health/calculators/water-intake-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume with healthy lifestyle intent; differentiate with physical activity level, climate factors, and beverage adjustments.',
     focusKeywords: ['water intake calculator', 'how much water to drink a day calculator', 'daily water intake calculator', 'hydrate calculator'],
     customTitle: 'Water Intake Calculator | Daily Water Requirement Calculator',
     customDescription: 'Calculate how much water you should drink daily based on weight, exercise level, climate, and lifestyle factors. Stay hydrated with personalized water goals.',
   },
   '/utility-tools/html-to-markdown-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Specific developer intent with a clear browser-based workflow and less brand lock-in than generic calculator queries.',
     focusKeywords: ['html to markdown converter', 'convert html to markdown online', 'browser html to markdown', 'markdown to html converter', 'html markdown tool'],
   },
   '/utility-tools/markdown-file-viewer': {
-    tier: 'medium',
-    outlook: 'moderate long-tail opportunity',
-    rationale: 'Markdown preview tools have steady developer and technical writer search volume; differentiate with drag-drop upload, live GFM rendering via marked, and dual HTML/MD export.',
     focusKeywords: ['markdown viewer', 'markdown preview online', 'md file viewer', 'markdown to html preview', 'readme viewer online', 'markdown file renderer'],
   },
   '/utility-tools/json-formatter-validator': {
-    tier: 'high',
-    outlook: 'major high-volume developer search query',
-    rationale: 'Massive global developer search volume for JSON formatting, validation, beautification, and linting. Differentiated by real-time line/column syntax diagnosis, one-click auto-repair, interactive collapsible tree viewer, TypeScript type generation, and 100% private in-browser execution.',
     focusKeywords: [
       'json formatter',
       'json validator',
@@ -157,513 +74,264 @@ const SEO_PRIORITY_OVERRIDES = {
       'free json parser',
       'validate json schema',
     ],
-    customTitle: 'JSON Formatter & Validator - Free Online Pretty Print, Tree View & Linter | Tuitility',
+    customTitle: 'JSON Formatter & Validator - Free Online Pretty Print, Tree View & Linter',
     customDescription: 'Free online JSON Formatter and Validator to pretty-print, validate, minify, repair, and explore JSON in real-time. Features interactive AST tree view, line-by-line syntax error detection, TypeScript generator, and 100% client-side privacy.',
   },
   '/utility-tools/english-to-ipa-translator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Specific educational search intent with room for richer explanatory content and examples.',
     focusKeywords: ['english to ipa translator', 'ipa converter online', 'phonetic transcription tool'],
   },
   '/utility-tools/converter-tools/qr-code-scanner': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Users often want an app-free scanner that works in browser, which is a strong content and UX angle.',
     focusKeywords: ['qr code scanner online', 'scan qr code from image', 'free qr scanner browser'],
   },
   '/utility-tools/converter-tools/rgb-to-pantone-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Commercial design intent is specific and many competing pages are thin or overly gated.',
     focusKeywords: ['rgb to pantone converter', 'pantone color converter online', 'rgb pantone match'],
   },
   '/utility-tools/converter-tools/gold-precious-metal-weight-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'The query is narrower than general weight conversion and can rank on specificity plus utility.',
     focusKeywords: ['gold weight converter', 'precious metal weight converter', 'grams to tola gold converter'],
   },
   '/utility-tools/converter-tools/svg-to-code-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Highly specific developer intent with multiple framework targets and no server dependency.',
     focusKeywords: ['svg to react component', 'svg to jsx converter', 'svg to vue component', 'svg to code', 'svg to react native', 'svg to angular component'],
   },
   '/utility-tools/converter-tools/code-to-svg-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Developer intent for viewing and converting code back to SVG with no server dependency.',
     focusKeywords: ['svg viewer', 'code to svg converter', 'jsx to svg', 'react component to svg', 'svg file viewer online', 'svg preview tool'],
   },
   '/utility-tools/converter-tools/rgb-to-hex-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High commercial design intent; differentiate with color harmony visualization, HSL support, color history, and copy-to-clipboard UX.',
     focusKeywords: ['rgb to hex converter', 'hex to rgb converter', 'color code converter', 'rgb to hex online', 'hex color converter', 'color converter'],
   },
   '/utility-tools/converter-tools/text-case-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Broad utility use case with high intent for formatting text; differentiate with 15 transform modes, live stats comparison, and clean SVG widget.',
     focusKeywords: ['text case converter', 'case converter', 'uppercase to lowercase', 'title case converter', 'text formatter online', 'change text case'],
   },
   '/utility-tools/converter-tools/pdf-to-image-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High demand for PDF extraction with image output; differentiate with background removal (simple + AI), format selection, resolution control, and dark panel UX.',
     focusKeywords: ['pdf to image converter', 'pdf to jpg', 'pdf to png', 'convert pdf to image online', 'pdf page to image', 'extract pdf page as image'],
   },
   '/utility-tools/converter-tools/merge-pdf': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Common search for combining PDFs; differentiate with drag-and-drop reordering, page numbering, compression toggle, and SVG page proportion visualization.',
     focusKeywords: ['pdf merger', 'merge pdf files', 'combine pdf', 'pdf joiner', 'merge pdf online', 'combine pdf documents'],
   },
   '/utility-tools/converter-tools/split-pdf': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High demand for PDF splitting with three modes; differentiate with visual page preview grid, click-to-select extraction, compression toggle, and SVG chunk visualization.',
     focusKeywords: ['pdf splitter', 'split pdf', 'extract pdf pages', 'split pdf online', 'pdf page extractor', 'separate pdf pages'],
   },
   '/utility-tools/converter-tools/delete-pdf-pages': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Common need for removing unwanted pages; differentiate with dual visual/text selection, SVG kept-vs-deleted bar chart, compression toggle, and inline validation.',
     focusKeywords: ['delete pdf pages', 'remove pdf pages', 'pdf page remover', 'delete pages from pdf', 'remove pages from pdf online', 'pdf page deletion tool'],
   },
   '/utility-tools/converter-tools/organize-pdf-pages': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Common need for rearranging PDF pages; differentiate with drag-and-drop grid, SVG position strip, move-to-front/back buttons, and compression toggle.',
     focusKeywords: ['organize pdf pages', 'rearrange pdf pages', 'pdf page organizer', 'reorder pdf pages online', 'pdf page sorter', 'pdf page arranger'],
   },
   '/utility-tools/morse-code-translator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Classic utility with strong long-tail search and educational intent; differentiate with bi-directional translation, audio playback, and dark panel UX with reference table.',
     focusKeywords: ['morse code translator', 'text to morse code', 'morse code decoder', 'morse code converter', 'morse to text', 'learn morse code', 'morse code alphabet'],
   },
   '/utility-tools/audio-bitrate-converter': {
-    tier: 'medium',
-    outlook: 'moderate long-tail opportunity',
-    rationale: 'Audio bitrate queries have steady volume from podcasters, video editors, and audiophiles; differentiate with presets (96-1411 kbps) and real-time conversion between bps/kbps/mbps.',
     focusKeywords: ['audio bitrate converter', 'bitrate calculator', 'kbps to mbps converter', 'mp3 bitrate converter', 'audio bitrate tool'],
   },
   '/utility-tools/audio-format-converter': {
-    tier: 'medium',
-    outlook: 'moderate long-tail opportunity',
-    rationale: 'Format-specific audio conversion queries have consistent volume; differentiate with real browser-based WAV/MP3 encoding, quality presets, and metadata display.',
     focusKeywords: ['audio format converter', 'mp3 to wav converter', 'wav to mp3 converter', 'online audio converter', 'audio file converter'],
   },
   '/utility-tools/video-to-audio-extractor': {
-    tier: 'medium',
-    outlook: 'moderate long-tail opportunity',
-    rationale: 'Video-to-audio extraction is a high-intent workflow for podcasters and video editors; differentiate with video preview player, quality presets, and browser-based processing.',
     focusKeywords: ['video to audio converter', 'extract audio from video', 'video to mp3 converter', 'video to wav converter', 'online audio extractor'],
   },
   '/utility-tools/converter-tools/reels-downloader': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Instagram Reels downloader has high search volume with commercial intent; differentiate with clean UX, step-by-step guide with images, clipboard paste, video preview, and server-side API proxy for reliability.',
     focusKeywords: ['instagram reels downloader', 'download instagram reels', 'instagram video downloader', 'reels saver', 'instagram reel to mp4', 'save instagram reels online'],
   },
   '/utility-tools/converter-tools/tiktok-downloader': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'TikTok downloader has very high search volume; differentiate with clean UX, step-by-step guide with images, clipboard paste, video preview, and server-side API proxy.',
     focusKeywords: ['tiktok downloader', 'download tiktok video', 'save tiktok video', 'tiktok video downloader online', 'tiktok mp4 downloader', 'tiktok link downloader'],
   },
   '/utility-tools/image-tools/aspect-ratio-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Aspect ratio calculator and image resizer has consistent search volume with design, social media, and web development intent; differentiate with dual-mode (calculator + converter), fit/crop modes, anchor grid, draggable crop, and color picker.',
     focusKeywords: ['aspect ratio calculator', 'image resizer', 'aspect ratio converter', 'crop image to ratio', '16:9 calculator', 'resize image for social media', 'youtube thumbnail size', 'instagram image size'],
   },
   '/utility-tools/image-tools/color-blindness-simulator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Color blindness simulator and accessibility testing tool has strong search intent from designers, developers, and content creators needing WCAG compliance checks; differentiate with 6 CVD types, local canvas processing, and individual download.',
     focusKeywords: ['color blindness simulator', 'accessibility testing tool', 'color vision deficiency simulator', 'protanopia simulation', 'deuteranopia simulation', 'wcag color checker', 'cvd test image', 'accessible design checker'],
   },
   '/science/calculators/dbm-watts-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Engineering conversion intent is highly specific and rewards pages with formulas, tables, and examples.',
     focusKeywords: ['dbm to watts calculator', 'watts to dbm converter', 'rf power conversion'],
     customTitle: 'dBm to Watts Calculator | Watts to dBm Power Converter',
     customDescription: 'Convert RF power from dBm to Watts and Watts to dBm. Includes calculation formulas, conversion chart table, and RMS voltage estimates based on impedance.',
   },
   '/science/calculators/dbm-milliwatts-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Niche technical intent with a formula-driven query that benefits from better supporting content.',
     focusKeywords: ['dbm to milliwatts calculator', 'mw to dbm converter', 'power conversion dbm mw'],
   },
   '/science/calculators/capacitance-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Electronics engineering and hobbyist search intent is specific and rewards pages with formulas, examples, and interactive visualizers.',
     focusKeywords: ['capacitance calculator', 'capacitor calculator', 'capacitance formula', 'energy in capacitor calculator'],
   },
   '/science/calculators/electric-flux-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Electromagnetism and physics education search intent is specific and rewards pages with dual-method calculations, interactive visualizations, and formula breakdowns.',
     focusKeywords: ['electric flux calculator', 'gauss law calculator', 'electric flux formula', 'electric field flux calculator'],
   },
   '/science/calculators/average-atomic-mass-calculator': {
-    tier: 'high',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Educational chemistry search intent is specific enough to compete with formula explanations and examples.',
     focusKeywords: ['average atomic mass calculator', 'weighted isotopic abundance calculator', 'atomic mass from isotopes'],
   },
   '/science/calculators/dilution-calculator': {
-    tier: 'high',
-    outlook: 'high-intent steady traffic; low keyword difficulty',
-    rationale: 'Dilution calculator queries (C1V1 = C2V2) have strong educational and lab intent with low competition; differentiation through 4-way solve mode (C1, V1, C2, V2), built-in unit converters (M, mM, μM, nM + L, mL, μL), animated SVG dilution visualizer, and step-by-step KaTeX calculations.',
     focusKeywords: ['dilution calculator', 'm1v1 calculator', 'dilution calculator m1v1', 'c1v1 calculator', 'c1v1 c2v2 calculator', 'solution dilution calculator', 'serial dilution calculator', 'stock solution calculator'],
   },
   '/science/calculators/ph-calculator': {
-    tier: 'high',
-    outlook: 'high-intent steady traffic; low keyword difficulty',
-    rationale: 'pH calculator queries (pH, pOH, [H+], [OH-]) have strong educational and lab intent with low competition; differentiation through 5 solve modes, interactive SVG pH scale visualizer (0–14), and step-by-step KaTeX calculations showing the full -log₁₀ derivation.',
     focusKeywords: ['ph calculator', 'poh calculator', 'ph to h+ concentration', 'h+ concentration calculator', 'chemistry ph calculator', 'acid base calculator', 'ph scale', 'ka ph calculator'],
   },
   '/health/calculators/calorie-burn-calculator': {
-    tier: 'medium',
-    outlook: 'balanced opportunity',
-    rationale: 'High interest search intent with meaningful competition, but richer activity-based examples can help.',
     focusKeywords: ['calorie burn calculator', 'calories burned calculator', 'exercise calorie calculator'],
   },
   '/knowledge/calculators/language-level-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'More specific than broad language-learning queries and well suited to structured explanatory content.',
     focusKeywords: ['language level calculator', 'language proficiency calculator', 'language skill level tool'],
   },
   '/knowledge/calculators/fuel-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Practical everyday search with strong conversion and commuting intent; differentiate with distance-unit conversion and per-person cost sharing.',
     focusKeywords: ['fuel calculator', 'fuel cost calculator', 'trip fuel calculator', 'commute fuel cost', 'gas cost estimator'],
   },
   '/knowledge/calculators/carbon-footprint-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Growing eco-conscious search intent; differentiate with multi-category tabbed inputs, personalized reduction tips, and visual gauge.',
     focusKeywords: ['carbon footprint calculator', 'co2 emissions calculator', 'personal carbon footprint', 'sustainability calculator', 'household emissions calculator'],
   },
   '/knowledge/calculators/zakat-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Steady religious finance search intent; differentiate with multi-currency support, gold/silver Nisab methods, and wealth gauge visualizer.',
     focusKeywords: ['zakat calculator', 'zakat on gold', 'nisab calculator', 'islamic charity calculator', 'zakat al mal calculator', 'zakat on silver'],
   },
   '/knowledge/calculators/average-time-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Niche but steady search for timing analysis; differentiate with outlier detection, millisecond precision, and multi-method statistics.',
     focusKeywords: ['average time calculator', 'time average calculator', 'mean median mode time', 'time statistics calculator', 'average lap time calculator'],
   },
   '/knowledge/calculators/gpa-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Very strong academic search intent; differentiate through cumulative target gap solver and interactive visual grading ring.',
     focusKeywords: ['gpa calculator', 'college gpa calculator', 'cumulative gpa calculator', 'semester gpa calculator', 'target gpa calculator'],
   },
   '/knowledge/calculators/career-assessment-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume for career compatibility assessments; differentiate via beautiful RIASEC spider web radar graph and custom keyboard-based input selectors.',
     focusKeywords: ['career assessment calculator', 'holland code calculator', 'riasec test online', 'career match calculator', 'free career test'],
   },
   '/utility-tools/word-counter': {
-    tier: 'medium',
-    outlook: 'high volume / high competition',
-    rationale: 'Huge demand but crowded SERPs with focused incumbent tools, so differentiation must be feature and content driven.',
     focusKeywords: ['word counter', 'character counter', 'sentence counter online'],
   },
   '/utility-tools/diff-checker': {
-    tier: 'high',
-    outlook: 'high volume; rankable with instant side-by-side local comparison',
-    rationale: 'Diff checker queries have strong developer/writer intent with manageable competition; differentiate with word-level inline highlighting, side-by-side and unified views, real-time local processing, and privacy-first design.',
     focusKeywords: ['diff checker online', 'text compare online', 'difference checker', 'diff tool online', 'compare text files', 'side by side diff', 'text comparison tool', 'file diff checker'],
   },
   '/utility-tools/password-generator': {
-    tier: 'high',
-    outlook: 'high volume / manageable competition',
-    rationale: 'Broad consumer demand with strong SEO potential; differentiate via entropy meter, crack-time estimates, and SVG strength widget.',
     focusKeywords: ['password generator', 'secure password generator', 'random password generator', 'strong password generator', 'create strong password'],
   },
   '/utility-tools/qr-code-generator': {
-    tier: 'high',
-    outlook: 'high volume / manageable competition',
-    rationale: 'Differentiate with premium styling features, logo embedding, gradient support, multiple input modes, and flexible download options.',
     focusKeywords: ['qr code generator', 'qr code maker', 'custom qr code', 'qr code with logo', 'free qr code generator'],
   },
   '/utility-tools/ocr-pdf-generator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Niche but high-intent use case; differentiate with full browser-side OCR, 12 language options, per-page progress, and dual TXT/DOCX download formats.',
     focusKeywords: ['ocr pdf', 'pdf text extractor', 'ocr pdf online', 'extract text from pdf', 'pdf ocr converter', 'free ocr pdf'],
   },
   '/finance/calculators/mortgage-calculator': {
-    tier: 'medium',
-    outlook: 'high volume / high competition',
-    rationale: 'Very strong intent but dominated by established financial publishers and institutions.',
     focusKeywords: ['mortgage calculator', 'monthly mortgage payment calculator', 'home loan calculator'],
   },
   '/finance/calculators/amortization-calculator': {
-    tier: 'medium',
-    outlook: 'high volume / high competition',
-    rationale: 'Strong intent for loan payoff planning; dominated by bank sites but opportunity for superior interactive schedule with extra payment simulation and CSV export.',
     focusKeywords: ['amortization calculator', 'amortization schedule', 'loan amortization', 'amortization table with extra payments'],
   },
   '/finance/calculators/loan-calculator': {
-    tier: 'medium',
-    outlook: 'high volume / high competition',
-    rationale: 'General loan planning intent with affordability angle; differentiate with income-based DTI analysis, down payment comparison, and scenario comparison.',
     focusKeywords: ['loan calculator', 'personal loan calculator', 'loan affordability calculator', 'loan payment calculator with fees', 'loan comparison'],
   },
   '/finance/calculators/currency-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Currency conversion is a high-demand search with many low-quality or ad-heavy competitors; differentiation through 170+ currency database, real-time API, and clean UX.',
     focusKeywords: ['currency converter', 'currency calculator', 'exchange rate calculator', 'currency conversion online', 'USD to EUR converter'],
   },
   '/finance/calculators/house-affordability-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'House affordability is a high-intent financial search with strong competition but room to differentiate through interactive DTI analysis, rate-based tax/insurance inputs, and scenario comparison.',
     focusKeywords: ['house affordability calculator', 'home affordability calculator', 'how much house can I afford', 'home buying calculator', 'mortgage affordability calculator'],
   },
   '/finance/calculators/compound-interest-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Compound interest is one of the highest-volume finance queries; differentiation through goal planning (required contribution to reach target FV), inflation adjustment, and per-year growth table.',
     focusKeywords: ['compound interest calculator', 'investment growth calculator', 'future value calculator', 'compound interest monthly', 'investment calculator with monthly contributions'],
   },
   '/finance/calculators/roi-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'ROI calculator queries have strong commercial intent; differentiation through real estate mode with market-specific presets for US, UK, UAE, India, Canada, and Australia with benchmark comparisons.',
     focusKeywords: ['ROI calculator', 'return on investment calculator', 'real estate ROI calculator', 'rental property ROI calculator', 'cash on cash return calculator', 'cap rate calculator'],
   },
   '/finance/calculators/business-loan-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Business loan calculators have strong small-business search intent; differentiation through compounding frequency options (monthly, daily, annually), payment frequency (weekly, bi-weekly, monthly), and itemized fee breakdown (origination, documentation, other).',
     focusKeywords: ['business loan calculator', 'business loan payment calculator', 'small business loan calculator', 'commercial loan calculator', 'business loan APR calculator'],
   },
   '/finance/calculators/credit-card-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Credit card payoff calculators have strong consumer finance intent at scale; differentiation through iterative daily-rate payoff simulation, extra payment accelerator, and goal-based required payment calculation.',
     focusKeywords: ['credit card calculator', 'credit card payoff calculator', 'credit card payment calculator', 'credit card interest calculator', 'pay off credit card calculator', 'credit card interest rate calculator', 'credit card minimum payment calculator'],
     customTitle: 'Credit Card Interest & Payoff Calculator | APR Repayment Calculator',
     customDescription: 'Calculate credit card interest, monthly payments, and APR payoff timeline. Simulate extra repayments to clear credit card debt faster with 100% private browser calculations.',
   },
   '/finance/calculators/investment-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Investment calculators have high search volume with strong commercial intent; differentiation through five distinct asset modes (stocks, real estate, collectibles, cars, watches) with contextual defaults, six real estate market presets (US, UK, UAE, India, Canada, Australia), iterative year-by-year simulation that handles negative depreciation, and inflation-adjusted real value.',
     focusKeywords: ['investment calculator', 'investment growth calculator', 'stocks and funds calculator', 'real estate investment calculator', 'collectibles investment calculator', 'car depreciation calculator', 'watch investment calculator', 'multi asset investment calculator'],
   },
   '/finance/calculators/tax-calculator': {
-    tier: 'high',
-    outlook: 'extremely high volume / year-round search with Q1 peak',
-    rationale: 'Tax calculators are among the highest-volume finance tools, competing with major tax prep brands; differentiation through 3-scenario what-if analysis, auto standard vs itemized deduction comparison, all 50 states + DC coverage, per-bracket marginal breakdown visualization, and FICA (payroll tax) inclusion for a complete picture of tax burden.',
     focusKeywords: ['tax calculator', 'income tax calculator', 'federal tax calculator', 'state tax calculator', 'tax bracket calculator', 'effective tax rate calculator', 'marginal tax rate', 'payroll tax calculator', 'FICA calculator', 'what if tax calculator', 'tax percentage calculator', 'total tax calculator'],
   },
   '/finance/calculators/retirement-calculator': {
-    tier: 'high',
-    outlook: 'extremely high volume / year-round search with long-term planning intent',
-    rationale: 'Retirement calculators are one of the highest-volume personal finance tools; differentiation through readiness score, adjustable safe withdrawal rate (3/4/5%), Social Security toggle with monthly benefit input, age-by-age growth table, starting age impact analysis showing the cost of waiting, required monthly contribution goal planning, and compound growth breakdown.',
     focusKeywords: ['retirement calculator', 'retirement savings calculator', '401k calculator', 'IRA calculator', 'retirement planning calculator', 'how much do I need to retire', '4 rule calculator', 'FIRE calculator', 'social security calculator', 'retirement age calculator'],
   },
   '/finance/calculators/sales-tax-calculator': {
-    tier: 'medium',
-    outlook: 'steady year-round volume with retail season peaks',
-    rationale: 'Sales tax calculators have consistent search demand with peak during holiday shopping seasons; differentiation through dual forward/reverse modes, all 50 states + DC base rate presets with local tax add-on, multi-rate scenario comparison, per-item and bulk tax analysis.',
     focusKeywords: ['sales tax calculator', 'sales tax rate', 'reverse sales tax calculator', 'state sales tax', 'local sales tax', 'tax rate by state', 'item price calculator', 'tax amount calculator', 'combined sales tax rate'],
   },
   '/finance/calculators/debt-payoff-calculator': {
-    tier: 'high',
-    outlook: 'very high volume / year-round search with debt management intent',
-    rationale: 'Debt payoff calculators have strong consumer finance intent; differentiation through debt type presets (credit card, personal loan, auto loan, student loan, etc.) with auto-filled rates, payment frequency options (monthly, bi-weekly, weekly), side-by-side accelerator comparison showing interest and time saved, interest-only payment warning, and period-by-period payoff schedule.',
     focusKeywords: ['debt payoff calculator', 'debt payment calculator', 'pay off debt calculator', 'debt reduction calculator', 'extra payment calculator', 'debt payoff schedule', 'monthly debt payment calculator', 'biweekly payment calculator'],
   },
   '/finance/calculators/future-value-calculator': {
-    tier: 'medium',
-    outlook: 'steady year-round volume with investment planning and savings growth search intent',
-    rationale: 'Future value calculators serve investors, savers, and students projecting investment growth and savings accumulation; differentiation through dual Lump Sum and Annuity modes, compounding frequency options (annually, semi-annually, quarterly, monthly), annuity payment timing toggle (end/beginning), compound vs simple interest comparison, what-if analysis with 5 rate variations from -2% to +2% from the base rate, effective annual rate display, and year-by-year growth schedule table.',
     focusKeywords: ['future value calculator', 'FV calculator', 'investment growth calculator', 'future value of annuity calculator', 'lump sum future value', 'compound interest future value', 'savings growth calculator', 'FV of annuity due', 'investment projection calculator', 'compound vs simple interest calculator'],
   },
   '/finance/calculators/present-value-calculator': {
-    tier: 'medium',
-    outlook: 'steady year-round volume with investment analysis and financial planning search intent',
-    rationale: 'Present value calculators serve investors, analysts, and finance students performing discounted cash flow analysis, bond valuation, and investment appraisal; differentiation through dual Lump Sum and Annuity modes, compounding frequency options (annually, semi-annually, quarterly, monthly), annuity payment timing toggle (end/beginning), what-if analysis with 5 rate scenarios ranging from -2% to +2% from the base rate, discount factor display, effective annual rate calculation, and year-by-year discount schedule table.',
     focusKeywords: ['present value calculator', 'PV calculator', 'discounted cash flow calculator', 'present value of future amount', 'present value of annuity calculator', 'lump sum present value', 'discount factor calculator', 'PV of future cash flows', 'time value of money calculator', 'net present value calculator'],
   },
   '/finance/calculators/etsy-fee-calculator': {
-    tier: 'high',
-    outlook: 'high volume / Etsy seller search with strong commercial intent',
-    rationale: 'Etsy fee calculators have high sustained search demand from Etsy sellers calculating profitability; differentiation through dynamic doughnut chart showing where revenue goes, offsite ads fee tiers (none/12%/15%), itemized fee breakdown (transaction, listing, payment processing, offsite ads), profit margin percentage, and a warning banner for unprofitable sales. Etsy regularly updates fee structures so the tool has strong recurring engagement.',
     focusKeywords: ['etsy fee calculator', 'etsy profit calculator', 'etsy fees 2025', 'etsy transaction fee', 'etsy seller calculator', 'etsy profit margin calculator', 'etsy listing fee', 'how much does etsy take', 'etsy payment processing fee', 'etsy offsite ads fee', 'etsy seller fees', 'etsy pricing calculator'],
   },
   '/finance/calculators/down-payment-calculator': {
-    tier: 'medium',
-    outlook: 'steady year-round volume with home buying and mortgage planning search intent',
-    rationale: 'Down payment calculators have consistent demand from home buyers planning mortgage financing; differentiation through multi-scenario comparison (10%/20%/25% down viewed side-by-side with your plan), PMI threshold analysis at 20% with monthly/annual cost, LTV ratio tracking, break-even analysis for extra down payment showing monthly savings and months to recoup, closing cost integration, and a full down payment reference table showing 3.5% FHA through 25%+ large down payment with all key metrics per option.',
     focusKeywords: ['down payment calculator', 'home down payment calculator', 'mortgage down payment calculator', 'down payment percentage', 'PMI calculator', 'how much down payment for house', '20 percent down payment', 'FHA down payment', 'conventional loan down payment', 'house down payment calculator'],
   },
   '/finance/calculators/debt-income-calculator': {
-    tier: 'medium',
-    outlook: 'steady year-round volume with mortgage and loan qualification search intent',
-    rationale: 'Debt-to-income ratio calculators have consistent demand from mortgage applicants, loan seekers, and financial health assessors; differentiation through dual front-end (housing) and back-end (total) DTI analysis, 4 income sources and 9 debt categories each with monthly/annual frequency toggle, lender guideline comparison table (Conventional 28/36, QM 28/43, FHA 31/50), visual DTI gauge with color-coded zones, affordability analysis at target DTI thresholds (28%, 36%, 43%), what-if analysis showing debt reduction or income increase needed to reach targets, and full income/debt breakdown tables.',
     focusKeywords: ['debt to income calculator', 'debt to income ratio calculator', 'DTI calculator', 'debt income ratio', 'front end DTI', 'back end DTI', 'mortgage DTI calculator', 'loan qualification calculator', 'housing debt ratio calculator', 'DTI ratio by loan type'],
   },
   '/finance/calculators/rental-property-calculator': {
-    tier: 'high',
-    outlook: 'steady year-round volume with strong real estate investor search intent',
-    rationale: 'Rental property calculators have consistent demand from real estate investors for cash flow analysis, ROI projection, and property comparison; differentiation through comprehensive operating expense breakdown (tax, insurance, maintenance, management fee), repair scenario toggle (move-in ready vs needs repairs), loan financing with full amortization and remaining balance, dual sale projection modes (appreciation vs known price), 5 investor benchmark categories (cash-on-cash return, cap rate, vacancy rate, expense ratio, DSCR) with Excellent/Good/Fair/Poor ranges, break-even rent calculation, and year-by-year projection showing rent growth, expenses, NOI, cumulative cash flow, property value, and equity over the full holding period.',
     focusKeywords: ['rental property calculator', 'real estate investment calculator', 'rental income calculator', 'cash flow calculator real estate', 'cap rate calculator', 'cash on cash return calculator', 'rental property ROI calculator', 'property investment analysis', 'DSCR calculator', 'break even rent calculator', 'real estate pro forma'],
   },
   '/finance/calculators/budget-calculator': {
-    tier: 'medium',
-    outlook: 'steady year-round volume with personal finance and budgeting intent',
-    rationale: 'Budget calculators have consistent demand for personal finance management and expense tracking; differentiation through 4 budget rule presets (50/30/20, 70/20/10, 60/20/20, Custom), 10 expense categories with per-category recommended percentage ranges, health score (0-100), DTI ratio, housing affordability analysis, budget rule comparison table showing actual vs target per bucket, and per-category status indicators against recommended ranges.',
     focusKeywords: ['budget calculator', 'monthly budget calculator', '50 30 20 calculator', 'budget planner', 'expense tracker', 'personal budget calculator', 'budgeting tool', '50/30/20 rule calculator', '70 20 10 budget', '60 20 20 budget'],
   },
   '/finance/calculators/insurance-calculator': {
-    tier: 'medium',
-    outlook: 'steady year-round volume with personal finance search intent',
-    rationale: 'Insurance calculators have consistent demand for coverage analysis, premium estimation, and needs assessment; differentiation through dual Analyze Policy / Needs Assessment modes, 6 insurance types with auto-filled typical values, risk scoring with location-based modifiers (US states with high-risk markers plus international locations), value rating with type-specific thresholds, deductible-adjusted coverage-to-premium ratio, and 3-policy comparison table.',
     focusKeywords: ['insurance calculator', 'insurance premium calculator', 'coverage calculator', 'insurance needs calculator', 'insurance comparison tool', 'life insurance calculator', 'auto insurance calculator', 'home insurance calculator', 'health insurance calculator', 'disability insurance calculator', 'renters insurance calculator'],
   },
   '/health/calculators/bmi-calculator': {
-    tier: 'medium',
-    outlook: 'high volume / high competition',
-    rationale: 'Very popular search with strong institutional competitors, but still worth deep content and schema support.',
     focusKeywords: ['bmi calculator', 'body mass index calculator', 'calculate bmi online'],
   },
   '/health/calculators/ideal-body-weight-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Niche health search with specific intent around ideal weight formulas; less competition than general BMI queries.',
     focusKeywords: ['ideal weight calculator', 'ideal body weight calculator', 'ideal weight for height', 'ideal weight by age and height'],
     customTitle: 'Ideal Body Weight Calculator | IBW Formula for Height & Age',
     customDescription: 'Calculate your ideal body weight using Devine, Robinson, Miller, Hamwi, and BMI-based formulas. Get a complete comparison of healthy weight ranges.',
   },
   '/health/calculators/diabetes-risk-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Diabetes risk tools have strong health-conscious search intent with less competition than weight-related queries.',
     focusKeywords: ['diabetes risk calculator', 'diabetes risk test', 'type 2 diabetes risk', 'ada diabetes risk test'],
   },
   '/health/calculators/tdee-calculator': {
-    tier: 'high',
-    outlook: 'huge search volume for fitness calculators; rankable with clean macro breakdown and goal-based calorie targets',
-    rationale: 'TDEE queries have massive fitness and weight management search volume; differentiate with simultaneous Cut/Maintain/Bulk calorie targets, customized macro grams per goal, optional body fat integration, and clean visual comparison.',
     focusKeywords: ['tdee calculator', 'total daily energy expenditure', 'bmr calculator', 'maintenance calories', 'cutting calories', 'bulking calories', 'macro calculator', 'tdee with body fat', 'calorie calculator for cutting', 'fitness calorie calculator'],
   },
   '/knowledge/calculators/habit-formation-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Habit formation tools have steady demand from self-improvement audiences. Personalized tips and factor breakdown provide differentiation from basic calculators.',
     focusKeywords: ['habit formation calculator', 'how long to build a habit', 'habit tracker estimate', 'habit building calculator'],
   },
   '/knowledge/calculators/wpm-calculator': {
-    tier: 'medium',
-    outlook: 'good long-tail opportunity',
-    rationale: 'Typing speed tests have steady demand from students and professionals. Custom text option and real-time stats differentiate from basic WPM tools.',
     focusKeywords: ['wpm calculator', 'typing speed test', 'words per minute test', 'typing accuracy calculator'],
   },
   '/knowledge/calculators/age-calculator': {
-    tier: 'medium',
-    outlook: 'high volume / high competition',
-    rationale: 'Demand is strong, but many focused sites already target exact-age queries with broad feature sets.',
     focusKeywords: ['age calculator', 'calculate age online', 'exact age calculator'],
   },
   '/knowledge/calculators/trauma-assessment-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume for clinically backed trauma screener assessments and PTSD claim/compensation calculators; differentiate with custom IES-R subscale progress bars and Gemini-powered coping narratives.',
     focusKeywords: ['trauma assessment calculator', 'ies-r calculator', 'ptsd check calculator', 'free trauma test', 'ptsd claim calculator', 'ptsd compensation calculator', 'ptsd screening tool', 'ptsd test online', 'ptsd calculator', 'ptsd score calculator', 'ptsd severity calculator'],
     customTitle: 'Trauma & PTSD Claim Calculator | Severity Screening Tool',
     customDescription: 'Screen PTSD severity levels using the clinical IES-R score assessment. Calculate potential VA claim compensation estimates with immediate coping plans.',
   },
   '/knowledge/calculators/anxiety-assessment-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume for clinically backed anxiety screener assessments; differentiate with custom anxiety subscale progress bars, KaTeX math steps, and Gemini-powered coping narratives.',
     focusKeywords: ['anxiety assessment calculator', 'anxiety screener online', 'ham-a calculator', 'free anxiety test', 'anxiety severity calculator', 'anxiety claim calculator', 'anxiety compensation calculator', 'anxiety score calculator', 'anxiety test online free', 'ptsd anxiety calculator'],
   },
   '/knowledge/calculators/mbti-calculator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume for personality testing and profiling; differentiate with deep AI analysis, cognitive stack mapping, and printable PDF reports.',
     focusKeywords: ['mbti calculator', 'mbti test online', 'personality type calculator', 'free mbti assessment', 'myers briggs calculator'],
   },
   '/knowledge/calculators/zodiac-moon-phase': {
-    tier: 'high',
-    outlook: 'extremely viral, high social traffic potential; low keyword difficulty for long-tail astrology queries',
-    rationale: 'Zodiac and moon phase queries have strong lifestyle/astrology intent with high social shareability; differentiate with interactive celestial visualizations, personalized birth chart readings, and today moon phase bonus.',
     focusKeywords: ['zodiac sign calculator', 'moon phase birthday calculator', 'zodiac sign finder', 'moon phase today', 'astrology birth chart', 'moon phase on my birthday', 'what is my zodiac sign'],
   },
   '/knowledge/calculators/chronological-age-calculator': {
-    tier: 'high',
-    outlook: 'strong clinical and educational search intent with low competition for corrected age queries',
-    rationale: 'Chronological age calculator queries are heavily used by child psychologists, speech-language pathologists, and early intervention specialists for developmental assessment scoring; differentiate with corrected age for prematurity, exact Y:M:D format, decimal age for formula scoring, and clinical-grade step-by-step.',
     focusKeywords: ['chronological age calculator', 'corrected age calculator', 'adjusted age calculator', 'gestational age correction', 'chronological age for developmental assessment', 'age calculator for bayley', 'age calculator for asq', 'premature corrected age'],
   },
   '/utility-tools/image-tools/image-to-webp-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Specific developer/creator intent with a clear browser-based utility conversion workflow.',
     focusKeywords: ['image to webp converter', 'convert images to webp online', 'convert jpg png to webp', 'free batch webp converter'],
   },
   '/utility-tools/image-tools/image-converter': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Broad format conversion utility covering common, RAW, and design formats; differentiate with 30+ input formats, client-side privacy, and batch processing.',
     focusKeywords: ['image converter', 'convert png to jpg', 'image format converter', 'raw to jpg converter', 'heic to jpg converter', 'psd to png converter', 'free image converter online'],
   },
   '/utility-tools/genz-translator': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume for fun and practical slang translation and decoding with clear, context-aware AI output.',
     focusKeywords: ['gen z translator', 'gen z slang translator', 'slang decoder', 'internet slang translator', 'ai slang translator', 'gen z meaning tool'],
   },
   '/utility-tools/converter-tools/video-to-gif': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume for client-side, browser-based video-to-gif converters; differentiate with customizable FPS (up to 60 FPS), crop timeline sliders, size adjusters, and zero server upload privacy.',
     focusKeywords: ['video to gif', 'video to gif converter', 'convert video to gif online', 'smooth video to gif', '60 fps video to gif'],
   },
   '/utility-tools/image-tools/gif-compressor': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search intent for client-side animated GIF compression tools to reduce file size without installing software; differentiate with lossy compression factors, frame skipping sliders, and color reduction controls.',
     focusKeywords: ['gif compressor', 'compress gif online', 'reduce gif size', 'lossy gif compression', 'make gif smaller'],
   },
   '/utility-tools/image-tools/gif-background-remover': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'High search volume for browser-based transparent GIF generators; differentiate with multi-frame canvas color extraction, alpha threshold adjustments, and zero server storage privacy.',
     focusKeywords: ['gif background remover', 'remove background from gif', 'make gif background transparent', 'transparent gif maker online', 'change gif background'],
   },
   '/utility-tools/converter-tools/video-compressor': {
-    tier: 'high',
-    outlook: 'high volume with strong developer and creator intent; manageable competition for long-tail codec/CRF queries',
-    rationale: 'Video compressor queries have broad creator demand; differentiate with full ffmpeg.wasm-powered codec selection (H.264, H.265, VP9), CRF slider, resolution presets, trim controls, side-by-side comparison, and privacy-first 100% local processing.',
     focusKeywords: ['video compressor online', 'compress video without uploading', 'ffmpeg wasm video converter', 'video codec converter', 'h.264 compressor', 'h.265 hevc converter', 'vp9 webm converter', 'crf video quality', 'compress video for discord', 'compress video for twitter'],
   },
   '/utility-tools/exif-data-remover': {
-    tier: 'high',
-    outlook: 'growing privacy-driven search volume; low competition for client-side-only tools',
-    rationale: 'EXIF removal queries have strong privacy and security intent with low competition; differentiate with full exifr-powered metadata parsing (camera, GPS, date, software), 100% local canvas-based stripping, clear file size comparison, and privacy-first messaging.',
     focusKeywords: ['exif data remover', 'remove exif data from image', 'remove metadata from photo', 'exif viewer and remover', 'strip exif online', 'remove gps data from photo', 'clear image metadata', 'exif cleaner', 'privacy image tool', 'remove camera info from photo'],
   },
 };
@@ -673,206 +341,90 @@ const normalizePath = (pathname: string = '/') => {
   return pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
 };
 
-const titleCase = (value: string = '') =>
-  value
-    .split(/[-/\s]+/)
-    .filter(Boolean)
-    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
-    .join(' ');
+const getSeoOverride = (tool: any): SeoOverride => SEO_OVERRIDES[normalizePath(tool.url)] || {};
 
-const routeWords = (tool: any) =>
-  normalizePath(tool.url)
-    .split('/')
-    .filter(Boolean)
-    .flatMap((part) => part.split('-'))
-    .filter((part) => !['calculators', 'calculator', 'tools', 'tool'].includes(part));
+// The root layout adds " | Tuitility" to every title, so do not add the site name here.
+const buildToolTitle = (tool: any) =>
+  toolGuides[tool.url]?.title || getSeoOverride(tool).customTitle || `${tool.name} - Free Online ${tool.category} Tool`;
 
-const detectToolKind = (tool: any) => {
-  const lowerName = tool.name.toLowerCase();
-  if (lowerName.includes('converter')) return 'converter';
-  if (lowerName.includes('generator')) return 'generator';
-  if (lowerName.includes('translator')) return 'translator';
-  if (lowerName.includes('downloader')) return 'downloader';
-  if (lowerName.includes('scanner')) return 'scanner';
-  if (lowerName.includes('organizer')) return 'organizer';
-  if (lowerName.includes('merger')) return 'merger';
-  if (lowerName.includes('splitter')) return 'splitter';
-  return 'calculator';
+const MAX_DESCRIPTION = 158;
+
+const buildToolDescription = (tool: any, overview: string[]) => {
+  const written = toolGuides[tool.url]?.description || getSeoOverride(tool).customDescription;
+  if (written) return written;
+
+  // Use the page's own opening sentence, without markdown links. Fall back to the short description.
+  const text = (overview[0] || '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+  const sentence = text.match(/^.*?[.!?](?=\s|$)/)?.[0] || '';
+  if (!sentence || sentence.includes('$')) return tool.desc;
+  if (sentence.length <= MAX_DESCRIPTION) return sentence;
+  const cut = sentence.slice(0, MAX_DESCRIPTION);
+  return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:(\u2014\u2013-]+$/, '')}…`;
 };
 
-const getPriorityProfile = (tool: any): any => SEO_PRIORITY_OVERRIDES[normalizePath(tool.url) as keyof typeof SEO_PRIORITY_OVERRIDES] || {
-  tier: 'baseline',
-  outlook: 'standard opportunity',
-  rationale: 'This page can still rank for long-tail searches when the content stays specific, useful, and internally connected.',
-  focusKeywords: [],
+const SCHEMA_CATEGORY: Record<string, string> = {
+  Math: 'EducationalApplication',
+  Science: 'EducationalApplication',
+  Knowledge: 'EducationalApplication',
+  Finance: 'FinanceApplication',
+  Health: 'HealthApplication',
+  Utility: 'UtilitiesApplication',
 };
 
-const buildToolTitle = (tool: any) => {
-  const priority = getPriorityProfile(tool);
-  if (priority.customTitle) {
-    return priority.customTitle;
-  }
-  return `${tool.name} - Free Online ${tool.category} Tool | ${SITE_NAME}`;
+// Neighbouring tools in the same category, so links are spread across all tools
+// instead of every page pointing at the same first six.
+const getRelatedTools = (tool: any) => {
+  const siblings = allTools.filter((candidate) => candidate.category === tool.category);
+  const start = siblings.findIndex((candidate) => candidate.url === tool.url);
+  return Array.from({ length: Math.min(6, siblings.length - 1) }, (_, i) => siblings[(start + 1 + i) % siblings.length]);
 };
 
-const buildToolDescription = (tool: any) => {
-  const priority = getPriorityProfile(tool);
-  if (priority.customDescription) {
-    return priority.customDescription;
-  }
-  const kind = detectToolKind(tool);
-  const base = tool.desc.charAt(0).toLowerCase() + tool.desc.slice(1);
-  const focus = priority.focusKeywords[0] ? ` Optimized for searches like "${priority.focusKeywords[0]}".` : '';
-  return `Use Tuitility's ${tool.name.toLowerCase()} to ${base}. Fast, free, mobile-friendly ${kind} with practical guidance, clearer results, related examples, and search-friendly support content.${focus}`;
-};
-
-const buildToolKeywords = (tool: any) => {
-  const playbook = CATEGORY_PLAYBOOK[tool.category as keyof typeof CATEGORY_PLAYBOOK] || CATEGORY_PLAYBOOK.Utility;
-  const priority = getPriorityProfile(tool);
-  const words = routeWords(tool).map(titleCase);
-  const candidates = [
-    tool.name,
-    `${tool.name} online`,
-    `free ${tool.name.toLowerCase()}`,
-    `${tool.name.toLowerCase()} free`,
-    `${tool.name.toLowerCase()} ${detectToolKind(tool)}`,
-    `${tool.category.toLowerCase()} ${detectToolKind(tool)}`,
-    `${tool.category.toLowerCase()} tools`,
-    ...playbook.searchTerms.map((term: string) => `${tool.name.toLowerCase()} ${term}`),
-    ...words.map((word: string) => `${word.toLowerCase()} ${detectToolKind(tool)}`),
-    ...priority.focusKeywords,
-    SITE_NAME,
-  ];
-
-  return Array.from(new Set(candidates.map((entry) => entry.trim()).filter(Boolean)));
-};
-
-const buildHowToSteps = (tool: any) => {
-  const workflow = FUNCTIONALITY_PLAYBOOK[detectToolKind(tool) as keyof typeof FUNCTIONALITY_PLAYBOOK]?.workflow || FUNCTIONALITY_PLAYBOOK.calculator.workflow;
-  return workflow.map((step: string, index: number) => `${index + 1}. ${step.charAt(0).toUpperCase() + step.slice(1)} using the ${tool.name.toLowerCase()}.`);
-};
-
-const buildBenefits = (tool: any) => {
-  const playbook = CATEGORY_PLAYBOOK[tool.category as keyof typeof CATEGORY_PLAYBOOK] || CATEGORY_PLAYBOOK.Utility;
-  const functionality = FUNCTIONALITY_PLAYBOOK[detectToolKind(tool) as keyof typeof FUNCTIONALITY_PLAYBOOK] || FUNCTIONALITY_PLAYBOOK.calculator;
-  return [
-    `${tool.name} is designed to ${tool.desc.charAt(0).toLowerCase() + tool.desc.slice(1)} without sending users through a confusing workflow.`,
-    `It combines ${functionality.featureLead}, readable output, and internal links so users can move from question to answer faster.`,
-    `It helps ${playbook.audience[0]} and ${playbook.audience[1]} move from raw inputs to usable answers quickly.`,
-    `Because it sits inside ${SITE_NAME}, the tool connects naturally with adjacent ${tool.category.toLowerCase()} pages and supporting resources.`,
-  ];
-};
-
-const buildOverview = (tool: any) => {
-  const playbook = CATEGORY_PLAYBOOK[tool.category as keyof typeof CATEGORY_PLAYBOOK] || CATEGORY_PLAYBOOK.Utility;
-  const kind = detectToolKind(tool);
-  return [
-    `The ${tool.name} is a free online ${kind} built to ${tool.desc.charAt(0).toLowerCase() + tool.desc.slice(1)}. Whether you need ${tool.url.includes('calculator') ? 'a fast, accurate calculation' : 'a reliable conversion'}, this tool helps you get the right result without the usual friction. Instead of making users hunt for scattered formulas, settings, or file steps, this page keeps the core workflow in one place so results are faster to reach and easier to trust.`,
-    `${SITE_NAME} positions this tool for practical use, not just one-off calculations. That means the page is useful for ${playbook.useCases.join(', ')}, while also connecting users to related ${tool.category.toLowerCase()} tools when they want to go further.`,
-  ];
-};
-
-const buildFunctionalitySummary = (tool: any) => {
-  const functionality = FUNCTIONALITY_PLAYBOOK[detectToolKind(tool) as keyof typeof FUNCTIONALITY_PLAYBOOK] || FUNCTIONALITY_PLAYBOOK.calculator;
-  return [
-    `This ${detectToolKind(tool)} focuses on ${functionality.featureLead}, which means the page is structured around a clear input area, a focused ${functionality.outputLabel}, and a short path from first interaction to useful output.`,
-    `Users searching for ${tool.name.toLowerCase()} usually want a fast answer, but they also need enough surrounding context to trust what they are seeing. That is why this page pairs the live tool with supporting sections, usage guidance, FAQs, and related links.`,
-  ];
-};
-
-const buildCapabilities = (tool: any) => {
-  const kind = detectToolKind(tool);
-  const label = kind === 'calculator' ? 'calculation' : kind;
-  return [
-    `Handle the core ${label} workflow directly in the browser.`,
-    `Support repeat use when users need to compare more than one scenario or input set.`,
-    `Expose results in a way that is easy to scan, copy, or continue working from.`,
-    `Connect the current task to related ${tool.category.toLowerCase()} pages for deeper follow-up.`,
-  ];
-};
-
-const buildWhenToUse = (tool: any) => {
-  const playbook = CATEGORY_PLAYBOOK[tool.category as keyof typeof CATEGORY_PLAYBOOK] || CATEGORY_PLAYBOOK.Utility;
-  return [
-    `Use the ${tool.name} when you want to ${tool.desc.charAt(0).toLowerCase() + tool.desc.slice(1)} without leaving the browser.`,
-    `It is especially useful during ${playbook.useCases[0]}, ${playbook.useCases[1]}, and any workflow where fast comparison matters.`,
-    `This page is also a good fit for users who prefer a lightweight online tool instead of opening a spreadsheet, calculator app, or desktop utility.`,
-  ];
-};
-
-const buildTips = (tool: any) => {
-  const playbook = CATEGORY_PLAYBOOK[tool.category as keyof typeof CATEGORY_PLAYBOOK] || CATEGORY_PLAYBOOK.Utility;
-  return [
-    ...playbook.tips,
-    `Save time by using the ${tool.name.toLowerCase()} together with related ${tool.category.toLowerCase()} tools on ${SITE_NAME}.`,
-  ];
-};
-
-const buildMistakes = (tool: any) => {
-  const playbook = CATEGORY_PLAYBOOK[tool.category as keyof typeof CATEGORY_PLAYBOOK] || CATEGORY_PLAYBOOK.Utility;
-  return [
-    ...playbook.pitfalls,
-    `Using the ${tool.name.toLowerCase()} without checking whether the result matches your actual goal or context.`,
-  ];
-};
-
-const buildSearchIntent = (tool: any) => {
-  const priority = getPriorityProfile(tool);
-  return [
-    `This page is optimized for users who already know what they want and are searching with specific intent, such as "${priority.focusKeywords[0] || `${tool.name.toLowerCase()} online`}".`,
-    `That matters because search engines tend to reward pages that align tightly with one job to be done, explain the workflow clearly, and satisfy the query without unnecessary friction.`,
-    `For broader queries in this space, stronger ranking usually depends on clearer internal linking, better examples, more complete FAQs, and unique support content around the tool itself.`,
-  ];
-};
-
-const buildFaqs = (tool: any) => {
-  const kind = detectToolKind(tool);
-  const playbook = CATEGORY_PLAYBOOK[tool.category as keyof typeof CATEGORY_PLAYBOOK] || CATEGORY_PLAYBOOK.Utility;
-  return [
-    {
-      question: `What does the ${tool.name.toLowerCase()} do?`,
-      answer: `The ${tool.name} helps users ${tool.desc.charAt(0).toLowerCase() + tool.desc.slice(1)}. It is designed for quick browser-based use so results are easy to access on desktop or mobile.`,
-    },
-    {
-      question: `Who should use this ${kind}?`,
-      answer: `This page is useful for ${playbook.audience.slice(0, 3).join(', ')}, and anyone who wants a faster way to work through ${tool.category.toLowerCase()} tasks online.`,
-    },
-    {
-      question: `Is the ${tool.name.toLowerCase()} free to use?`,
-      answer: `Yes. Tuitility provides the ${tool.name} as a free online tool so users can run calculations, conversions, or checks without installing extra software.`,
-    },
-    {
-      question: `Can I use this ${tool.name.toLowerCase()} on mobile?`,
-      answer: `Yes. The page is designed to work on phones, tablets, and desktop browsers, making it easier to use the tool wherever you need it.`,
-    },
-    {
-      question: `What should I double-check before relying on the result?`,
-      answer: `Double-check your inputs, units, formatting, and scenario assumptions. The tool is built to speed up the workflow, but the quality of the result still depends on entering the right information.`,
-    },
-    {
-      question: `What should I do after using the ${tool.name.toLowerCase()}?`,
-      answer: `After reviewing your output, compare additional scenarios, validate key assumptions, and explore related ${tool.category.toLowerCase()} tools if you need a more complete workflow.`,
-    },
-  ];
+// Overviews for tools that do not have a longer one below.
+const SHORT_OVERVIEWS: Record<string, string[]> = {
+  '/math/calculators/fraction-calculator': [
+    'Add, subtract, multiply or divide two, three or four fractions in one go and see each step. Addition and subtraction need a common denominator first, while multiplication and division do not, which is where most mistakes happen.',
+    'For example, 1/2 + 1/3 becomes 3/6 + 2/6 = 5/6. Adding the tops and bottoms directly would give 2/5, which is less than the 1/2 you started with. If you only need the shared denominator, use the [LCD Calculator](/math/calculators/lcd-calculator).',
+  ],
+  '/math/calculators/percentage-calculator': [
+    'Pick the sentence that matches your question, such as “What is P% of X?”, “Y is what % of X?” or “X minus what % is Y?”, and fill in the numbers. This avoids having to decide which value to divide by.',
+    'Percentage changes do not cancel out: a price of 100 that rises 20% and then falls 20% ends at 96, because the second change is taken from 120. To turn a percentage into a fraction, use [Percent to Fraction](/math/calculators/percent-to-fraction-calculator).',
+  ],
+  '/math/calculators/decimal-to-fraction-calculator': [
+    'Turn a decimal into a fraction in lowest terms, including repeating decimals. For a decimal that ends, the digits go over a power of ten and are simplified: 0.375 is 375/1000, which reduces to 3/8.',
+    'Repeating decimals need a different method. Switch on the repeating option and enter the fixed and repeating digits separately, so 0.1666… is entered as 0.1 and 6, and gives 1/6. Typing 0.1667 instead gives 1667/10000, which is close but not the same number.',
+  ],
+  '/math/calculators/lcm-calculator': [
+    'Find the least common multiple of a list of numbers and compare three ways of getting there: prime factors, listing multiples and the division ladder.',
+    'For 12, 18 and 20, the prime factors are 2²×3, 2×3² and 2²×5. Taking the highest power of each prime gives 2²×3²×5 = 180. The LCM tells you when repeating events line up, such as buses that leave every 12, 18 and 20 minutes.',
+  ],
+  '/math/calculators/binary-calculator': [
+    'Do arithmetic on binary numbers, or convert between binary, octal, decimal and hexadecimal. You can also flip individual bits and watch the value change.',
+    'Each place in binary is worth twice the one to its right, so 101010 is 32 + 8 + 2 = 42. For long numbers, group the bits in fours from the right: each group is one hexadecimal digit, so 0010 1010 is 2A.',
+  ],
+  '/math/calculators/lcd-calculator': [
+    'Find the lowest common denominator of two or more fractions and see each one rewritten with it. The LCD is the least common multiple of the denominators.',
+    'For 1/6 and 3/8 the LCD is 24, giving 4/24 and 9/24. Multiplying the denominators gives 48, which also works but leaves more simplifying to do. To go on and add them, use the [Fraction Calculator](/math/calculators/fraction-calculator).',
+  ],
+  '/knowledge/calculators/gpa-calculator': [
+    'Work out a semester GPA from your grades and credits, or combine it with your earlier results for a cumulative GPA. You can also enter a target and see the average you would need to reach it.',
+    'GPA is weighted by credits. An A (4.0) in a 4-credit course and a C (2.0) in a 2-credit course give (16 + 4) ÷ 6 = 3.33, not 3.0. Schools differ on plus and minus grades, so check your own grading scale before you rely on the result.',
+  ],
+  '/knowledge/calculators/zakat-calculator': [
+    'Estimate zakat at 2.5% of your net zakatable wealth, counting cash, gold, silver, investments and business assets, less short-term debts. Zakat is due only if the total reaches the nisab threshold and has been held for a lunar year.',
+    'You can use the gold nisab (87.48 g) or the silver nisab (612.36 g). The silver threshold is much lower, so more people qualify under it. Metal prices in this calculator are fixed, so compare the nisab shown with today’s price. Scholars differ on points such as jewellery and retirement accounts, so ask one you trust about your own case.',
+  ],
 };
 
 export const getToolContent = (tool: any) => {
   if (!tool) return null;
 
-  const categoryKey = (tool.category in CATEGORY_PLAYBOOK ? tool.category : 'Utility') as keyof typeof CATEGORY_PLAYBOOK;
-  const priority = getPriorityProfile(tool);
-  const relatedTools = allTools
-    .filter((candidate) => candidate.category === tool.category && candidate.url !== tool.url)
-    .slice(0, 6);
-  const kind = detectToolKind(tool);
-  const functionality = FUNCTIONALITY_PLAYBOOK[kind] || FUNCTIONALITY_PLAYBOOK.calculator;
+  const guide = toolGuides[tool.url];
+  let overview: string[] = SHORT_OVERVIEWS[tool.url] || [`${tool.desc}.`];
+  let faqs: { question: string; answer: string }[] = [];
 
-  let overview = buildOverview(tool);
-  let faqs = buildFaqs(tool);
   if (tool.url === '/math/calculators/decimal-calculator') {
     overview = [
-      `The Decimal Calculator is a free online tool built to perform decimal arithmetic operations (+, -, *, /). Instead of making users hunt for scattered formulas, this page keeps the core workflow in one place. If you need to convert your results, you can also use our [Decimal to Fraction Calculator](/math/calculators/decimal-to-fraction-calculator) for exact fractional values, or use our [Derivative Calculator](/math/calculators/derivative-calculator) and [Integral Calculator](/math/calculators/integral-calculator) to evaluate calculus operations numerically.`,
-      `Tuitility positions this tool for practical use. That means it is helpful for classroom practice, exam preparation, and everyday conversions, while also connecting users to related math tools when they want to go further.`,
+      `The Decimal Calculator is a free online tool built to perform decimal arithmetic operations (+, -, *, /). It lines up decimal places for you and shows each step. If you need to convert your results, you can also use our [Decimal to Fraction Calculator](/math/calculators/decimal-to-fraction-calculator) for exact fractional values, or use our [Derivative Calculator](/math/calculators/derivative-calculator) and [Integral Calculator](/math/calculators/integral-calculator) to evaluate calculus operations numerically.`,
     ];
   } else if (tool.url === '/math/calculators/comparing-decimals-calculator') {
     overview = [
@@ -899,11 +451,6 @@ export const getToolContent = (tool: any) => {
       `The Percent to Fraction Calculator is a free online tool designed to convert percentage values to simplified fractions and mixed numbers with step-by-step division and Greatest Common Divisor (GCD) reductions. If you need to do the reverse conversion, you can easily use our [Fraction to Percent Calculator](/math/calculators/fraction-to-percent-calculator) or rank them with our [Compare Fractions Calculator](/math/calculators/comparing-fractions-calculator).`,
       `This tool helps you visualize percentages using custom SVG dials and proportion pie/bar visualizers. It divides the percentage input by 100 to get the decimal equivalent, converts it to an initial fraction, and simplifies it by reducing common factors.`,
     ];
-  } else if (tool.url === '/math/calculators/sse-calculator') {
-    overview = [
-      `The Sum of Squared Errors (SSE) Calculator is a free online statistics tool designed to compute the sum of squared residuals between actual observed values and predicted values. If you need standard mathematical calculations, you can also use our [Decimal Calculator](/math/calculators/decimal-calculator) or [Percentage Calculator](/math/calculators/percentage-calculator).`,
-      `This tool processes data vectors of any length, calculates the residuals, displays a step-by-step tabular calculation breakdown, and charts actual vs. predicted values in a live coordinate residual plot.`,
-    ];
   } else if (tool.url === '/math/calculators/derivative-calculator') {
     overview = [
       `The Derivative Calculator is a free online calculus tool built to compute symbolic derivatives and numerical values at any point with step-by-step differentiation rules. If you need to perform the reverse calculation to find area accumulation instead, you can easily use our [Integral Calculator](/math/calculators/integral-calculator), or use the [Decimal Calculator](/math/calculators/decimal-calculator) to work with decimal results.`,
@@ -926,7 +473,7 @@ export const getToolContent = (tool: any) => {
       ];
     } else if (tool.url === '/finance/calculators/mortgage-calculator') {
     overview = [
-      `The Mortgage Calculator is a free online financial tool designed to calculate estimated monthly payments including principal, interest, property taxes, home insurance, private mortgage insurance (PMI), and HOA fees. If you want to estimate standard borrowing scenarios without taxes or insurance, you can also use our upcoming [Loan Calculator](/finance/calculators/loan-calculator) or check how much home is within budget using our [House Affordability Calculator](/finance/calculators/house-affordability-calculator).`,
+      `The Mortgage Calculator is a free online financial tool designed to calculate estimated monthly payments including principal, interest, property taxes, home insurance, private mortgage insurance (PMI), and HOA fees. If you want to estimate standard borrowing scenarios without taxes or insurance, you can also use our [Loan Calculator](/finance/calculators/loan-calculator) or check how much home is within budget using our [House Affordability Calculator](/finance/calculators/house-affordability-calculator).`,
       `This tool features a synchronized slider and input form to let you customize down payments, interest rates, and loan terms. It provides a visual payment breakdown via an interactive SVG doughnut chart, maps amortization timelines over the years, and offers an advanced planner to simulate extra monthly, annual, or one-time principal payments.`,
     ];
   } else if (tool.url === '/finance/calculators/amortization-calculator') {
@@ -1029,16 +576,6 @@ export const getToolContent = (tool: any) => {
       `The Present Value Calculator is a free online financial tool designed to calculate the present value of a future sum of money or a series of regular payments, discounted at a given interest rate. It supports two calculation modes: Lump Sum PV for a single future amount, and Annuity PV for equal periodic payments (ordinary annuity or annuity due). Pair it with our [Future Value Calculator](/finance/calculators/future-value-calculator) to understand the other direction of time value of money or our [Compound Interest Calculator](/finance/calculators/compound-interest-calculator) for growth projections.`,
       `In Lump Sum mode, enter the future value, annual discount rate, time period, and compounding frequency (annually, semi-annually, quarterly, or monthly). The tool instantly computes the present value using the PV = FV / (1 + r/n)^(n×t) formula, along with the discount amount (FV − PV), discount factor (PV/FV), and effective annual rate. In Annuity mode, enter the payment amount, number of payments, discount rate, compounding frequency, and choose end-of-period or beginning-of-period (annuity due) timing. A what-if analysis panel shows 5 scenarios at rate variations of −2%, −1%, base, +1%, and +2%, giving immediate insight into interest rate sensitivity. A year-by-year discount schedule table shows how the present value builds over time, with the discount factor and cumulative PV for each year.`,
     ];
-    } else if (tool.url === '/finance/calculators/etsy-fee-calculator') {
-    overview = [
-      `The Etsy Fee & Profit Calculator is a free online financial tool designed to help Etsy sellers calculate exactly how much they will earn from each sale after all Etsy fees and costs. It breaks down Etsy's transaction fee (6.5%), listing fee ($0.20), payment processing fee (3% + $0.25), and optional offsite ads fee (12% or 15%) to show you exactly where your revenue goes. Pair it with our [Budget Calculator](/finance/calculators/budget-calculator) to incorporate Etsy income into your overall budget or our [Sales Tax Calculator](/finance/calculators/sales-tax-calculator) to factor in sales tax obligations on your Etsy sales. If you are evaluating broader business profitability, our [ROI Calculator](/finance/calculators/roi-calculator) can help assess overall returns.`,
-      `Enter your sale price, shipping charged to the buyer, item cost, and shipping cost, then select your offsite ads tier (not enrolled, standard 12% for under $10k lifetime sales, or premium 15% for over $10k lifetime sales). The tool instantly computes your net profit, profit margin percentage, and total Etsy fees with a full itemized breakdown. An interactive SVG doughnut chart visualizes where your revenue goes — your profit, Etsy fees, item cost, and shipping cost — making it easy to spot whether a listing is actually profitable. If your sale is at a loss, a warning banner suggests ways to improve profitability. Quick presets ($15, $25, $35, $45, $65, $100) let you test common price points instantly.`,
-    ];
-    } else if (tool.url === '/finance/calculators/fiverr-fee-calculator') {
-      overview = [
-        `The Fiverr Fee Calculator is a free online financial tool designed to help freelancers calculate exactly how much they will earn from each Fiverr order after Fiverr's 20% commission, buyer service fees, and withdrawal costs. It shows both sides of every transaction — what the seller nets and what the buyer pays — so there are no surprises at payout time. Pair it with our [Budget Calculator](/finance/calculators/budget-calculator) to incorporate freelance income into your monthly budget, our [ROI Calculator](/finance/calculators/roi-calculator) to evaluate overall business profitability, or our [Sales Tax Calculator](/finance/calculators/sales-tax-calculator) to account for sales tax obligations on your freelance services.`,
-        `Enter your gig price, optional buyer extras (expedited delivery, extra revisions, etc.), and any seller-side costs you incur (materials, software, subcontractors). Choose your withdrawal method — Bank Transfer (free), PayPal ($2), Payoneer (1%), or Direct Deposit ($0.50) — and the tool instantly computes your net earnings after Fiverr's 20% commission, the buyer's 5.5% service fee, and your chosen withdrawal fee. A detailed fee breakdown shows where every dollar goes, and a quick comparison card shows the full buyer's cost versus your net earnings at a glance. Quick price presets ($5, $10, $25, $50, $100, $500, $1,000) let you test common gig pricing tiers instantly.`,
-      ];
     } else if (tool.url === '/health/calculators/bmi-calculator') {
     overview = [
       `The BMI Calculator is a free online health and wellness tool designed to calculate your Body Mass Index (BMI) and evaluate your body weight category according to World Health Organization (WHO) standards. To support your overall fitness and health goals, you can easily pair this analysis with our [Calorie Calculator](/health/calculators/calorie-calculator) to determine daily energy needs, use our [Calorie Burn Calculator](/health/calculators/calorie-burn-calculator) to estimate active calories burned, or use our [Water Intake Calculator](/health/calculators/water-intake-calculator) to calculate optimal daily hydration goals.`,
@@ -1088,11 +625,6 @@ export const getToolContent = (tool: any) => {
     overview = [
       `The DRI Calculator is a free online health and nutrition tool designed to calculate your Dietary Reference Intakes (DRIs) including energy needs, macronutrient distribution, and complete vitamin and mineral requirements based on your personal profile. To build a complete wellness picture, pair this with our [Calorie Calculator](/health/calculators/calorie-calculator) to align daily intake with energy goals, our [BMI Calculator](/health/calculators/bmi-calculator) for body composition tracking, our [Water Intake Calculator](/health/calculators/water-intake-calculator) for hydration planning, or our [Ideal Weight Calculator](/health/calculators/ideal-body-weight-calculator) to frame nutritional needs around a healthy target weight.`,
       `This tool uses the Mifflin-St Jeor equation to compute Basal Metabolic Rate (BMR) and adjusts for activity level to determine Total Daily Energy Expenditure (TDEE), with additional calorie adjustments for pregnancy and lactation. It calculates macronutrient distribution (protein, carbohydrates, fat, fiber) based on your chosen diet type and health conditions, then provides age and gender-specific RDA values for 13 vitamins and 12 minerals. The collapsible advanced panel adds pregnancy status (trimester-based), lactation status, diet type (omnivore through keto), and health conditions (diabetes, hypertension, heart disease, kidney disease, osteoporosis, anemia) — each with nutrient-specific adjustments. Results include daily energy needs, complete macro breakdown, a full vitamin table with units, a full mineral table with units, daily water requirements, and personalized nutrition recommendations.`,
-    ];
-    } else if (tool.url === '/health/calculators/bri-calculator') {
-    overview = [
-      `The BRI Calculator is a free online health assessment tool designed to calculate your Body Roundness Index (BRI) — a geometric measure of body fat distribution that goes beyond traditional BMI by incorporating waist circumference to evaluate health risk. To build a complete wellness picture, pair this with our [BMI Calculator](/health/calculators/bmi-calculator) for basic weight screening, our [Body Fat Calculator](/health/calculators/body-fat-calculator) for direct body composition estimation, our [Calorie Calculator](/health/calculators/calorie-calculator) for daily energy needs, or our [Ideal Weight Calculator](/health/calculators/ideal-body-weight-calculator) to set healthy target weights.`,
-      `This tool uses the BRI formula (364.2 - 365.5 × sqrt(1 - (waist/(2π×height))²)) to compute your roundness score, along with BMI, Waist-to-Height Ratio (WHtR), and Waist-to-Hip Ratio (WHR). It classifies your body shape as Pear (lower body fat), Avocado (balanced), or Apple (upper body fat) based on gender-specific WHR thresholds, and provides a comprehensive 0-100 health risk score. Results include your BRI value, BMI with category, WHtR with status, WHR with body shape, body shape analysis, health risk level with identified risk factors, a visual BRI risk gauge, body surface area (BSA), ideal weight range, weight difference from ideal, estimated metabolic age, and personalized recommendations tailored to your risk category.`,
     ];
     } else if (tool.url === '/health/calculators/tdee-calculator') {
       overview = [
@@ -1145,27 +677,7 @@ export const getToolContent = (tool: any) => {
       `The Work Power Calculator is a free online physics tool designed to calculate mechanical work ($W = F \\cdot d \\cdot \\cos(\\theta)$) and power ($P = W / t$) with high-precision unit conversions and dynamic vector visualizations. To expand your mechanical and physical study, you can pair this analysis with our [Gravity Calculator](/science/calculators/gravity-calculator) for work done against gravitational fields or our [Wave Speed Calculator](/science/calculators/wave-speed-calculator) to analyze wave propagation power dynamics.`,
       `This tool features a multi-mode solver allowing you to calculate work, power, force, distance, angle, or time, with support for Newtons, Kilonewtons, Pounds-force, meters, feet, degrees, and radians. It includes presets for common scenarios (lifting a box, pushing a cart, pulling at an angle), a tactile numeric keypad with precision increment steppers, and an interactive Force Vector Component Visualizer that renders horizontal and vertical component vectors in real-time. Results are initially hidden and fade in with canvas-confetti upon clicking calculate, featuring step-by-step KaTeX mathematical resolutions, and derived metrics like potential energy, kinetic energy, and work against gravity.`,
     ];
-  } else if (tool.url === '/science/calculators/electric-flux-calculator') {
-    overview = [
-      `The Electric Flux Calculator is a free online electromagnetism tool designed to compute electric flux through surfaces using two fundamental methods: the surface integral $\\Phi = E \\cdot A \\cdot \\cos(\\theta)$ and Gauss's Law $\\Phi = Q / \\varepsilon_0$. To expand your electromagnetism studies, pair this with our [Capacitance Calculator](/science/calculators/capacitance-calculator) for charge storage analysis, our [Wave Speed Calculator](/science/calculators/wave-speed-calculator) for electromagnetic wave propagation, or our [Work Power Calculator](/science/calculators/work-power-calculator) for energy in electric fields.`,
-      `This tool computes electric flux via the field-area-angle method ($\\Phi_1 = E \\cdot A \\cdot \\cos(\\theta)$) and via Gauss's Law ($\\Phi_2 = Q / \\varepsilon$), then compares the two results. It includes flexible unit selection for electric field (V/m, kV/m, MV/m, N/C), surface area (m\u00B2, cm\u00B2, mm\u00B2, km\u00B2), and charge (C, mC, \u00B5C, nC, pC, elementary charge, Ah, mAh), six common example presets, a permittivity preset selector (Vacuum, Air, Glass, Silicon, Water, Teflon), and an animated electric field visualizer showing field lines passing through a tilting surface plane with glowing charge particles and a real-time flux intensity indicator. Results include both flux values with difference comparison, flux type classification, field strength categorization, surface orientation analysis, typical application suggestions, and step-by-step KaTeX mathematical resolution.`,
-    ];
-  } else if (tool.url === '/science/calculators/dbm-watts-calculator') {
-    overview = [
-      `The dBm Watts Calculator is a free online RF engineering and physics tool designed to convert between logarithmic power levels (dBm and dBW) and linear power metrics (Watts, milliwatts, microwatts). To expand your wave mechanics and system analysis, pair this with our [Wave Speed Calculator](/science/calculators/wave-speed-calculator) for electromagnetic wave propagation studies, or our [Work Power Calculator](/science/calculators/work-power-calculator) to bridge electromagnetic power with mechanical work output.`,
-      `This tool features a bidirectional solver supporting log-to-linear and linear-to-log conversions, characteristic impedance calibration ($Z$) to derive RMS voltage ($V_{\\text{RMS}}$), peak-to-peak voltage ($V_{\\text{p-p}}$), voltage levels in $\\text{dB}\\mu\\text{V}$, and RMS current ($I_{\\text{RMS}}$). It includes a numeric keypad with scientific notation inputs, precision decibel offset modifiers ($+1$, $-1$, $+10$, $-10$ dB), and an interactive Logarithmic RF Power Ruler presenting physical benchmarks (thermal noise floor, receiver sensitivity thresholds, and broadcast signals) alongside an animated signal carrier amplitude oscilloscope. Results fade in with a canvas-confetti celebration, complete with KaTeX step-by-step mathematical resolutions.`,
-    ];
-    } else if (tool.url === '/science/calculators/average-atomic-mass-calculator') {
-    overview = [
-      `The Average Atomic Mass Calculator is a free online chemistry tool designed to determine the weighted average atomic mass of an element from its naturally occurring isotopes ($M_{\\text{avg}} = \\sum m_i \\cdot A_i$), or to solve for unknown isotope abundances in a two-isotope system given isotopic masses and a target average. To explore related physics and engineering concepts, you can also check out our [dBm Watts Calculator](/science/calculators/dbm-watts-calculator) for decibel power conversions or our [Work Power Calculator](/science/calculators/work-power-calculator) for mechanical work calculations.`,
-      `This tool features a dual-mode solver. In Mode 1 (Average Atomic Mass), you can dynamically add up to 8 isotopes, inputting their masses in unified atomic mass units (u or Da) and abundances as percentages (which automatically scale and validate to 100%). In Mode 2 (Isotope Abundance), the calculator solves a system of linear equations to find the exact percentage mix of two isotopes that produces a specific average mass. It includes presets for common chemical elements (Hydrogen, Carbon, Chlorine, Silicon, Copper), an integrated dynamic SVG visualizer displaying isotope peaks and a center-of-mass balance scale, a helper numeric keypad with decimal values, and step-by-step KaTeX mathematical steps showing the calculations.`,
-    ];
-    } else if (tool.url === '/science/calculators/dilution-calculator') {
-    overview = [
-      `The Dilution Calculator is a free online chemistry lab tool designed to solve any variable in the dilution equation $C_1 V_1 = C_2 V_2$ — stock concentration ($C_1$), stock volume ($V_1$), final concentration ($C_2$), or final volume ($V_2$). It includes built-in unit converters for concentration (M, mM, $\mu$M, nM) and volume (L, mL, $\mu$L) so you can work in whatever units your protocol requires. To expand your lab calculation toolkit, pair this with our [Average Atomic Mass Calculator](/science/calculators/average-atomic-mass-calculator) for isotopic abundance analysis or our [Capacitance Calculator](/science/calculators/capacitance-calculator) for electronics work. If you need broader physics support, our [Work Power Calculator](/science/calculators/work-power-calculator) and [Wave Speed Calculator](/science/calculators/wave-speed-calculator) cover mechanical and wave mechanics.`,
-      `This tool supports four solve modes with dynamically disabled inputs for the target variable. Choose from 6 real-world examples such as "10X to 1X PBS", "Make 100 mL of 0.5 M NaCl", or "Dilute to 50 \u00B5M (10X dilution)" to see the tool in action. An animated SVG dilution visualizer shows the stock and final beakers with a color-coded concentration gradient, pipette arrow animation, and a key parameters panel. Results include a dark hero card with all four variables displayed, a dilution summary with factor, ratio, and stock remaining, plus full step-by-step KaTeX calculations showing the formula rearrangement with actual values.`,
-    ];
-    } else if (tool.url === '/science/calculators/ph-calculator') {
+  } else if (tool.url === '/science/calculators/ph-calculator') {
       overview = [
         `The pH Calculator is a free online chemistry tool designed to compute pH, pOH, hydrogen ion concentration $[\\text{H}^+]$, and hydroxide ion concentration $[\\text{OH}^-]$ using the core acid-base formulas $\\text{pH} = -\\log_{10}[\\text{H}^+]$, $\\text{pOH} = -\\log_{10}[\\text{OH}^-]$, and $\\text{pH} + \\text{pOH} = 14$. To complement your lab work, pair this with our [Dilution Calculator](/science/calculators/dilution-calculator) for $C_1V_1 = C_2V_2$ stock solution preparation or our [Average Atomic Mass Calculator](/science/calculators/average-atomic-mass-calculator) for isotopic abundance analysis. For broader physics concepts, try our [Work Power Calculator](/science/calculators/work-power-calculator) or [Wave Speed Calculator](/science/calculators/wave-speed-calculator).`,
         `This tool supports five solve modes: $[\\text{H}^+] \\to \\text{pH}$, $\\text{pH} \\to [\\text{H}^+]$, $[\\text{OH}^-] \\to \\text{pOH}$, $\\text{pOH} \\to [\\text{OH}^-]$, and $\\text{pH} \\leftrightarrow \\text{pOH}$ conversion. After entering a value, the calculator instantly returns all four related quantities with a full step-by-step KaTeX derivation showing the logarithmic formulas, intermediate substitutions, and final results. A color-coded interactive SVG pH scale (0–14) places your result on the spectrum from strong acid to strong base, and a classification badge labels the solution as Strong Acid, Weak Acid, Neutral, Weak Base, or Strong Base. A $K_w = [\\text{H}^+][\\text{OH}^-] = 1.0 \\times 10^{-14}$ verification line confirms the product of ion concentrations.`,
@@ -2339,7 +1851,7 @@ export const getToolContent = (tool: any) => {
       },
       {
         question: "What is a Tola?",
-        answer: "The Tola is a traditional South Asian unit of mass, now standardized at 11.6638 grams. It is widely used for gold bars and jewelry in India, Pakistan, Bangladesh, Nepal, and Sri Lanka. One tola is roughly the same mass as a standard gold bar traded in these markets."
+        answer: "The Tola is a traditional South Asian unit of mass, now standardized at 11.6638 grams. It is widely used for gold bars and jewelry in India, Pakistan, Bangladesh, Nepal, and Sri Lanka. Ten-tola bars, about 116.6 grams, are a common size in these markets."
       },
       {
         question: "Does this work for silver, platinum, or other metals?",
@@ -2617,33 +2129,24 @@ export const getToolContent = (tool: any) => {
     ];
   }
 
+  if (guide) {
+    overview = guide.overview;
+    if (guide.faqs) faqs = guide.faqs;
+  }
+
   return {
     ...tool,
-    kind,
     seoTitle: buildToolTitle(tool),
-    seoDescription: buildToolDescription(tool),
-    seoKeywords: buildToolKeywords(tool),
+    seoDescription: buildToolDescription(tool, overview),
+    seoKeywords: [tool.name, ...(getSeoOverride(tool).focusKeywords || [])],
     overview,
-    functionalitySummary: buildFunctionalitySummary(tool),
-    capabilities: buildCapabilities(tool),
-    howToSteps: buildHowToSteps(tool),
-    whenToUse: buildWhenToUse(tool),
-    benefits: buildBenefits(tool),
-    useCases: CATEGORY_PLAYBOOK[categoryKey].useCases,
-    audience: CATEGORY_PLAYBOOK[categoryKey].audience,
-    reasons: CATEGORY_PLAYBOOK[categoryKey].reasons,
-    tips: buildTips(tool),
-    mistakes: buildMistakes(tool),
-    searchIntent: buildSearchIntent(tool),
     faqs,
-    relatedTools,
-    priority,
+    guide,
+    relatedTools: getRelatedTools(tool),
     schema: {
-      type: functionality.schemaType,
-      applicationCategory: `${tool.category}Application`,
-      featureList: buildCapabilities(tool),
-      keywords: buildToolKeywords(tool),
-      audience: CATEGORY_PLAYBOOK[categoryKey].audience,
+      type: 'WebApplication',
+      applicationCategory: SCHEMA_CATEGORY[tool.category] || 'UtilitiesApplication',
+      featureList: [tool.desc],
     },
   };
 };
@@ -2660,38 +2163,18 @@ export const getCategoryContentByPath = (pathname: string) => {
   if (!category) return null;
 
   const tools = allTools.filter((tool) => tool.category === category.name);
-  const categoryNameKey = (category.name in CATEGORY_PLAYBOOK ? category.name : 'Utility') as keyof typeof CATEGORY_PLAYBOOK;
-  const playbook = CATEGORY_PLAYBOOK[categoryNameKey];
-  const priorityTools = tools
-    .map((tool) => ({ tool, priority: getPriorityProfile(tool) }))
-    .filter(({ priority }) => priority.tier !== 'baseline')
-    .slice(0, 8);
+  const categoryNameKey = (category.name in CATEGORY_COPY ? category.name : 'Utility') as keyof typeof CATEGORY_COPY;
+  const playbook = CATEGORY_COPY[categoryNameKey];
 
   return {
     ...category,
     toolCount: tools.length,
     tools,
-    intro: `${category.name} tools on ${SITE_NAME} are organized to help users find the right page faster, compare relevant workflows, and move from search intent to useful output without extra clicks.`,
-    detail: `This section currently includes ${tools.length} indexable ${category.name.toLowerCase()} tools covering ${tools.slice(0, 5).map((tool) => tool.name).join(', ')}${tools.length > 5 ? ', and more.' : '.'}`,
+    intro: playbook.intro,
     reasons: playbook.reasons,
     audience: playbook.audience,
-    useCases: playbook.useCases,
-    priorityTools,
   };
 };
-
-export const getSeoOpportunityList = () =>
-  allTools
-    .map((tool) => ({
-      name: tool.name,
-      url: tool.url,
-      category: tool.category,
-      ...getPriorityProfile(tool),
-    }))
-    .sort((left, right) => {
-      const order = { high: 0, medium: 1, baseline: 2 };
-      return (order[left.tier as keyof typeof order] ?? 3) - (order[right.tier as keyof typeof order] ?? 3);
-    });
 
 export const getSiteSummary = () => {
   const categories = toolCategories.map((category) => ({

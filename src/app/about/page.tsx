@@ -4,7 +4,7 @@ import { Metadata } from 'next';
 import { SITE_NAME } from '../../data/siteConfig';
 
 export const metadata: Metadata = {
-  title: `About Us | ${SITE_NAME}`,
+  title: 'About Us',
   description: `Learn about ${SITE_NAME}, our privacy-first local utility platform, and our mission to deliver fast, precise, and beautifully designed web calculators.`,
   alternates: {
     canonical: '/about',

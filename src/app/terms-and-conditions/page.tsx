@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { SITE_NAME } from '../../data/siteConfig';
 
 export const metadata: Metadata = {
-  title: `Terms & Conditions | ${SITE_NAME}`,
+  title: 'Terms & Conditions',
   description: `Review the ${SITE_NAME} terms of use. Understand guidelines for using our free local utilities, liability limits, and general site conditions.`,
   alternates: {
     canonical: '/terms-and-conditions',

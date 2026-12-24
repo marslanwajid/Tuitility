@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { toolCategories } from '../data/toolCategories';
+import type { ToolGuide } from '../data/toolGuides';
 import { InlineMath, BlockMath } from 'react-katex';
 import 'katex/dist/katex.min.css';
 
@@ -25,25 +26,10 @@ interface ToolContent {
   url: string;
   category: string;
   icon: string;
-  kind: string;
-  seoTitle: string;
-  seoDescription: string;
-  seoKeywords: string[];
   overview: string[];
-  functionalitySummary: string[];
-  capabilities: string[];
-  howToSteps: string[];
-  whenToUse: string[];
-  benefits: string[];
-  useCases: string[];
-  audience: string[];
-  reasons: string[];
-  tips: string[];
-  mistakes: string[];
-  searchIntent: string[];
   faqs: Faq[];
+  guide?: ToolGuide;
   relatedTools: Tool[];
-  priority: { tier: string; outlook: string; rationale: string; focusKeywords: string[] };
 }
 
 interface ToolContentEnhancerProps {
@@ -766,8 +752,8 @@ const FORMULAS_BY_PATH: Record<string, FormulaConfig[]> = {
   '/health/calculators/bri-calculator': [
     {
       title: 'Body Roundness Index (BRI) Formula',
-      latex: '\\text{BRI} = 364.2 - 365.5 \\times \\sqrt{1 - \\left(\\frac{\\text{Waist (m)}}{2 \\pi \\times \\text{Height (m)}}\\right)^2}',
-      explanation: 'The BRI formula uses waist circumference and height to calculate body roundness based on the geometric concept of eccentricity. Values typically range from 0 to 15. Lower values indicate less health risk.'
+      latex: '\\text{BRI} = 364.2 - 365.5 \\times \\sqrt{1 - \\left(\\frac{\\text{Waist} / 2\\pi}{0.5 \\times \\text{Height}}\\right)^2}',
+      explanation: 'The BRI formula uses waist circumference and height to calculate body roundness based on the geometric concept of eccentricity. Waist and height must be in the same unit.'
     },
     {
       title: 'Body Mass Index (BMI)',
@@ -1143,9 +1129,11 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
 
   const normalizedPath = toolContent.url.replace(/\/$/, '');
   const formulas = FORMULAS_BY_PATH[normalizedPath] || [];
+  const guide = toolContent.guide;
 
+  // Renders [text](url) links and $latex$ maths. Plain dollar amounts are left alone.
   const renderParagraphWithLinks = (text: string) => {
-    const regex = /\[([^\]]+)\]\(([^)]+)\)/g;
+    const regex = /\[([^\]]+)\]\(([^)]+)\)|\$([^$\n]*[\\_^][^$\n]*|[A-Z])\$/g;
     const parts = [];
     let lastIndex = 0;
     let match;
@@ -1155,6 +1143,12 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
         parts.push(text.substring(lastIndex, match.index));
       }
       
+      if (match[3] !== undefined) {
+        parts.push(<InlineMath key={match.index} math={match[3]} />);
+        lastIndex = regex.lastIndex;
+        continue;
+      }
+
       const anchorText = match[1];
       const url = match[2];
       const isInternal = url.startsWith('/');
@@ -1196,11 +1190,14 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
   const sections = [
     { id: 'about', label: 'About the Tool' },
     ...(formulas.length > 0 ? [{ id: 'formulas', label: 'Formulas & Theory' }] : []),
-    { id: 'functionality', label: 'What It Does' },
-    { id: 'features', label: 'Features & Applications' },
-    { id: 'how-to', label: 'How to Use' },
-    { id: 'tips', label: 'Tips & Mistakes' },
-    { id: 'faqs', label: 'FAQs' },
+    ...(guide ? [
+      { id: 'how-to', label: 'How to Use' },
+      { id: 'example', label: 'Worked Example' },
+      { id: 'reference', label: 'Reference Table' },
+      { id: 'tips', label: 'Good to Know' },
+    ] : []),
+    ...(toolContent.faqs.length > 0 ? [{ id: 'faqs', label: 'FAQs' }] : []),
+    ...(guide?.sources ? [{ id: 'sources', label: 'Sources' }] : []),
     { id: 'categories', label: 'Explore Categories' },
     { id: 'feedback', label: 'Feedback' },
     ...(toolContent.relatedTools.length > 0 ? [{ id: 'related', label: 'Related Tools' }] : []),
@@ -1483,9 +1480,6 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
               <h2 className="text-2xl font-extrabold text-slate-900 tracking-tight">
                 About the {toolContent.name}
               </h2>
-              <span className="text-[10px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-white text-slate-800 border border-slate-200 shadow-sm">
-                {toolContent.priority.outlook}
-              </span>
             </div>
             <div className="space-y-4 text-sm text-slate-550 font-medium leading-relaxed">
               {toolContent.overview.map((paragraph, index) => (
@@ -1519,162 +1513,73 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
             </section>
           )}
 
-          {/* 3. Functionality Grid */}
-          <div id="functionality" className="grid grid-cols-1 md:grid-cols-2 gap-8 scroll-mt-24">
-            {/* What This Tool Does */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-info-circle text-slate-900 mr-2.5 text-base"></i>
-                What This Tool Does
-              </h3>
-              <div className="space-y-3.5 text-xs font-medium text-slate-550 leading-relaxed">
-                {toolContent.functionalitySummary.map((paragraph, index) => (
-                  <p key={index}>{renderParagraphWithLinks(paragraph)}</p>
-                ))}
-              </div>
-            </section>
+          {/* 3. Hand-written guide (only for tools listed in toolGuides) */}
+          {guide && (
+            <>
+              <section id="how-to" className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4 scroll-mt-24">
+                <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">How to Use</h2>
+                <ol className="space-y-3 list-decimal pl-5 text-sm font-medium text-slate-600 leading-relaxed">
+                  {guide.steps.map((step, index) => (
+                    <li key={index}>{renderParagraphWithLinks(step)}</li>
+                  ))}
+                </ol>
+              </section>
 
-            {/* Best For Audience */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-users text-slate-900 mr-2.5 text-base"></i>
-                Best For
-              </h3>
-              <ul className="space-y-3">
-                {toolContent.audience.map((item, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
-                    <span>{renderParagraphWithLinks(item)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          </div>
+              <section id="example" className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4 scroll-mt-24">
+                <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">{guide.example.title}</h2>
+                <p className="text-sm font-medium text-slate-600 leading-relaxed">{renderParagraphWithLinks(guide.example.intro)}</p>
+                <dl className="divide-y divide-slate-100 border-y border-slate-100 text-sm">
+                  {guide.example.rows.map(([label, value], index) => (
+                    <div key={index} className="flex flex-wrap justify-between gap-x-6 gap-y-1 py-2.5">
+                      <dt className="font-medium text-slate-600">{label}</dt>
+                      <dd className="font-bold text-slate-900">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="text-sm font-medium text-slate-600 leading-relaxed">{renderParagraphWithLinks(guide.example.note)}</p>
+              </section>
 
-          {/* 4. Features, When to Use & Applications */}
-          <div id="features" className="grid grid-cols-1 md:grid-cols-3 gap-8 scroll-mt-24">
-            {/* Key Features */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-star text-slate-900 mr-2.5 text-base"></i>
-                Key Features
-              </h3>
-              <ul className="space-y-3">
-                {toolContent.capabilities.map((item, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
-                    <span>{renderParagraphWithLinks(item)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
+              <section id="reference" className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4 scroll-mt-24">
+                <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">{guide.table.title}</h2>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-sm text-left">
+                    <thead>
+                      <tr className="border-b border-slate-200 text-slate-500">
+                        {guide.table.headers.map((header) => (
+                          <th key={header} scope="col" className="py-2.5 pr-4 font-bold">{header}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 text-slate-700 font-medium">
+                      {guide.table.rows.map((row, index) => (
+                        <tr key={index}>
+                          {row.map((cell, cellIndex) => (
+                            <td key={cellIndex} className="py-2.5 pr-4">{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {guide.table.note && <p className="text-xs font-medium text-slate-500 leading-relaxed">{guide.table.note}</p>}
+              </section>
 
-            {/* When to Use It */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-clock text-slate-900 mr-2.5 text-base"></i>
-                When to Use It
-              </h3>
-              <ul className="space-y-3">
-                {toolContent.whenToUse.map((item, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
-                    <span>{renderParagraphWithLinks(item)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
+              <section id="tips" className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4 scroll-mt-24">
+                <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">Good to Know</h2>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  {guide.notes.map((note) => (
+                    <div key={note.title} className="space-y-1.5">
+                      <h3 className="text-sm font-bold text-slate-900">{note.title}</h3>
+                      <p className="text-sm font-medium text-slate-600 leading-relaxed">{renderParagraphWithLinks(note.text)}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            </>
+          )}
 
-            {/* Real-World Applications */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-briefcase text-slate-900 mr-2.5 text-base"></i>
-                Real-World Applications
-              </h3>
-              <ul className="space-y-3">
-                {toolContent.useCases.map((item, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
-                    <span>{renderParagraphWithLinks(item.charAt(0).toUpperCase() + item.slice(1))}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          </div>
-
-          {/* 5. How to Use & Why Choose Tuitility */}
-          <div id="how-to" className="grid grid-cols-1 md:grid-cols-2 gap-8 scroll-mt-24">
-            {/* How to Use This Tool */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-list-ol text-slate-900 mr-2.5 text-base"></i>
-                How to Use
-              </h3>
-              <ol className="space-y-3.5">
-                {toolContent.howToSteps.map((step, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="flex items-center justify-center w-5 h-5 bg-slate-550/10 text-slate-800 border border-slate-200 rounded-full mr-2.5 shrink-0 text-[10px] font-bold">
-                      {index + 1}
-                    </span>
-                    <span>{renderParagraphWithLinks(step)}</span>
-                  </li>
-                ))}
-              </ol>
-            </section>
-
-            {/* Why Choose Tuitility */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-thumbs-up text-slate-900 mr-2.5 text-base"></i>
-                Why Choose Tuitility
-              </h3>
-              <ul className="space-y-3">
-                {toolContent.benefits.map((benefit, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
-                    <span>{renderParagraphWithLinks(benefit)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          </div>
-
-          {/* 6. Tips & Mistakes */}
-          <div id="tips" className="grid grid-cols-1 md:grid-cols-2 gap-8 scroll-mt-24">
-            {/* Tips for Better Results */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-lightbulb text-slate-900 mr-2.5 text-base"></i>
-                Tips for Better Results
-              </h3>
-              <ul className="space-y-3">
-                {toolContent.tips.map((tip, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
-                    <span>{renderParagraphWithLinks(tip)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-
-            {/* Common Mistakes to Avoid */}
-            <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
-                <i className="fas fa-exclamation-triangle text-slate-900 mr-2.5 text-base"></i>
-                Common Mistakes to Avoid
-              </h3>
-              <ul className="space-y-3">
-                {toolContent.mistakes.map((mistake, index) => (
-                  <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
-                    <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
-                    <span>{renderParagraphWithLinks(mistake)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          </div>
-
-          {/* 7. FAQs */}
+          {/* 4. FAQs */}
+          {toolContent.faqs.length > 0 && (
           <section id="faqs" className="bg-slate-50/50 border border-slate-100 rounded-3xl p-8 md:p-10 shadow-sm space-y-6 scroll-mt-24">
             <h3 className="text-xl font-extrabold text-slate-900 tracking-tight flex items-center">
               <i className="fas fa-question-circle text-slate-900 mr-2.5 text-lg"></i>
@@ -1697,6 +1602,21 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
               ))}
             </div>
           </section>
+          )}
+
+          {guide?.sources && (
+            <section id="sources" className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-3 scroll-mt-24">
+              <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">Sources</h2>
+              <ul className="space-y-2 text-sm font-medium">
+                {guide.sources.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-slate-800 underline hover:text-slate-950">{source.label}</a>
+                  </li>
+                ))}
+              </ul>
+              {guide.checked && <p className="text-xs font-medium text-slate-500">Figures last checked {guide.checked}.</p>}
+            </section>
+          )}
 
           {/* 9. Categories Navigation (Mobile View Only - hidden on desktop since it renders in desktop sidebar) */}
           <section id="categories" className="block lg:hidden space-y-6 scroll-mt-24">

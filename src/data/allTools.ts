@@ -415,7 +415,7 @@ export const allTools = [
     icon: "fas fa-chart-pie",
   },
   {
-    name: "DRICalculator",
+    name: "DRI Calculator",
     desc: "Calculate your dietary reference intake",
     url: "/health/calculators/dri-calculator",
     category: "Health",

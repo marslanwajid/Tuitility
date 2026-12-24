@@ -22,11 +22,8 @@ interface CategoryData {
   toolCount: number;
   tools: Tool[];
   intro: string;
-  detail: string;
   reasons: string[];
   audience: string[];
-  useCases: string[];
-  priorityTools: Array<{ tool: Tool; priority: { outlook: string; tier: string } }>;
 }
 
 interface CategoryViewProps {
@@ -259,9 +256,6 @@ export default function CategoryView({ categoryData }: CategoryViewProps) {
           <p className="text-sm text-slate-500 leading-relaxed font-medium">
             {categoryData.intro}
           </p>
-          <p className="text-sm text-slate-500 leading-relaxed font-medium">
-            {categoryData.detail}
-          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4 border-t border-slate-200/60">
@@ -293,26 +287,6 @@ export default function CategoryView({ categoryData }: CategoryViewProps) {
             </ul>
           </div>
         </div>
-
-        {categoryData.priorityTools.length > 0 && (
-          <div className="pt-8 border-t border-slate-200/60 space-y-4">
-            <h3 className="text-base font-extrabold text-slate-900 uppercase tracking-wider">
-              High Priority Opportunities
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {categoryData.priorityTools.map(({ tool, priority }) => (
-                <Link
-                  key={tool.url}
-                  href={tool.url}
-                  className="p-4 bg-white border border-slate-100/80 rounded-2xl flex flex-col justify-between hover:border-slate-250 transition-colors shadow-sm"
-                >
-                  <span className="text-xs font-bold text-slate-900">{tool.name}</span>
-                  <span className="text-[10px] text-slate-400 font-medium mt-1">{priority.outlook}</span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        )}
       </section>
 
       {/* Category Sandbox Quiz/Game */}

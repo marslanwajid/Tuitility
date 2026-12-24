@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<RouteParams
   const categoryContent = getCategoryContentByPath(path);
   if (categoryContent) {
     return {
-      title: `${categoryContent.name} Tools - Free Online Calculators | Tuitility`,
+      title: `${categoryContent.name} Tools - Free Online Calculators`,
       description: categoryContent.description,
       alternates: {
         canonical: path,
@@ -76,15 +76,11 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
       'name': toolContent.name,
       'url': `${SITE_URL}${path}`,
       'description': toolContent.seoDescription,
-      'applicationCategory': toolContent.schema?.applicationCategory || `${toolContent.category}Application`,
+      'applicationCategory': toolContent.schema.applicationCategory,
       'operatingSystem': 'All',
       'browserRequirements': 'Requires HTML5 and JavaScript support',
       'featureList': toolContent.schema?.featureList || [toolContent.desc],
-      'keywords': toolContent.seoKeywords?.join(', '),
-      'audience': {
-        '@type': 'Audience',
-        'audienceType': toolContent.schema?.audience?.join(', ') || ''
-      }
+      'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'USD' },
     };
 
     // Build FAQPage Schema if there are FAQs
@@ -180,7 +176,7 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
           <CalculatorWidget path={path} fallback={fallbackWidget} />
         </div>
 
-        {/* Programmatic SEO Details */}
+        {/* Overview, formulas, guide and FAQs */}
         <ToolContentEnhancer toolContent={toolContent as any} />
       </div>
     );

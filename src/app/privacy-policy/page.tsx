@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { SITE_NAME } from '../../data/siteConfig';
 
 export const metadata: Metadata = {
-  title: `Privacy Policy | ${SITE_NAME}`,
+  title: 'Privacy Policy',
   description: `Read the ${SITE_NAME} privacy policy. Learn how our calculators and converters process data locally in your browser without transmitting it to external servers.`,
   alternates: {
     canonical: '/privacy-policy',
