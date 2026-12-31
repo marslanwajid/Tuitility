@@ -5,7 +5,7 @@ import Script from 'next/script';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { SITE_NAME, SITE_URL } from '../data/siteConfig';
-import { organizationSchema, websiteSchema } from '../lib/seo';
+import { organizationSchema, websiteSchema, personSchema } from '../lib/seo';
 import './globals.css';
 
 import FaviconAnimator from '../components/FaviconAnimator';
@@ -114,13 +114,14 @@ export default function RootLayout({
               } catch (e) {}
               
               gtag('consent', 'default', {
-                'ad_storage': consent ? (consent.marketing ? 'granted' : 'denied') : (gpc ? 'denied' : 'granted'),
-                'ad_user_data': consent ? (consent.marketing ? 'granted' : 'denied') : (gpc ? 'denied' : 'granted'),
-                'ad_personalization': consent ? (consent.marketing ? 'granted' : 'denied') : (gpc ? 'denied' : 'granted'),
-                'analytics_storage': consent ? (consent.analytics ? 'granted' : 'denied') : 'denied',
-                'personalization_storage': consent ? (consent.functional ? 'granted' : 'denied') : 'denied',
-                'functionality_storage': consent ? (consent.functional ? 'granted' : 'denied') : 'denied',
-                'security_storage': 'granted'
+                'ad_storage': (!gpc && consent && consent.marketing) ? 'granted' : 'denied',
+                'ad_user_data': (!gpc && consent && consent.marketing) ? 'granted' : 'denied',
+                'ad_personalization': (!gpc && consent && consent.marketing) ? 'granted' : 'denied',
+                'analytics_storage': (consent && consent.analytics) ? 'granted' : 'denied',
+                'personalization_storage': (consent && consent.functional) ? 'granted' : 'denied',
+                'functionality_storage': (consent && consent.functional) ? 'granted' : 'denied',
+                'security_storage': 'granted',
+                'wait_for_update': 500
               });
             `
           }}
@@ -156,7 +157,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [organizationSchema, websiteSchema] }),
+            __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [organizationSchema, personSchema, websiteSchema] }),
           }}
         />
         <FaviconAnimator />

@@ -327,3 +327,27 @@ Developed by **Arslan Wajid**
 <p align="center">
   Made with ❤️ — <a href="https://tuitility.vercel.app">Tuitility</a>
 </p>
+
+## Domain Migration & AdSense Readiness
+
+### 1. Switching to a Custom Domain (Single Environment Variable)
+All canonical URLs, Open Graph tags, JSON-LD schema, `robots.txt`, and `sitemap.xml` read from `NEXT_PUBLIC_SITE_URL` in `src/data/siteConfig.ts`.
+
+1. Add the custom domain in **Vercel → Project Settings → Domains**.
+2. Set the Vercel environment variable:
+   ```
+   NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+   ```
+3. Configure **301 permanent redirects** in Vercel Domains so `tuitility.vercel.app` (and `www.yourdomain.com`, if using apex) redirects permanently (`301`) to your canonical custom domain.
+4. Redeploy so `sitemap.xml`, `robots.txt`, and canonical links publish with the custom domain.
+5. In Google Search Console, verify the new domain property, submit `https://yourdomain.com/sitemap.xml`, and run **Settings → Change of address** from `tuitility.vercel.app` if desired.
+
+### 2. Google AdSense & `ads.txt` Plan
+Do **not** create `public/ads.txt` with a placeholder ID. Once Google AdSense approves the custom domain and assigns your publisher ID (`pub-XXXXXXXXXXXXXXXX`):
+
+1. Create `public/ads.txt` with your real publisher line:
+   ```text
+   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+   ```
+2. Add the AdSense verification script to `src/app/layout.tsx` and set `NEXT_PUBLIC_ADSENSE_PUBLISHER_ID=ca-pub-XXXXXXXXXXXXXXXX` in Vercel to activate the CLS-safe `<AdSlot />` containers already wired into tool pages.
+3. For EEA, UK, and Switzerland traffic, enable a **Google-certified CMP supporting IAB TCF v2.2** — the simplest zero-cost option is Google's built-in **European regulations message** inside **AdSense → Privacy & messaging**.

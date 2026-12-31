@@ -1,3 +1,4 @@
+import { SITE_URL } from '../../../data/siteConfig';
 import { NextRequest, NextResponse, after } from 'next/server';
 import nodemailer from 'nodemailer';
 
@@ -63,8 +64,8 @@ export async function POST(request: NextRequest) {
           <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05); border: 1px solid #e2e8f0;">
             <!-- Header -->
             <div style="border: 1px solid  #1a1a1a; padding: 24px; text-align: center;">
-              <a href="https://tuitility.vercel.app" target="_blank" style="text-decoration: none; display: inline-block;">
-                <img src="https://tuitility.vercel.app/images/logo.png" alt="Tuitility" style="height: 36px; display: block; margin: 0 auto; filter: brightness(0) invert(1);" />
+              <a href="${SITE_URL}" target="_blank" style="text-decoration: none; display: inline-block;">
+                <img src="${SITE_URL}/images/logo.png" alt="Tuitility" style="height: 36px; display: block; margin: 0 auto; filter: brightness(0) invert(1);" />
               </a>
             </div>
             
@@ -138,7 +139,7 @@ export async function POST(request: NextRequest) {
             <!-- Footer -->
             <div style="background-color: #f1f5f9; padding: 16px 24px; text-align: center; border-top: 1px solid #e2e8f0;">
               <p style="margin: 0; font-size: 11px; color: #64748b; font-weight: 500;">
-                This is an automated message sent from the <a href="https://tuitility.vercel.app" target="_blank" style="color: #475569; font-weight: bold; text-decoration: none;">Tuitility</a> contact form handler.
+                This is an automated message sent from the <a href="${SITE_URL}" target="_blank" style="color: #475569; font-weight: bold; text-decoration: none;">Tuitility</a> contact form handler.
               </p>
               <p style="margin: 4px 0 0 0; font-size: 10px; color: #94a3b8;">
                 © 2026 Tuitility. All rights reserved.

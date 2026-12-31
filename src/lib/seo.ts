@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
-import { SITE_NAME, SITE_URL } from '../data/siteConfig';
+import { SITE_NAME, SITE_OWNER, SITE_URL } from '../data/siteConfig';
 
 /** Date of the last site-wide content update (used for sitemap lastmod and schema dateModified). */
 export const SITE_LAST_MODIFIED = '2026-12-31';
+export const SITE_LAST_MODIFIED_LABEL = 'December 31, 2026';
 
 export const OG_IMAGE = {
   url: '/images/logo.png',
@@ -35,6 +36,26 @@ export function socialMetadata(title: string, description: string, path: string)
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const PERSON_ID = `${SITE_URL}/#founder`;
+
+export const personSchema = {
+  '@type': 'Person',
+  '@id': PERSON_ID,
+  name: SITE_OWNER.name,
+  jobTitle: 'Full-Stack Web Developer',
+  url: SITE_OWNER.portfolio,
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Faisalabad',
+    addressCountry: 'PK',
+  },
+  sameAs: [
+    SITE_OWNER.github,
+    SITE_OWNER.linkedin,
+    SITE_OWNER.x,
+    SITE_OWNER.portfolio,
+  ],
+};
 
 export const organizationSchema = {
   '@type': 'Organization',
@@ -45,10 +66,16 @@ export const organizationSchema = {
     '@type': 'ImageObject',
     url: `${SITE_URL}/images/logo.png`,
   },
+  founder: { '@id': PERSON_ID },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    email: SITE_OWNER.email,
+    contactType: 'customer support',
+  },
   sameAs: [
-    'https://github.com/marslanwajid/',
-    'https://www.linkedin.com/in/arslan-wajid/',
-    'https://x.com/marslanwajid',
+    SITE_OWNER.github,
+    SITE_OWNER.linkedin,
+    SITE_OWNER.x,
   ],
 };
 

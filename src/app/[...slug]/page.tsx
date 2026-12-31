@@ -7,8 +7,9 @@ import CategoryView from '../../components/CategoryView';
 import ToolContentEnhancer from '../../components/ToolContentEnhancer';
 import CalculatorWidget from '../../components/CalculatorWidget';
 import FavoriteButton from '../../components/FavoriteButton';
-import { SITE_URL } from '../../data/siteConfig';
-import { socialMetadata, breadcrumbSchema } from '../../lib/seo';
+import AdSlot from '../../components/AdSlot';
+import { SITE_URL, SITE_OWNER } from '../../data/siteConfig';
+import { socialMetadata, breadcrumbSchema, SITE_LAST_MODIFIED } from '../../lib/seo';
 import { allTools } from '../../data/allTools';
 import { toolCategories } from '../../data/toolCategories';
 
@@ -96,8 +97,8 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
         <div className="w-14 h-14 bg-slate-100 rounded-full flex items-center justify-center text-slate-350 text-xl border border-slate-200/50">
           <i className={`${toolContent.icon}`}></i>
         </div>
-        <p className="text-sm">Widget implementation is in queue for {toolContent.name}</p>
-        <p className="text-xs font-medium text-slate-400">Our engineering pair is migrating this component category-by-category.</p>
+        <p className="text-sm">Loading interactive calculator for {toolContent.name}</p>
+        <p className="text-xs font-medium text-slate-400">Please enable JavaScript in your browser to use this tool.</p>
       </div>
     );
 
@@ -113,6 +114,12 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
       'browserRequirements': 'Requires HTML5 and JavaScript support',
       'featureList': toolContent.schema?.featureList || [toolContent.desc],
       'keywords': toolContent.seoKeywords?.join(', '),
+      'dateModified': SITE_LAST_MODIFIED,
+      'author': {
+        '@type': 'Person',
+        'name': SITE_OWNER.name,
+        'url': SITE_OWNER.portfolio,
+      },
       'audience': {
         '@type': 'Audience',
         'audienceType': toolContent.schema?.audience?.join(', ') || ''
@@ -222,6 +229,9 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
         <div className="w-full flex justify-center py-6">
           <CalculatorWidget path={path} fallback={fallbackWidget} />
         </div>
+
+        {/* CLS-safe ad slot (inactive until NEXT_PUBLIC_ADSENSE_PUBLISHER_ID is set) */}
+        <AdSlot slot="tool-below-widget" format="horizontal" />
 
         {/* Programmatic SEO Details */}
         <ToolContentEnhancer toolContent={toolContent as any} />

@@ -1,3 +1,4 @@
+import { SITE_URL } from '../../../../data/siteConfig';
 import { NextRequest, NextResponse } from 'next/server';
 
 export async function POST(request: NextRequest) {
@@ -25,7 +26,7 @@ export async function POST(request: NextRequest) {
       method: 'POST',
       headers: {
         'Authorization': `Bearer ${apiKey}`,
-        'HTTP-Referer': 'https://tuitility.vercel.app',
+        'HTTP-Referer': SITE_URL,
         'X-OpenRouter-Title': 'Tuitility',
         'Content-Type': 'application/json',
       },

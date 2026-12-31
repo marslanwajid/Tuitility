@@ -29,7 +29,7 @@ const Footer: React.FC = () => {
             </p>
             <div className="flex items-center space-x-6">
               <div className="flex flex-col">
-                <span className="text-xl font-bold text-white tracking-tight">100+</span>
+                <span className="text-xl font-bold text-white tracking-tight">116+</span>
                 <span className="text-[10px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Tools</span>
               </div>
               <div className="w-[1px] h-8 bg-slate-800"></div>
@@ -47,9 +47,10 @@ const Footer: React.FC = () => {
             >
               <div className="relative w-10 h-10 rounded-xl overflow-hidden mr-3 shrink-0 bg-slate-800 flex items-center justify-center border border-slate-700">
                 <Image 
-                  src="/images/logo-prompt-genetaor.png" 
-                  alt="JSON Prompt Generator" 
-                  fill 
+                  src="/images/logo-prompt-genetaor.png"
+                  alt="JSON Prompt Generator"
+                  fill
+                  sizes="40px"
                   className="object-cover group-hover:scale-110 transition-transform duration-300"
                   loading="lazy" 
                 />
@@ -123,8 +124,14 @@ const Footer: React.FC = () => {
                 <Link href="/about" className="hover:text-white transition-colors py-0.5">
                   About Us
                 </Link>
+                <Link href="/methodology" className="hover:text-white transition-colors py-0.5">
+                  Methodology
+                </Link>
                 <Link href="/contact" className="hover:text-white transition-colors py-0.5">
                   Contact
+                </Link>
+                <Link href="/disclaimer" className="hover:text-white transition-colors py-0.5">
+                  Disclaimer
                 </Link>
                 <Link href="/privacy-policy" className="hover:text-white transition-colors py-0.5">
                   Privacy Policy

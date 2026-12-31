@@ -158,6 +158,16 @@ const Header: React.FC = () => {
               </li>
             );
           })}
+          <li className="pt-4 mt-2 border-t border-slate-100">
+            <div className="grid grid-cols-2 gap-2 text-xs font-semibold text-slate-500">
+              <Link href="/about" onClick={closeMenu} className="hover:text-slate-900 py-1">About</Link>
+              <Link href="/methodology" onClick={closeMenu} className="hover:text-slate-900 py-1">Methodology</Link>
+              <Link href="/disclaimer" onClick={closeMenu} className="hover:text-slate-900 py-1">Disclaimer</Link>
+              <Link href="/contact" onClick={closeMenu} className="hover:text-slate-900 py-1">Contact</Link>
+              <Link href="/privacy-policy" onClick={closeMenu} className="hover:text-slate-900 py-1">Privacy Policy</Link>
+              <Link href="/terms-and-conditions" onClick={closeMenu} className="hover:text-slate-900 py-1">Terms</Link>
+            </div>
+          </li>
         </ul>
       </nav>
     </header>

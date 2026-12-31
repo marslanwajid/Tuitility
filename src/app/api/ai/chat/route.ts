@@ -1,3 +1,4 @@
+import { SITE_URL } from '../../../../data/siteConfig';
 import { NextRequest } from 'next/server';
 import { allTools } from '../../../../data/allTools';
 
@@ -136,7 +137,7 @@ export async function POST(request: NextRequest) {
           method: 'POST',
           headers: {
             'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}`,
-            'HTTP-Referer': 'https://tuitility.vercel.app',
+            'HTTP-Referer': SITE_URL,
             'X-OpenRouter-Title': 'Tuitility',
             'Content-Type': 'application/json',
           },
@@ -171,7 +172,7 @@ export async function POST(request: NextRequest) {
           method: 'POST',
           headers: {
             'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}`,
-            'HTTP-Referer': 'https://tuitility.vercel.app',
+            'HTTP-Referer': SITE_URL,
             'X-OpenRouter-Title': 'Tuitility',
             'Content-Type': 'application/json',
           },

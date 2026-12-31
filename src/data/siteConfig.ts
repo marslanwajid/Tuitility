@@ -2,8 +2,20 @@ import { allTools } from './allTools';
 import { toolCategories } from './toolCategories';
 
 export const SITE_NAME = 'Tuitility';
-export const SITE_URL = 'https://tuitility.vercel.app';
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://tuitility.vercel.app').replace(/\/$/, '');
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/images/logo.png`;
+
+export const SITE_OWNER = {
+  name: 'Muhammad Arslan Wajid',
+  shortName: 'Arslan Wajid',
+  role: 'Full-Stack Web Developer & Creator of Tuitility',
+  location: 'Faisalabad, Pakistan',
+  email: 'wajidmarslan@gmail.com',
+  github: 'https://github.com/marslanwajid/',
+  linkedin: 'https://www.linkedin.com/in/arslan-wajid/',
+  x: 'https://x.com/marslanwajid',
+  portfolio: 'https://pixelcodewizard.vercel.app',
+};
 
 export interface MetaInfo {
   title: string;
@@ -40,28 +52,42 @@ export const staticPages: StaticPage[] = [
     path: '/about',
     title: `About ${SITE_NAME}`,
     description:
-      'Learn about Tuitility, our calculator platform, and our mission to provide accurate free tools online.',
+      'Learn about Tuitility, creator Muhammad Arslan Wajid, and our mission to provide accurate free browser-based calculators and utilities.',
+  },
+  {
+    name: 'Methodology',
+    path: '/methodology',
+    title: `How We Build & Verify Tools | ${SITE_NAME}`,
+    description:
+      'Learn how Tuitility designs, verifies, and maintains 116+ free calculators and browser utilities with transparent formulas and editorial standards.',
   },
   {
     name: 'Contact',
     path: '/contact',
     title: `Contact ${SITE_NAME}`,
     description:
-      'Contact Tuitility for support, feedback, partnerships, and calculator improvement suggestions.',
+      'Contact Tuitility for support, feedback, bug reports, formula corrections, and new tool requests.',
   },
   {
     name: 'Privacy Policy',
     path: '/privacy-policy',
     title: `${SITE_NAME} Privacy Policy`,
     description:
-      'Read the Tuitility privacy policy for information about data handling, browser processing, and user privacy.',
+      'Read the Tuitility privacy policy covering local browser processing, cookies, Google Analytics, advertising disclosures, and GDPR/CCPA rights.',
   },
   {
     name: 'Terms and Conditions',
     path: '/terms-and-conditions',
     title: `${SITE_NAME} Terms and Conditions`,
     description:
-      'Review the Tuitility terms and conditions for acceptable use, content expectations, disclaimers, and site policies.',
+      'Review the Tuitility terms and conditions for acceptable use, copyright responsibilities, disclaimers, and site policies.',
+  },
+  {
+    name: 'Disclaimer',
+    path: '/disclaimer',
+    title: `Disclaimer | ${SITE_NAME}`,
+    description:
+      'Important disclaimer for Tuitility calculators and tools. Results are for educational and informational use and not professional financial, medical, or legal advice.',
   },
 ];
 

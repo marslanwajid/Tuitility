@@ -3,6 +3,8 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { toolCategories } from '../data/toolCategories';
+import { SITE_OWNER } from '../data/siteConfig';
+import { SITE_LAST_MODIFIED_LABEL } from '../lib/seo';
 import { InlineMath, BlockMath } from 'react-katex';
 import 'katex/dist/katex.min.css';
 
@@ -1512,11 +1514,45 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
 
           {/* 1. Overview */}
           <section id="about" className="bg-slate-50/50 border border-slate-100 rounded-3xl p-8 md:p-10 shadow-sm space-y-5 scroll-mt-24 animate-fade-in-up">
-            <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-200/60">
+            <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200/60">
               <h2 className="text-2xl font-extrabold text-slate-900 tracking-tight">
                 {guide ? guide.aboutHeading : <>About the {toolContent.name}</>}
               </h2>
+              <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold text-slate-500">
+                <span>
+                  Reviewed by{' '}
+                  <Link href="/about" className="text-slate-700 hover:text-slate-900 underline">
+                    {SITE_OWNER.name}
+                  </Link>
+                </span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Updated {SITE_LAST_MODIFIED_LABEL}</span>
+                <span aria-hidden="true">&middot;</span>
+                <Link href="/methodology" className="text-slate-700 hover:text-slate-900 underline">
+                  Methodology
+                </Link>
+              </div>
             </div>
+            {(toolContent.category.toLowerCase() === 'finance' ||
+              toolContent.category.toLowerCase() === 'health' ||
+              normalizedPath.includes('assessment-calculator') ||
+              normalizedPath.includes('mbti-calculator')) && (
+              <div className="flex items-start gap-2.5 rounded-2xl bg-white border border-slate-200/80 px-4 py-3 text-xs text-slate-600 leading-relaxed">
+                <i className="fas fa-info-circle text-slate-500 mt-0.5 shrink-0" aria-hidden="true"></i>
+                <p>
+                  <strong>Informational Notice:</strong> Results from this{' '}
+                  {toolContent.category.toLowerCase() === 'health'
+                    ? 'health calculator'
+                    : toolContent.category.toLowerCase() === 'finance'
+                    ? 'financial calculator'
+                    : 'self-assessment tool'}{' '}
+                  are estimates for educational purposes only and do not constitute professional medical, financial, tax, or legal advice.{' '}
+                  <Link href="/disclaimer" className="font-bold text-slate-800 underline hover:text-slate-950">
+                    Read our Disclaimer
+                  </Link>.
+                </p>
+              </div>
+            )}
             <div className="space-y-4 text-sm text-slate-550 font-medium leading-relaxed">
               {toolContent.overview.map((paragraph, index) => (
                 <p key={index}>{renderParagraphWithLinks(paragraph)}</p>
