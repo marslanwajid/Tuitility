@@ -29,7 +29,7 @@ const Footer: React.FC = () => {
             </p>
             <div className="flex items-center space-x-6">
               <div className="flex flex-col">
-                <span className="text-xl font-bold text-white tracking-tight">116+</span>
+                <span className="text-xl font-bold text-white tracking-tight">114+</span>
                 <span className="text-[10px] uppercase tracking-wider text-slate-500 font-semibold mt-0.5">Tools</span>
               </div>
               <div className="w-[1px] h-8 bg-slate-800"></div>

@@ -263,18 +263,6 @@ const SEO_PRIORITY_OVERRIDES = {
     rationale: 'Video-to-audio extraction is a high-intent workflow for podcasters and video editors; differentiate with video preview player, quality presets, and browser-based processing.',
     focusKeywords: ['video to audio converter', 'extract audio from video', 'video to mp3 converter', 'video to wav converter', 'online audio extractor'],
   },
-  '/utility-tools/converter-tools/reels-downloader': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'Instagram Reels downloader has high search volume with commercial intent; differentiate with clean UX, step-by-step guide with images, clipboard paste, video preview, and server-side API proxy for reliability.',
-    focusKeywords: ['instagram reels downloader', 'download instagram reels', 'instagram video downloader', 'reels saver', 'instagram reel to mp4', 'save instagram reels online'],
-  },
-  '/utility-tools/converter-tools/tiktok-downloader': {
-    tier: 'high',
-    outlook: 'strong long-tail opportunity',
-    rationale: 'TikTok downloader has very high search volume; differentiate with clean UX, step-by-step guide with images, clipboard paste, video preview, and server-side API proxy.',
-    focusKeywords: ['tiktok downloader', 'download tiktok video', 'save tiktok video', 'tiktok video downloader online', 'tiktok mp4 downloader', 'tiktok link downloader'],
-  },
   '/utility-tools/image-tools/aspect-ratio-converter': {
     tier: 'high',
     outlook: 'strong long-tail opportunity',
@@ -2101,80 +2089,6 @@ export const getToolContent = (tool: any) => {
       {
         question: "Is this tool private and secure?",
         answer: "Yes. All video and audio processing happens entirely in your browser using the Web Audio API and lamejs. Your video files never leave your device."
-      }
-    ];
-  } else if (tool.url === '/utility-tools/converter-tools/reels-downloader') {
-    overview = [
-      `The Instagram Reels Downloader is a free online tool designed to download any public Instagram Reel video as an MP4 file directly to your device — through our browser-based interface and server-side API proxy. Whether you are a content creator studying trending formats, a marketer analyzing competitor campaigns, a social media manager archiving client content, or someone who wants to save memorable Reels for offline viewing, this tool provides a simple four-step workflow: Copy, Paste, Download, Save. To build a broader media workflow, pair this with our [TikTok Downloader](/utility-tools/converter-tools/tiktok-downloader) for cross-platform content, our [Audio Bitrate Converter](/utility-tools/audio-bitrate-converter) for optimizing audio settings, or our [Image Converter](/utility-tools/image-tools/image-converter) for processing thumbnails and stills.`,
-      `The downloader works with any public Instagram Reel URL. Just paste the link, click Download, and we fetch the video through our secure API proxy (your Reel URL is processed server-side, keeping our API key private). Once the video is ready, you can preview it with the built-in player and save it directly to your device with one click. The tool supports all Instagram Reel URL formats including the igsh share parameter used for login-wall bypass, and provides clear error messages if the reel is private or the link is invalid.`,
-    ];
-    faqs = [
-      {
-        question: "Is downloading Instagram Reels legal?",
-        answer: "Downloading Instagram Reels for personal, offline viewing is generally acceptable under fair use provisions. However, redistributing or using downloaded content commercially requires permission from the original creator. Always respect copyright and intellectual property rights."
-      },
-      {
-        question: "Do I need to install any software?",
-        answer: "No software installation is required. The tool is completely web-based and works directly in your browser. Simply paste the URL, click Download, and save your Reel — no extensions or apps needed."
-      },
-      {
-        question: "What video quality can I expect?",
-        answer: "The downloader preserves the original video quality as uploaded to Instagram. Most public Reels are available at 720p HD resolution. The final quality depends on the original upload by the content creator and Instagram's compression."
-      },
-      {
-        question: "Does the downloader work on mobile devices?",
-        answer: "Yes. The tool is fully responsive and works on any modern mobile browser. You can copy a Reel link from the Instagram app, switch to your browser, paste it, and download — all on your phone or tablet."
-      },
-      {
-        question: "Are there any download limits?",
-        answer: "There are no artificial limits imposed by the tool. You can download as many Reels as needed. However, we recommend responsible usage and respect for content creators' rights."
-      },
-      {
-        question: "Why is my Reels URL not working?",
-        answer: "Ensure the URL is complete and correctly formatted (e.g., https://www.instagram.com/reel/ABC123/). Private accounts, age-restricted content, or deleted reels cannot be downloaded. Check your internet connection and try again if issues persist."
-      },
-      {
-        question: "Is my data safe when using this tool?",
-        answer: "Yes. Your Reel URL is sent to our server-side API proxy which forwards it to the RapidAPI service to fetch the video. We do not store any URLs, downloaded videos, or personal information. The video goes directly from the API to your browser."
-      },
-      {
-        question: "Can I download Reels from private Instagram accounts?",
-        answer: "No. The tool respects Instagram's privacy settings. You can only download Reels from public accounts. Private account content is not accessible through the API."
-      }
-    ];
-  } else if (tool.url === '/utility-tools/converter-tools/tiktok-downloader') {
-    overview = [
-      `The TikTok Downloader is a free online tool designed to download any public TikTok video as an MP4 file directly to your device — through our browser-based interface and server-side API proxy. Whether you are a content creator studying trending formats, a marketer analyzing competitor campaigns, a social media manager archiving client content, or someone who wants to save entertaining videos for offline viewing, this tool provides a simple four-step workflow: Find Video, Copy Link, Paste URL, Save. To build a broader media workflow, pair this with our [Instagram Reels Downloader](/utility-tools/converter-tools/reels-downloader) for cross-platform content, our [Audio Bitrate Converter](/utility-tools/audio-bitrate-converter) for optimizing audio settings, or our [Image Converter](/utility-tools/image-tools/image-converter) for processing thumbnails and stills.`,
-      `The downloader works with any public TikTok video URL. Just paste the link, click Download, and we fetch the video through our secure API proxy (your URL is processed server-side, keeping our API key private). Once the video is ready, you can preview it with the built-in player and save it directly to your device with one click. The tool supports all TikTok URL formats including standard URLs (tiktok.com/@username/video/...), shortened links (vm.tiktok.com), and mobile links (m.tiktok.com), and provides clear error messages if the video is private or the link is invalid.`,
-    ];
-    faqs = [
-      {
-        question: "Is downloading TikTok videos legal?",
-        answer: "Downloading TikTok videos for personal, offline viewing is generally acceptable under fair use provisions. However, redistributing or using downloaded content commercially requires permission from the original creator. Always respect copyright and intellectual property rights."
-      },
-      {
-        question: "Does it remove watermarks?",
-        answer: "The downloader fetches the highest quality video available from TikTok's servers. Watermark presence depends on the source and may vary. For clean results, use videos that were originally uploaded without watermarks."
-      },
-      {
-        question: "Is it free?",
-        answer: "Yes, this tool is completely free to use. There are no hidden charges or download limits. Simply paste a TikTok URL, download, and save."
-      },
-      {
-        question: "Does it work on mobile?",
-        answer: "Yes. The tool is fully responsive and works on any modern mobile browser. You can copy a video link from the TikTok app, switch to your browser, paste it, and download — all on your phone or tablet."
-      },
-      {
-        question: "What video quality can I expect?",
-        answer: "The downloader preserves the original video quality as uploaded to TikTok. Most public videos are available in 720p HD resolution. The final quality depends on the original upload by the content creator and TikTok's compression."
-      },
-      {
-        question: "Why is my TikTok URL not working?",
-        answer: "Ensure the URL is complete and correctly formatted (e.g., https://www.tiktok.com/@username/video/1234567890). Private accounts, age-restricted content, or deleted videos cannot be downloaded. Try the original share link rather than a modified or redirected URL."
-      },
-      {
-        question: "Is my data safe when using this tool?",
-        answer: "Yes. Your TikTok URL is sent to our server-side API proxy which forwards it to the RapidAPI service to fetch the video. We do not store any URLs, downloaded videos, or personal information. The video goes directly from the API to your browser."
       }
     ];
   } else if (tool.url === '/utility-tools/converter-tools/qr-code-scanner') {

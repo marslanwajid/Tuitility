@@ -401,14 +401,7 @@ export const CALCULATOR_REGISTRY: Record<string, React.ComponentType<any>> = {
     () => import('./utility/VideoToAudioExtractor'),
     { ssr: false }
   ),
-  '/utility-tools/converter-tools/reels-downloader': dynamic(
-    () => import('./utility/InstagramReelsDownloader'),
-    { ssr: false }
-  ),
-  '/utility-tools/converter-tools/tiktok-downloader': dynamic(
-    () => import('./utility/TikTokDownloader'),
-    { ssr: false }
-  ),
+
   '/utility-tools/converter-tools/qr-code-scanner': dynamic(
     () => import('./utility/QRCodeScanner'),
     { ssr: false }

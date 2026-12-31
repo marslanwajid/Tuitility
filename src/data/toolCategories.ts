@@ -10,7 +10,7 @@ export const toolCategories: ToolCategory[] = [
     name: 'Utility',
     url: '/utility-tools',
     icon: 'fas fa-tools',
-    description: 'File converters, generators, downloaders, and day-to-day digital tools.',
+    description: 'File converters, generators, PDF tools, and day-to-day digital tools.',
   },
   {
     name: 'Math',

@@ -1,920 +1,904 @@
 {
- "/math/calculators/fraction-calculator": [
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/lcd-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/improper-fraction-to-mixed-calculator",
-  "/math/calculators/lcm-calculator"
- ],
- "/math/calculators/percentage-calculator": [
-  "/math/calculators/percent-to-fraction-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/percent-error-calculator",
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/fraction-calculator",
-  "/finance/calculators/sales-tax-calculator"
- ],
- "/math/calculators/decimal-to-fraction-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/lcd-calculator",
-  "/math/calculators/improper-fraction-to-mixed-calculator",
-  "/math/calculators/percent-to-fraction-calculator"
- ],
- "/math/calculators/lcm-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/lcd-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/improper-fraction-to-mixed-calculator"
- ],
- "/math/calculators/binary-calculator": [
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/lcm-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/utility-tools/morse-code-translator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/comparing-decimals-calculator"
- ],
- "/math/calculators/lcd-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/improper-fraction-to-mixed-calculator",
-  "/math/calculators/percent-to-fraction-calculator"
- ],
- "/math/calculators/comparing-fractions-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/lcd-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/improper-fraction-to-mixed-calculator",
-  "/math/calculators/lcm-calculator"
- ],
- "/math/calculators/decimal-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/integral-calculator",
-  "/math/calculators/derivative-calculator",
-  "/math/calculators/binary-calculator"
- ],
- "/math/calculators/comparing-decimals-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/integral-calculator",
-  "/math/calculators/derivative-calculator",
-  "/math/calculators/binary-calculator"
- ],
- "/math/calculators/fraction-to-percent-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/lcd-calculator",
-  "/math/calculators/improper-fraction-to-mixed-calculator",
-  "/math/calculators/percent-to-fraction-calculator"
- ],
- "/math/calculators/improper-fraction-to-mixed-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/lcd-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/percent-to-fraction-calculator"
- ],
- "/math/calculators/percent-to-fraction-calculator": [
-  "/math/calculators/fraction-calculator",
-  "/math/calculators/comparing-fractions-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/lcd-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/improper-fraction-to-mixed-calculator"
- ],
- "/math/calculators/sse-calculator": [
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/comparing-decimals-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/math/calculators/percent-error-calculator",
-  "/math/calculators/percentage-calculator"
- ],
- "/math/calculators/derivative-calculator": [
-  "/math/calculators/integral-calculator",
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/sse-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/math/calculators/percent-error-calculator",
-  "/math/calculators/binary-calculator"
- ],
- "/math/calculators/integral-calculator": [
-  "/math/calculators/derivative-calculator",
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/sse-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/math/calculators/percent-error-calculator",
-  "/math/calculators/binary-calculator"
- ],
- "/math/calculators/sig-fig-calculator": [
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/comparing-decimals-calculator",
-  "/math/calculators/decimal-to-fraction-calculator",
-  "/math/calculators/percent-error-calculator",
-  "/math/calculators/sse-calculator",
-  "/math/calculators/percentage-calculator"
- ],
- "/math/calculators/percent-error-calculator": [
-  "/math/calculators/percentage-calculator",
-  "/math/calculators/percent-to-fraction-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/comparing-decimals-calculator",
-  "/math/calculators/fraction-calculator"
- ],
- "/finance/calculators/mortgage-calculator": [
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/house-affordability-calculator",
-  "/finance/calculators/down-payment-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/rental-property-calculator",
-  "/finance/calculators/insurance-calculator"
- ],
- "/finance/calculators/amortization-calculator": [
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/house-affordability-calculator",
-  "/finance/calculators/down-payment-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/rental-property-calculator",
-  "/finance/calculators/loan-calculator"
- ],
- "/finance/calculators/loan-calculator": [
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/house-affordability-calculator",
-  "/finance/calculators/down-payment-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/business-loan-calculator"
- ],
- "/finance/calculators/currency-calculator": [
-  "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
-  "/finance/calculators/sales-tax-calculator",
-  "/finance/calculators/budget-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/etsy-fee-calculator",
-  "/finance/calculators/fiverr-fee-calculator",
-  "/utility-tools/converter-tools/scrap-silver-calculator"
- ],
- "/finance/calculators/house-affordability-calculator": [
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/down-payment-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/rental-property-calculator",
-  "/finance/calculators/loan-calculator"
- ],
- "/finance/calculators/compound-interest-calculator": [
-  "/finance/calculators/investment-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/retirement-calculator",
-  "/finance/calculators/present-value-calculator",
-  "/finance/calculators/future-value-calculator",
-  "/finance/calculators/currency-calculator"
- ],
- "/finance/calculators/roi-calculator": [
-  "/finance/calculators/investment-calculator",
-  "/finance/calculators/compound-interest-calculator",
-  "/math/calculators/percentage-calculator",
-  "/finance/calculators/future-value-calculator",
-  "/finance/calculators/etsy-fee-calculator",
-  "/finance/calculators/fiverr-fee-calculator",
-  "/utility-tools/converter-tools/scrap-silver-calculator"
- ],
- "/finance/calculators/business-loan-calculator": [
-  "/finance/calculators/loan-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/debt-payoff-calculator",
-  "/finance/calculators/credit-card-calculator",
-  "/finance/calculators/debt-income-calculator"
- ],
- "/finance/calculators/credit-card-calculator": [
-  "/finance/calculators/loan-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/business-loan-calculator",
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/debt-payoff-calculator",
-  "/finance/calculators/debt-income-calculator"
- ],
- "/finance/calculators/investment-calculator": [
-  "/finance/calculators/compound-interest-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/retirement-calculator",
-  "/finance/calculators/present-value-calculator",
-  "/finance/calculators/future-value-calculator",
-  "/finance/calculators/currency-calculator"
- ],
- "/finance/calculators/tax-calculator": [
-  "/finance/calculators/budget-calculator",
-  "/finance/calculators/sales-tax-calculator",
-  "/finance/calculators/insurance-calculator",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/debt-payoff-calculator",
-  "/knowledge/calculators/zakat-calculator"
- ],
- "/finance/calculators/retirement-calculator": [
-  "/finance/calculators/compound-interest-calculator",
-  "/finance/calculators/investment-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/present-value-calculator",
-  "/finance/calculators/future-value-calculator",
-  "/finance/calculators/currency-calculator"
- ],
- "/finance/calculators/sales-tax-calculator": [
-  "/math/calculators/percentage-calculator",
-  "/math/calculators/percent-to-fraction-calculator",
-  "/math/calculators/fraction-to-percent-calculator",
-  "/finance/calculators/fiverr-fee-calculator",
-  "/finance/calculators/etsy-fee-calculator",
-  "/finance/calculators/tax-calculator"
- ],
- "/finance/calculators/debt-payoff-calculator": [
-  "/finance/calculators/loan-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/business-loan-calculator",
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/credit-card-calculator",
-  "/finance/calculators/debt-income-calculator"
- ],
- "/finance/calculators/insurance-calculator": [
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/house-affordability-calculator",
-  "/finance/calculators/down-payment-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/rental-property-calculator"
- ],
- "/finance/calculators/budget-calculator": [
-  "/finance/calculators/debt-payoff-calculator",
-  "/finance/calculators/credit-card-calculator",
-  "/finance/calculators/loan-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/tax-calculator"
- ],
- "/finance/calculators/rental-property-calculator": [
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/house-affordability-calculator",
-  "/finance/calculators/down-payment-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/loan-calculator"
- ],
- "/finance/calculators/debt-income-calculator": [
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/house-affordability-calculator",
-  "/finance/calculators/down-payment-calculator",
-  "/finance/calculators/rental-property-calculator",
-  "/finance/calculators/loan-calculator"
- ],
- "/finance/calculators/down-payment-calculator": [
-  "/finance/calculators/mortgage-calculator",
-  "/finance/calculators/amortization-calculator",
-  "/finance/calculators/house-affordability-calculator",
-  "/finance/calculators/debt-income-calculator",
-  "/finance/calculators/rental-property-calculator",
-  "/finance/calculators/loan-calculator"
- ],
- "/finance/calculators/present-value-calculator": [
-  "/finance/calculators/compound-interest-calculator",
-  "/finance/calculators/investment-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/retirement-calculator",
-  "/finance/calculators/future-value-calculator",
-  "/finance/calculators/currency-calculator"
- ],
- "/finance/calculators/future-value-calculator": [
-  "/finance/calculators/compound-interest-calculator",
-  "/finance/calculators/investment-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/retirement-calculator",
-  "/finance/calculators/present-value-calculator",
-  "/finance/calculators/currency-calculator"
- ],
- "/finance/calculators/etsy-fee-calculator": [
-  "/finance/calculators/fiverr-fee-calculator",
-  "/finance/calculators/sales-tax-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/budget-calculator",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/future-value-calculator"
- ],
- "/finance/calculators/fiverr-fee-calculator": [
-  "/finance/calculators/etsy-fee-calculator",
-  "/finance/calculators/sales-tax-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/budget-calculator",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/mortgage-calculator"
- ],
- "/science/calculators/wave-speed-calculator": [
-  "/science/calculators/gravity-calculator",
-  "/science/calculators/work-power-calculator",
-  "/science/calculators/dbm-watts-calculator",
-  "/science/calculators/dbm-milliwatts-calculator",
-  "/science/calculators/ph-calculator",
-  "/science/calculators/dilution-calculator"
- ],
- "/science/calculators/gravity-calculator": [
-  "/science/calculators/wave-speed-calculator",
-  "/science/calculators/work-power-calculator",
-  "/science/calculators/dbm-watts-calculator",
-  "/science/calculators/dbm-milliwatts-calculator",
-  "/science/calculators/ph-calculator"
- ],
- "/science/calculators/work-power-calculator": [
-  "/science/calculators/wave-speed-calculator",
-  "/science/calculators/gravity-calculator",
-  "/science/calculators/dbm-watts-calculator",
-  "/science/calculators/dbm-milliwatts-calculator",
-  "/science/calculators/capacitance-calculator",
-  "/science/calculators/electric-flux-calculator"
- ],
- "/science/calculators/dbm-watts-calculator": [
-  "/science/calculators/wave-speed-calculator",
-  "/science/calculators/gravity-calculator",
-  "/science/calculators/work-power-calculator",
-  "/science/calculators/dbm-milliwatts-calculator",
-  "/science/calculators/capacitance-calculator",
-  "/science/calculators/electric-flux-calculator"
- ],
- "/science/calculators/dbm-milliwatts-calculator": [
-  "/science/calculators/wave-speed-calculator",
-  "/science/calculators/gravity-calculator",
-  "/science/calculators/work-power-calculator",
-  "/science/calculators/dbm-watts-calculator",
-  "/science/calculators/capacitance-calculator",
-  "/science/calculators/electric-flux-calculator"
- ],
- "/science/calculators/capacitance-calculator": [
-  "/science/calculators/electric-flux-calculator",
-  "/science/calculators/dbm-watts-calculator",
-  "/science/calculators/dbm-milliwatts-calculator",
-  "/science/calculators/work-power-calculator",
-  "/science/calculators/average-atomic-mass-calculator"
- ],
- "/science/calculators/electric-flux-calculator": [
-  "/science/calculators/capacitance-calculator",
-  "/science/calculators/dbm-watts-calculator",
-  "/science/calculators/dbm-milliwatts-calculator",
-  "/science/calculators/work-power-calculator",
-  "/science/calculators/ph-calculator",
-  "/science/calculators/dilution-calculator"
- ],
- "/science/calculators/average-atomic-mass-calculator": [
-  "/science/calculators/ph-calculator",
-  "/science/calculators/dilution-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/science/calculators/electric-flux-calculator",
-  "/science/calculators/capacitance-calculator"
- ],
- "/science/calculators/dilution-calculator": [
-  "/science/calculators/ph-calculator",
-  "/science/calculators/average-atomic-mass-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/science/calculators/electric-flux-calculator",
-  "/science/calculators/wave-speed-calculator"
- ],
- "/science/calculators/ph-calculator": [
-  "/science/calculators/dilution-calculator",
-  "/science/calculators/average-atomic-mass-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/science/calculators/electric-flux-calculator",
-  "/science/calculators/wave-speed-calculator",
-  "/science/calculators/gravity-calculator"
- ],
- "/health/calculators/bmi-calculator": [
-  "/health/calculators/body-fat-calculator",
-  "/health/calculators/ideal-body-weight-calculator",
-  "/health/calculators/bri-calculator",
-  "/health/calculators/diabetes-risk-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/calorie-calculator"
- ],
- "/health/calculators/calorie-calculator": [
-  "/health/calculators/tdee-calculator",
-  "/health/calculators/calorie-burn-calculator",
-  "/health/calculators/weight-loss-calculator",
-  "/health/calculators/weight-gain-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/bmi-calculator"
- ],
- "/health/calculators/calorie-burn-calculator": [
-  "/health/calculators/calorie-calculator",
-  "/health/calculators/tdee-calculator",
-  "/health/calculators/weight-loss-calculator",
-  "/health/calculators/weight-gain-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/bmi-calculator"
- ],
- "/health/calculators/water-intake-calculator": [
-  "/health/calculators/weight-loss-calculator",
-  "/health/calculators/weight-gain-calculator",
-  "/health/calculators/calorie-calculator",
-  "/health/calculators/tdee-calculator",
-  "/health/calculators/bmi-calculator",
-  "/health/calculators/body-fat-calculator"
- ],
- "/health/calculators/weight-loss-calculator": [
-  "/health/calculators/calorie-calculator",
-  "/health/calculators/tdee-calculator",
-  "/health/calculators/calorie-burn-calculator",
-  "/health/calculators/weight-gain-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/water-intake-calculator"
- ],
- "/health/calculators/weight-gain-calculator": [
-  "/health/calculators/calorie-calculator",
-  "/health/calculators/tdee-calculator",
-  "/health/calculators/calorie-burn-calculator",
-  "/health/calculators/weight-loss-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/water-intake-calculator"
- ],
- "/health/calculators/body-fat-calculator": [
-  "/health/calculators/bmi-calculator",
-  "/health/calculators/ideal-body-weight-calculator",
-  "/health/calculators/bri-calculator",
-  "/health/calculators/diabetes-risk-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/weight-loss-calculator"
- ],
- "/health/calculators/ideal-body-weight-calculator": [
-  "/health/calculators/bmi-calculator",
-  "/health/calculators/body-fat-calculator",
-  "/health/calculators/bri-calculator",
-  "/health/calculators/diabetes-risk-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/weight-loss-calculator"
- ],
- "/health/calculators/diabetes-risk-calculator": [
-  "/health/calculators/bmi-calculator",
-  "/health/calculators/body-fat-calculator",
-  "/health/calculators/ideal-body-weight-calculator",
-  "/health/calculators/bri-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/water-intake-calculator"
- ],
- "/health/calculators/dri-calculator": [
-  "/health/calculators/bmi-calculator",
-  "/health/calculators/body-fat-calculator",
-  "/health/calculators/ideal-body-weight-calculator",
-  "/health/calculators/bri-calculator",
-  "/health/calculators/diabetes-risk-calculator",
-  "/health/calculators/calorie-calculator"
- ],
- "/health/calculators/bri-calculator": [
-  "/health/calculators/bmi-calculator",
-  "/health/calculators/body-fat-calculator",
-  "/health/calculators/ideal-body-weight-calculator",
-  "/health/calculators/diabetes-risk-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/tdee-calculator"
- ],
- "/health/calculators/tdee-calculator": [
-  "/health/calculators/calorie-calculator",
-  "/health/calculators/calorie-burn-calculator",
-  "/health/calculators/weight-loss-calculator",
-  "/health/calculators/weight-gain-calculator",
-  "/health/calculators/dri-calculator",
-  "/health/calculators/bmi-calculator"
- ],
- "/utility-tools/image-tools/image-to-webp-converter": [
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/image-tools/aspect-ratio-converter",
-  "/utility-tools/exif-data-remover",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/image-tools/gif-compressor"
- ],
- "/utility-tools/image-tools/image-converter": [
-  "/utility-tools/image-tools/image-to-webp-converter",
-  "/utility-tools/image-tools/aspect-ratio-converter",
-  "/utility-tools/exif-data-remover",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/image-tools/gif-background-remover"
- ],
- "/utility-tools/word-counter": [
-  "/utility-tools/diff-checker",
-  "/utility-tools/converter-tools/text-case-converter",
-  "/utility-tools/genz-translator",
-  "/utility-tools/english-to-ipa-translator",
-  "/utility-tools/morse-code-translator",
-  "/knowledge/calculators/gpa-calculator",
-  "/utility-tools/token-counter"
- ],
- "/utility-tools/diff-checker": [
-  "/utility-tools/word-counter",
-  "/utility-tools/converter-tools/text-case-converter",
-  "/utility-tools/genz-translator",
-  "/utility-tools/english-to-ipa-translator",
-  "/utility-tools/morse-code-translator",
-  "/utility-tools/html-to-markdown-converter",
-  "/utility-tools/password-generator",
-  "/utility-tools/token-counter"
- ],
- "/utility-tools/password-generator": [
-  "/utility-tools/qr-code-generator",
-  "/utility-tools/converter-tools/qr-code-scanner",
-  "/utility-tools/word-counter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/converter-tools/text-case-converter"
- ],
- "/utility-tools/qr-code-generator": [
-  "/utility-tools/converter-tools/qr-code-scanner",
-  "/utility-tools/password-generator",
-  "/utility-tools/converter-tools/rgb-to-hex-converter",
-  "/utility-tools/image-tools/image-converter"
- ],
- "/utility-tools/ocr-pdf-generator": [
-  "/utility-tools/converter-tools/merge-pdf",
-  "/utility-tools/converter-tools/split-pdf",
-  "/utility-tools/converter-tools/delete-pdf-pages",
-  "/utility-tools/converter-tools/organize-pdf-pages",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/genz-translator"
- ],
- "/utility-tools/genz-translator": [
-  "/utility-tools/word-counter",
-  "/utility-tools/converter-tools/text-case-converter",
-  "/utility-tools/english-to-ipa-translator",
-  "/utility-tools/diff-checker",
-  "/utility-tools/morse-code-translator",
-  "/utility-tools/qr-code-generator"
- ],
- "/utility-tools/converter-tools/rgb-to-hex-converter": [
-  "/utility-tools/converter-tools/rgb-to-pantone-converter",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/converter-tools/svg-to-code-converter",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/converter-tools/code-to-svg-converter",
-  "/utility-tools/html-to-markdown-converter"
- ],
- "/utility-tools/converter-tools/text-case-converter": [
-  "/utility-tools/word-counter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/genz-translator",
-  "/utility-tools/english-to-ipa-translator",
-  "/utility-tools/morse-code-translator",
-  "/utility-tools/converter-tools/pdf-to-image-converter"
- ],
- "/utility-tools/converter-tools/pdf-to-image-converter": [
-  "/utility-tools/image-tools/image-to-webp-converter",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/image-tools/aspect-ratio-converter",
-  "/utility-tools/exif-data-remover",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/image-tools/gif-compressor"
- ],
- "/utility-tools/converter-tools/merge-pdf": [
-  "/utility-tools/converter-tools/split-pdf",
-  "/utility-tools/converter-tools/delete-pdf-pages",
-  "/utility-tools/converter-tools/organize-pdf-pages",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/ocr-pdf-generator",
-  "/utility-tools/converter-tools/text-case-converter"
- ],
- "/utility-tools/converter-tools/split-pdf": [
-  "/utility-tools/converter-tools/merge-pdf",
-  "/utility-tools/converter-tools/delete-pdf-pages",
-  "/utility-tools/converter-tools/organize-pdf-pages",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/ocr-pdf-generator"
- ],
- "/utility-tools/converter-tools/delete-pdf-pages": [
-  "/utility-tools/converter-tools/merge-pdf",
-  "/utility-tools/converter-tools/split-pdf",
-  "/utility-tools/converter-tools/organize-pdf-pages",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/ocr-pdf-generator",
-  "/utility-tools/morse-code-translator"
- ],
- "/utility-tools/converter-tools/organize-pdf-pages": [
-  "/utility-tools/converter-tools/merge-pdf",
-  "/utility-tools/converter-tools/split-pdf",
-  "/utility-tools/converter-tools/delete-pdf-pages",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/ocr-pdf-generator",
-  "/utility-tools/morse-code-translator"
- ],
- "/utility-tools/morse-code-translator": [
-  "/math/calculators/binary-calculator",
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/lcm-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/utility-tools/word-counter",
-  "/utility-tools/diff-checker"
- ],
- "/utility-tools/html-to-markdown-converter": [
-  "/utility-tools/markdown-file-viewer",
-  "/utility-tools/json-formatter-validator",
-  "/utility-tools/converter-tools/svg-to-code-converter",
-  "/utility-tools/converter-tools/code-to-svg-converter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/image-tools/image-converter"
- ],
- "/utility-tools/markdown-file-viewer": [
-  "/utility-tools/html-to-markdown-converter",
-  "/utility-tools/json-formatter-validator",
-  "/utility-tools/converter-tools/svg-to-code-converter",
-  "/utility-tools/converter-tools/code-to-svg-converter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/english-to-ipa-translator"
- ],
- "/utility-tools/json-formatter-validator": [
-  "/utility-tools/html-to-markdown-converter",
-  "/utility-tools/markdown-file-viewer",
-  "/utility-tools/converter-tools/svg-to-code-converter",
-  "/utility-tools/converter-tools/code-to-svg-converter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/english-to-ipa-translator",
-  "/utility-tools/token-counter"
- ],
- "/utility-tools/english-to-ipa-translator": [
-  "/utility-tools/word-counter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/converter-tools/text-case-converter",
-  "/utility-tools/genz-translator",
-  "/utility-tools/morse-code-translator",
-  "/utility-tools/audio-bitrate-converter"
- ],
- "/utility-tools/audio-bitrate-converter": [
-  "/utility-tools/audio-format-converter",
-  "/utility-tools/video-to-audio-extractor",
-  "/utility-tools/converter-tools/video-compressor",
-  "/utility-tools/english-to-ipa-translator",
-  "/utility-tools/json-formatter-validator"
- ],
- "/utility-tools/audio-format-converter": [
-  "/utility-tools/audio-bitrate-converter",
-  "/utility-tools/video-to-audio-extractor",
-  "/utility-tools/converter-tools/video-compressor",
-  "/utility-tools/converter-tools/reels-downloader",
-  "/utility-tools/english-to-ipa-translator"
- ],
- "/utility-tools/video-to-audio-extractor": [
-  "/utility-tools/audio-bitrate-converter",
-  "/utility-tools/audio-format-converter",
-  "/utility-tools/converter-tools/video-compressor",
-  "/utility-tools/converter-tools/video-to-gif",
-  "/utility-tools/image-tools/gif-compressor",
-  "/utility-tools/converter-tools/reels-downloader"
- ],
- "/utility-tools/converter-tools/reels-downloader": [
-  "/utility-tools/converter-tools/video-compressor",
-  "/utility-tools/converter-tools/video-to-gif",
-  "/utility-tools/video-to-audio-extractor",
-  "/utility-tools/image-tools/gif-compressor",
-  "/utility-tools/converter-tools/tiktok-downloader",
-  "/utility-tools/converter-tools/qr-code-scanner"
- ],
- "/utility-tools/converter-tools/tiktok-downloader": [
-  "/utility-tools/converter-tools/video-compressor",
-  "/utility-tools/converter-tools/video-to-gif",
-  "/utility-tools/video-to-audio-extractor",
-  "/utility-tools/image-tools/gif-compressor",
-  "/utility-tools/converter-tools/reels-downloader",
-  "/utility-tools/converter-tools/qr-code-scanner"
- ],
- "/utility-tools/converter-tools/qr-code-scanner": [
-  "/utility-tools/qr-code-generator",
-  "/utility-tools/password-generator",
-  "/utility-tools/converter-tools/reels-downloader",
-  "/utility-tools/converter-tools/tiktok-downloader",
-  "/utility-tools/video-to-audio-extractor",
-  "/utility-tools/converter-tools/video-compressor"
- ],
- "/utility-tools/image-tools/aspect-ratio-converter": [
-  "/utility-tools/image-tools/image-to-webp-converter",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/exif-data-remover",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/image-tools/gif-compressor"
- ],
- "/utility-tools/image-tools/color-blindness-simulator": [
-  "/utility-tools/image-tools/image-to-webp-converter",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/image-tools/aspect-ratio-converter",
-  "/utility-tools/exif-data-remover",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/converter-tools/rgb-to-pantone-converter"
- ],
- "/utility-tools/converter-tools/rgb-to-pantone-converter": [
-  "/utility-tools/converter-tools/rgb-to-hex-converter",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/converter-tools/svg-to-code-converter",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
-  "/utility-tools/image-tools/aspect-ratio-converter"
- ],
- "/utility-tools/converter-tools/gold-precious-metal-weight-converter": [
-  "/knowledge/calculators/fuel-calculator",
-  "/knowledge/calculators/carbon-footprint-calculator",
-  "/knowledge/calculators/zakat-calculator",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/budget-calculator",
-  "/finance/calculators/roi-calculator",
-  "/utility-tools/converter-tools/scrap-silver-calculator"
- ],
- "/utility-tools/converter-tools/svg-to-code-converter": [
-  "/utility-tools/html-to-markdown-converter",
-  "/utility-tools/markdown-file-viewer",
-  "/utility-tools/json-formatter-validator",
-  "/utility-tools/converter-tools/code-to-svg-converter",
-  "/utility-tools/converter-tools/rgb-to-pantone-converter",
-  "/utility-tools/converter-tools/rgb-to-hex-converter"
- ],
- "/utility-tools/converter-tools/code-to-svg-converter": [
-  "/utility-tools/html-to-markdown-converter",
-  "/utility-tools/markdown-file-viewer",
-  "/utility-tools/json-formatter-validator",
-  "/utility-tools/converter-tools/svg-to-code-converter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/image-tools/image-converter"
- ],
- "/utility-tools/converter-tools/video-to-gif": [
-  "/utility-tools/converter-tools/video-compressor",
-  "/utility-tools/video-to-audio-extractor",
-  "/utility-tools/image-tools/gif-compressor",
-  "/utility-tools/converter-tools/reels-downloader",
-  "/utility-tools/converter-tools/tiktok-downloader",
-  "/utility-tools/image-tools/gif-background-remover"
- ],
- "/utility-tools/image-tools/gif-compressor": [
-  "/utility-tools/image-tools/image-to-webp-converter",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/image-tools/aspect-ratio-converter",
-  "/utility-tools/exif-data-remover",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/image-tools/gif-background-remover"
- ],
- "/utility-tools/image-tools/gif-background-remover": [
-  "/utility-tools/image-tools/gif-compressor",
-  "/utility-tools/converter-tools/video-to-gif",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/image-tools/image-to-webp-converter",
-  "/utility-tools/converter-tools/video-compressor",
-  "/utility-tools/exif-data-remover"
- ],
- "/utility-tools/converter-tools/video-compressor": [
-  "/utility-tools/audio-bitrate-converter",
-  "/utility-tools/audio-format-converter",
-  "/utility-tools/video-to-audio-extractor",
-  "/utility-tools/converter-tools/video-to-gif",
-  "/utility-tools/image-tools/gif-compressor",
-  "/utility-tools/converter-tools/reels-downloader"
- ],
- "/utility-tools/exif-data-remover": [
-  "/utility-tools/image-tools/image-to-webp-converter",
-  "/utility-tools/image-tools/image-converter",
-  "/utility-tools/image-tools/aspect-ratio-converter",
-  "/utility-tools/image-tools/color-blindness-simulator",
-  "/utility-tools/converter-tools/pdf-to-image-converter",
-  "/utility-tools/image-tools/gif-compressor"
- ],
- "/knowledge/calculators/gpa-calculator": [
-  "/knowledge/calculators/wpm-calculator",
-  "/utility-tools/word-counter",
-  "/knowledge/calculators/habit-formation-calculator",
-  "/knowledge/calculators/language-level-calculator",
-  "/knowledge/calculators/average-time-calculator",
-  "/knowledge/calculators/age-calculator",
-  "/knowledge/calculators/zodiac-moon-phase"
- ],
- "/knowledge/calculators/age-calculator": [
-  "/knowledge/calculators/chronological-age-calculator",
-  "/knowledge/calculators/zodiac-moon-phase",
-  "/knowledge/calculators/wpm-calculator",
-  "/knowledge/calculators/gpa-calculator",
-  "/knowledge/calculators/habit-formation-calculator"
- ],
- "/knowledge/calculators/wpm-calculator": [
-  "/knowledge/calculators/gpa-calculator",
-  "/utility-tools/word-counter",
-  "/knowledge/calculators/habit-formation-calculator",
-  "/knowledge/calculators/language-level-calculator",
-  "/knowledge/calculators/average-time-calculator",
-  "/knowledge/calculators/age-calculator",
-  "/knowledge/calculators/chronological-age-calculator"
- ],
- "/knowledge/calculators/habit-formation-calculator": [
-  "/knowledge/calculators/gpa-calculator",
-  "/knowledge/calculators/wpm-calculator",
-  "/utility-tools/word-counter",
-  "/knowledge/calculators/language-level-calculator",
-  "/knowledge/calculators/average-time-calculator",
-  "/knowledge/calculators/fuel-calculator"
- ],
- "/knowledge/calculators/language-level-calculator": [
-  "/knowledge/calculators/career-assessment-calculator",
-  "/knowledge/calculators/mbti-calculator",
-  "/knowledge/calculators/anxiety-assessment-calculator",
-  "/knowledge/calculators/trauma-assessment-calculator",
-  "/knowledge/calculators/gpa-calculator",
-  "/knowledge/calculators/wpm-calculator"
- ],
- "/knowledge/calculators/fuel-calculator": [
-  "/knowledge/calculators/carbon-footprint-calculator",
-  "/knowledge/calculators/zakat-calculator",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/budget-calculator",
-  "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
-  "/knowledge/calculators/average-time-calculator"
- ],
- "/knowledge/calculators/average-time-calculator": [
-  "/math/calculators/sse-calculator",
-  "/math/calculators/percent-error-calculator",
-  "/math/calculators/sig-fig-calculator",
-  "/math/calculators/decimal-calculator",
-  "/math/calculators/comparing-decimals-calculator",
-  "/math/calculators/percentage-calculator"
- ],
- "/knowledge/calculators/career-assessment-calculator": [
-  "/knowledge/calculators/mbti-calculator",
-  "/knowledge/calculators/anxiety-assessment-calculator",
-  "/knowledge/calculators/trauma-assessment-calculator",
-  "/knowledge/calculators/language-level-calculator",
-  "/knowledge/calculators/average-time-calculator",
-  "/knowledge/calculators/fuel-calculator"
- ],
- "/knowledge/calculators/trauma-assessment-calculator": [
-  "/knowledge/calculators/career-assessment-calculator",
-  "/knowledge/calculators/mbti-calculator",
-  "/knowledge/calculators/anxiety-assessment-calculator",
-  "/knowledge/calculators/language-level-calculator",
-  "/knowledge/calculators/average-time-calculator"
- ],
- "/knowledge/calculators/anxiety-assessment-calculator": [
-  "/knowledge/calculators/career-assessment-calculator",
-  "/knowledge/calculators/mbti-calculator",
-  "/knowledge/calculators/trauma-assessment-calculator",
-  "/knowledge/calculators/language-level-calculator",
-  "/knowledge/calculators/carbon-footprint-calculator"
- ],
- "/knowledge/calculators/mbti-calculator": [
-  "/knowledge/calculators/career-assessment-calculator",
-  "/knowledge/calculators/anxiety-assessment-calculator",
-  "/knowledge/calculators/trauma-assessment-calculator",
-  "/knowledge/calculators/language-level-calculator",
-  "/knowledge/calculators/carbon-footprint-calculator",
-  "/knowledge/calculators/zakat-calculator"
- ],
- "/knowledge/calculators/carbon-footprint-calculator": [
-  "/knowledge/calculators/fuel-calculator",
-  "/knowledge/calculators/zakat-calculator",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/budget-calculator",
-  "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
-  "/knowledge/calculators/mbti-calculator"
- ],
- "/knowledge/calculators/zakat-calculator": [
-  "/finance/calculators/budget-calculator",
-  "/finance/calculators/tax-calculator",
-  "/finance/calculators/sales-tax-calculator",
-  "/finance/calculators/insurance-calculator",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/debt-payoff-calculator"
- ],
- "/knowledge/calculators/zodiac-moon-phase": [
-  "/knowledge/calculators/age-calculator",
-  "/knowledge/calculators/chronological-age-calculator",
-  "/knowledge/calculators/zakat-calculator",
-  "/knowledge/calculators/gpa-calculator",
-  "/knowledge/calculators/carbon-footprint-calculator"
- ],
- "/knowledge/calculators/chronological-age-calculator": [
-  "/knowledge/calculators/age-calculator",
-  "/knowledge/calculators/zodiac-moon-phase",
-  "/knowledge/calculators/gpa-calculator",
-  "/knowledge/calculators/zakat-calculator"
- ],
- "/utility-tools/token-counter": [
-  "/utility-tools/word-counter",
-  "/utility-tools/diff-checker",
-  "/utility-tools/converter-tools/text-case-converter",
-  "/utility-tools/json-formatter-validator",
-  "/utility-tools/markdown-file-viewer"
- ],
- "/utility-tools/converter-tools/scrap-silver-calculator": [
-  "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
-  "/finance/calculators/currency-calculator",
-  "/finance/calculators/roi-calculator",
-  "/finance/calculators/sales-tax-calculator"
- ]
+  "/math/calculators/fraction-calculator": [
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/lcd-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/improper-fraction-to-mixed-calculator",
+    "/math/calculators/lcm-calculator"
+  ],
+  "/math/calculators/percentage-calculator": [
+    "/math/calculators/percent-to-fraction-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/percent-error-calculator",
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/fraction-calculator",
+    "/finance/calculators/sales-tax-calculator"
+  ],
+  "/math/calculators/decimal-to-fraction-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/lcd-calculator",
+    "/math/calculators/improper-fraction-to-mixed-calculator",
+    "/math/calculators/percent-to-fraction-calculator"
+  ],
+  "/math/calculators/lcm-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/lcd-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/improper-fraction-to-mixed-calculator"
+  ],
+  "/math/calculators/binary-calculator": [
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/lcm-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/utility-tools/morse-code-translator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/comparing-decimals-calculator"
+  ],
+  "/math/calculators/lcd-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/improper-fraction-to-mixed-calculator",
+    "/math/calculators/percent-to-fraction-calculator"
+  ],
+  "/math/calculators/comparing-fractions-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/lcd-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/improper-fraction-to-mixed-calculator",
+    "/math/calculators/lcm-calculator"
+  ],
+  "/math/calculators/decimal-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/integral-calculator",
+    "/math/calculators/derivative-calculator",
+    "/math/calculators/binary-calculator"
+  ],
+  "/math/calculators/comparing-decimals-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/integral-calculator",
+    "/math/calculators/derivative-calculator",
+    "/math/calculators/binary-calculator"
+  ],
+  "/math/calculators/fraction-to-percent-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/lcd-calculator",
+    "/math/calculators/improper-fraction-to-mixed-calculator",
+    "/math/calculators/percent-to-fraction-calculator"
+  ],
+  "/math/calculators/improper-fraction-to-mixed-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/lcd-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/percent-to-fraction-calculator"
+  ],
+  "/math/calculators/percent-to-fraction-calculator": [
+    "/math/calculators/fraction-calculator",
+    "/math/calculators/comparing-fractions-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/lcd-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/improper-fraction-to-mixed-calculator"
+  ],
+  "/math/calculators/sse-calculator": [
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/comparing-decimals-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/math/calculators/percent-error-calculator",
+    "/math/calculators/percentage-calculator"
+  ],
+  "/math/calculators/derivative-calculator": [
+    "/math/calculators/integral-calculator",
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/sse-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/math/calculators/percent-error-calculator",
+    "/math/calculators/binary-calculator"
+  ],
+  "/math/calculators/integral-calculator": [
+    "/math/calculators/derivative-calculator",
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/sse-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/math/calculators/percent-error-calculator",
+    "/math/calculators/binary-calculator"
+  ],
+  "/math/calculators/sig-fig-calculator": [
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/comparing-decimals-calculator",
+    "/math/calculators/decimal-to-fraction-calculator",
+    "/math/calculators/percent-error-calculator",
+    "/math/calculators/sse-calculator",
+    "/math/calculators/percentage-calculator"
+  ],
+  "/math/calculators/percent-error-calculator": [
+    "/math/calculators/percentage-calculator",
+    "/math/calculators/percent-to-fraction-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/comparing-decimals-calculator",
+    "/math/calculators/fraction-calculator"
+  ],
+  "/finance/calculators/mortgage-calculator": [
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/house-affordability-calculator",
+    "/finance/calculators/down-payment-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/rental-property-calculator",
+    "/finance/calculators/insurance-calculator"
+  ],
+  "/finance/calculators/amortization-calculator": [
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/house-affordability-calculator",
+    "/finance/calculators/down-payment-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/rental-property-calculator",
+    "/finance/calculators/loan-calculator"
+  ],
+  "/finance/calculators/loan-calculator": [
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/house-affordability-calculator",
+    "/finance/calculators/down-payment-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/business-loan-calculator"
+  ],
+  "/finance/calculators/currency-calculator": [
+    "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
+    "/finance/calculators/sales-tax-calculator",
+    "/finance/calculators/budget-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/etsy-fee-calculator",
+    "/finance/calculators/fiverr-fee-calculator",
+    "/utility-tools/converter-tools/scrap-silver-calculator"
+  ],
+  "/finance/calculators/house-affordability-calculator": [
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/down-payment-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/rental-property-calculator",
+    "/finance/calculators/loan-calculator"
+  ],
+  "/finance/calculators/compound-interest-calculator": [
+    "/finance/calculators/investment-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/retirement-calculator",
+    "/finance/calculators/present-value-calculator",
+    "/finance/calculators/future-value-calculator",
+    "/finance/calculators/currency-calculator"
+  ],
+  "/finance/calculators/roi-calculator": [
+    "/finance/calculators/investment-calculator",
+    "/finance/calculators/compound-interest-calculator",
+    "/math/calculators/percentage-calculator",
+    "/finance/calculators/future-value-calculator",
+    "/finance/calculators/etsy-fee-calculator",
+    "/finance/calculators/fiverr-fee-calculator",
+    "/utility-tools/converter-tools/scrap-silver-calculator"
+  ],
+  "/finance/calculators/business-loan-calculator": [
+    "/finance/calculators/loan-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/debt-payoff-calculator",
+    "/finance/calculators/credit-card-calculator",
+    "/finance/calculators/debt-income-calculator"
+  ],
+  "/finance/calculators/credit-card-calculator": [
+    "/finance/calculators/loan-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/business-loan-calculator",
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/debt-payoff-calculator",
+    "/finance/calculators/debt-income-calculator"
+  ],
+  "/finance/calculators/investment-calculator": [
+    "/finance/calculators/compound-interest-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/retirement-calculator",
+    "/finance/calculators/present-value-calculator",
+    "/finance/calculators/future-value-calculator",
+    "/finance/calculators/currency-calculator"
+  ],
+  "/finance/calculators/tax-calculator": [
+    "/finance/calculators/budget-calculator",
+    "/finance/calculators/sales-tax-calculator",
+    "/finance/calculators/insurance-calculator",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/debt-payoff-calculator",
+    "/knowledge/calculators/zakat-calculator"
+  ],
+  "/finance/calculators/retirement-calculator": [
+    "/finance/calculators/compound-interest-calculator",
+    "/finance/calculators/investment-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/present-value-calculator",
+    "/finance/calculators/future-value-calculator",
+    "/finance/calculators/currency-calculator"
+  ],
+  "/finance/calculators/sales-tax-calculator": [
+    "/math/calculators/percentage-calculator",
+    "/math/calculators/percent-to-fraction-calculator",
+    "/math/calculators/fraction-to-percent-calculator",
+    "/finance/calculators/fiverr-fee-calculator",
+    "/finance/calculators/etsy-fee-calculator",
+    "/finance/calculators/tax-calculator"
+  ],
+  "/finance/calculators/debt-payoff-calculator": [
+    "/finance/calculators/loan-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/business-loan-calculator",
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/credit-card-calculator",
+    "/finance/calculators/debt-income-calculator"
+  ],
+  "/finance/calculators/insurance-calculator": [
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/house-affordability-calculator",
+    "/finance/calculators/down-payment-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/rental-property-calculator"
+  ],
+  "/finance/calculators/budget-calculator": [
+    "/finance/calculators/debt-payoff-calculator",
+    "/finance/calculators/credit-card-calculator",
+    "/finance/calculators/loan-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/tax-calculator"
+  ],
+  "/finance/calculators/rental-property-calculator": [
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/house-affordability-calculator",
+    "/finance/calculators/down-payment-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/loan-calculator"
+  ],
+  "/finance/calculators/debt-income-calculator": [
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/house-affordability-calculator",
+    "/finance/calculators/down-payment-calculator",
+    "/finance/calculators/rental-property-calculator",
+    "/finance/calculators/loan-calculator"
+  ],
+  "/finance/calculators/down-payment-calculator": [
+    "/finance/calculators/mortgage-calculator",
+    "/finance/calculators/amortization-calculator",
+    "/finance/calculators/house-affordability-calculator",
+    "/finance/calculators/debt-income-calculator",
+    "/finance/calculators/rental-property-calculator",
+    "/finance/calculators/loan-calculator"
+  ],
+  "/finance/calculators/present-value-calculator": [
+    "/finance/calculators/compound-interest-calculator",
+    "/finance/calculators/investment-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/retirement-calculator",
+    "/finance/calculators/future-value-calculator",
+    "/finance/calculators/currency-calculator"
+  ],
+  "/finance/calculators/future-value-calculator": [
+    "/finance/calculators/compound-interest-calculator",
+    "/finance/calculators/investment-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/retirement-calculator",
+    "/finance/calculators/present-value-calculator",
+    "/finance/calculators/currency-calculator"
+  ],
+  "/finance/calculators/etsy-fee-calculator": [
+    "/finance/calculators/fiverr-fee-calculator",
+    "/finance/calculators/sales-tax-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/budget-calculator",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/future-value-calculator"
+  ],
+  "/finance/calculators/fiverr-fee-calculator": [
+    "/finance/calculators/etsy-fee-calculator",
+    "/finance/calculators/sales-tax-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/budget-calculator",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/mortgage-calculator"
+  ],
+  "/science/calculators/wave-speed-calculator": [
+    "/science/calculators/gravity-calculator",
+    "/science/calculators/work-power-calculator",
+    "/science/calculators/dbm-watts-calculator",
+    "/science/calculators/dbm-milliwatts-calculator",
+    "/science/calculators/ph-calculator",
+    "/science/calculators/dilution-calculator"
+  ],
+  "/science/calculators/gravity-calculator": [
+    "/science/calculators/wave-speed-calculator",
+    "/science/calculators/work-power-calculator",
+    "/science/calculators/dbm-watts-calculator",
+    "/science/calculators/dbm-milliwatts-calculator",
+    "/science/calculators/ph-calculator"
+  ],
+  "/science/calculators/work-power-calculator": [
+    "/science/calculators/wave-speed-calculator",
+    "/science/calculators/gravity-calculator",
+    "/science/calculators/dbm-watts-calculator",
+    "/science/calculators/dbm-milliwatts-calculator",
+    "/science/calculators/capacitance-calculator",
+    "/science/calculators/electric-flux-calculator"
+  ],
+  "/science/calculators/dbm-watts-calculator": [
+    "/science/calculators/wave-speed-calculator",
+    "/science/calculators/gravity-calculator",
+    "/science/calculators/work-power-calculator",
+    "/science/calculators/dbm-milliwatts-calculator",
+    "/science/calculators/capacitance-calculator",
+    "/science/calculators/electric-flux-calculator"
+  ],
+  "/science/calculators/dbm-milliwatts-calculator": [
+    "/science/calculators/wave-speed-calculator",
+    "/science/calculators/gravity-calculator",
+    "/science/calculators/work-power-calculator",
+    "/science/calculators/dbm-watts-calculator",
+    "/science/calculators/capacitance-calculator",
+    "/science/calculators/electric-flux-calculator"
+  ],
+  "/science/calculators/capacitance-calculator": [
+    "/science/calculators/electric-flux-calculator",
+    "/science/calculators/dbm-watts-calculator",
+    "/science/calculators/dbm-milliwatts-calculator",
+    "/science/calculators/work-power-calculator",
+    "/science/calculators/average-atomic-mass-calculator"
+  ],
+  "/science/calculators/electric-flux-calculator": [
+    "/science/calculators/capacitance-calculator",
+    "/science/calculators/dbm-watts-calculator",
+    "/science/calculators/dbm-milliwatts-calculator",
+    "/science/calculators/work-power-calculator",
+    "/science/calculators/ph-calculator",
+    "/science/calculators/dilution-calculator"
+  ],
+  "/science/calculators/average-atomic-mass-calculator": [
+    "/science/calculators/ph-calculator",
+    "/science/calculators/dilution-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/science/calculators/electric-flux-calculator",
+    "/science/calculators/capacitance-calculator"
+  ],
+  "/science/calculators/dilution-calculator": [
+    "/science/calculators/ph-calculator",
+    "/science/calculators/average-atomic-mass-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/science/calculators/electric-flux-calculator",
+    "/science/calculators/wave-speed-calculator"
+  ],
+  "/science/calculators/ph-calculator": [
+    "/science/calculators/dilution-calculator",
+    "/science/calculators/average-atomic-mass-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/science/calculators/electric-flux-calculator",
+    "/science/calculators/wave-speed-calculator",
+    "/science/calculators/gravity-calculator"
+  ],
+  "/health/calculators/bmi-calculator": [
+    "/health/calculators/body-fat-calculator",
+    "/health/calculators/ideal-body-weight-calculator",
+    "/health/calculators/bri-calculator",
+    "/health/calculators/diabetes-risk-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/calorie-calculator"
+  ],
+  "/health/calculators/calorie-calculator": [
+    "/health/calculators/tdee-calculator",
+    "/health/calculators/calorie-burn-calculator",
+    "/health/calculators/weight-loss-calculator",
+    "/health/calculators/weight-gain-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/bmi-calculator"
+  ],
+  "/health/calculators/calorie-burn-calculator": [
+    "/health/calculators/calorie-calculator",
+    "/health/calculators/tdee-calculator",
+    "/health/calculators/weight-loss-calculator",
+    "/health/calculators/weight-gain-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/bmi-calculator"
+  ],
+  "/health/calculators/water-intake-calculator": [
+    "/health/calculators/weight-loss-calculator",
+    "/health/calculators/weight-gain-calculator",
+    "/health/calculators/calorie-calculator",
+    "/health/calculators/tdee-calculator",
+    "/health/calculators/bmi-calculator",
+    "/health/calculators/body-fat-calculator"
+  ],
+  "/health/calculators/weight-loss-calculator": [
+    "/health/calculators/calorie-calculator",
+    "/health/calculators/tdee-calculator",
+    "/health/calculators/calorie-burn-calculator",
+    "/health/calculators/weight-gain-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/water-intake-calculator"
+  ],
+  "/health/calculators/weight-gain-calculator": [
+    "/health/calculators/calorie-calculator",
+    "/health/calculators/tdee-calculator",
+    "/health/calculators/calorie-burn-calculator",
+    "/health/calculators/weight-loss-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/water-intake-calculator"
+  ],
+  "/health/calculators/body-fat-calculator": [
+    "/health/calculators/bmi-calculator",
+    "/health/calculators/ideal-body-weight-calculator",
+    "/health/calculators/bri-calculator",
+    "/health/calculators/diabetes-risk-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/weight-loss-calculator"
+  ],
+  "/health/calculators/ideal-body-weight-calculator": [
+    "/health/calculators/bmi-calculator",
+    "/health/calculators/body-fat-calculator",
+    "/health/calculators/bri-calculator",
+    "/health/calculators/diabetes-risk-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/weight-loss-calculator"
+  ],
+  "/health/calculators/diabetes-risk-calculator": [
+    "/health/calculators/bmi-calculator",
+    "/health/calculators/body-fat-calculator",
+    "/health/calculators/ideal-body-weight-calculator",
+    "/health/calculators/bri-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/water-intake-calculator"
+  ],
+  "/health/calculators/dri-calculator": [
+    "/health/calculators/bmi-calculator",
+    "/health/calculators/body-fat-calculator",
+    "/health/calculators/ideal-body-weight-calculator",
+    "/health/calculators/bri-calculator",
+    "/health/calculators/diabetes-risk-calculator",
+    "/health/calculators/calorie-calculator"
+  ],
+  "/health/calculators/bri-calculator": [
+    "/health/calculators/bmi-calculator",
+    "/health/calculators/body-fat-calculator",
+    "/health/calculators/ideal-body-weight-calculator",
+    "/health/calculators/diabetes-risk-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/tdee-calculator"
+  ],
+  "/health/calculators/tdee-calculator": [
+    "/health/calculators/calorie-calculator",
+    "/health/calculators/calorie-burn-calculator",
+    "/health/calculators/weight-loss-calculator",
+    "/health/calculators/weight-gain-calculator",
+    "/health/calculators/dri-calculator",
+    "/health/calculators/bmi-calculator"
+  ],
+  "/utility-tools/image-tools/image-to-webp-converter": [
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/image-tools/aspect-ratio-converter",
+    "/utility-tools/exif-data-remover",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/image-tools/gif-compressor"
+  ],
+  "/utility-tools/image-tools/image-converter": [
+    "/utility-tools/image-tools/image-to-webp-converter",
+    "/utility-tools/image-tools/aspect-ratio-converter",
+    "/utility-tools/exif-data-remover",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/image-tools/gif-background-remover"
+  ],
+  "/utility-tools/word-counter": [
+    "/utility-tools/diff-checker",
+    "/utility-tools/converter-tools/text-case-converter",
+    "/utility-tools/genz-translator",
+    "/utility-tools/english-to-ipa-translator",
+    "/utility-tools/morse-code-translator",
+    "/knowledge/calculators/gpa-calculator",
+    "/utility-tools/token-counter"
+  ],
+  "/utility-tools/diff-checker": [
+    "/utility-tools/word-counter",
+    "/utility-tools/converter-tools/text-case-converter",
+    "/utility-tools/genz-translator",
+    "/utility-tools/english-to-ipa-translator",
+    "/utility-tools/morse-code-translator",
+    "/utility-tools/html-to-markdown-converter",
+    "/utility-tools/password-generator",
+    "/utility-tools/token-counter"
+  ],
+  "/utility-tools/password-generator": [
+    "/utility-tools/qr-code-generator",
+    "/utility-tools/converter-tools/qr-code-scanner",
+    "/utility-tools/word-counter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/converter-tools/text-case-converter"
+  ],
+  "/utility-tools/qr-code-generator": [
+    "/utility-tools/converter-tools/qr-code-scanner",
+    "/utility-tools/password-generator",
+    "/utility-tools/converter-tools/rgb-to-hex-converter",
+    "/utility-tools/image-tools/image-converter"
+  ],
+  "/utility-tools/ocr-pdf-generator": [
+    "/utility-tools/converter-tools/merge-pdf",
+    "/utility-tools/converter-tools/split-pdf",
+    "/utility-tools/converter-tools/delete-pdf-pages",
+    "/utility-tools/converter-tools/organize-pdf-pages",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/genz-translator"
+  ],
+  "/utility-tools/genz-translator": [
+    "/utility-tools/word-counter",
+    "/utility-tools/converter-tools/text-case-converter",
+    "/utility-tools/english-to-ipa-translator",
+    "/utility-tools/diff-checker",
+    "/utility-tools/morse-code-translator",
+    "/utility-tools/qr-code-generator"
+  ],
+  "/utility-tools/converter-tools/rgb-to-hex-converter": [
+    "/utility-tools/converter-tools/rgb-to-pantone-converter",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/converter-tools/svg-to-code-converter",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/converter-tools/code-to-svg-converter",
+    "/utility-tools/html-to-markdown-converter"
+  ],
+  "/utility-tools/converter-tools/text-case-converter": [
+    "/utility-tools/word-counter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/genz-translator",
+    "/utility-tools/english-to-ipa-translator",
+    "/utility-tools/morse-code-translator",
+    "/utility-tools/converter-tools/pdf-to-image-converter"
+  ],
+  "/utility-tools/converter-tools/pdf-to-image-converter": [
+    "/utility-tools/image-tools/image-to-webp-converter",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/image-tools/aspect-ratio-converter",
+    "/utility-tools/exif-data-remover",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/image-tools/gif-compressor"
+  ],
+  "/utility-tools/converter-tools/merge-pdf": [
+    "/utility-tools/converter-tools/split-pdf",
+    "/utility-tools/converter-tools/delete-pdf-pages",
+    "/utility-tools/converter-tools/organize-pdf-pages",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/ocr-pdf-generator",
+    "/utility-tools/converter-tools/text-case-converter"
+  ],
+  "/utility-tools/converter-tools/split-pdf": [
+    "/utility-tools/converter-tools/merge-pdf",
+    "/utility-tools/converter-tools/delete-pdf-pages",
+    "/utility-tools/converter-tools/organize-pdf-pages",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/ocr-pdf-generator"
+  ],
+  "/utility-tools/converter-tools/delete-pdf-pages": [
+    "/utility-tools/converter-tools/merge-pdf",
+    "/utility-tools/converter-tools/split-pdf",
+    "/utility-tools/converter-tools/organize-pdf-pages",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/ocr-pdf-generator",
+    "/utility-tools/morse-code-translator"
+  ],
+  "/utility-tools/converter-tools/organize-pdf-pages": [
+    "/utility-tools/converter-tools/merge-pdf",
+    "/utility-tools/converter-tools/split-pdf",
+    "/utility-tools/converter-tools/delete-pdf-pages",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/ocr-pdf-generator",
+    "/utility-tools/morse-code-translator"
+  ],
+  "/utility-tools/morse-code-translator": [
+    "/math/calculators/binary-calculator",
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/lcm-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/utility-tools/word-counter",
+    "/utility-tools/diff-checker"
+  ],
+  "/utility-tools/html-to-markdown-converter": [
+    "/utility-tools/markdown-file-viewer",
+    "/utility-tools/json-formatter-validator",
+    "/utility-tools/converter-tools/svg-to-code-converter",
+    "/utility-tools/converter-tools/code-to-svg-converter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/image-tools/image-converter"
+  ],
+  "/utility-tools/markdown-file-viewer": [
+    "/utility-tools/html-to-markdown-converter",
+    "/utility-tools/json-formatter-validator",
+    "/utility-tools/converter-tools/svg-to-code-converter",
+    "/utility-tools/converter-tools/code-to-svg-converter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/english-to-ipa-translator"
+  ],
+  "/utility-tools/json-formatter-validator": [
+    "/utility-tools/html-to-markdown-converter",
+    "/utility-tools/markdown-file-viewer",
+    "/utility-tools/converter-tools/svg-to-code-converter",
+    "/utility-tools/converter-tools/code-to-svg-converter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/english-to-ipa-translator",
+    "/utility-tools/token-counter"
+  ],
+  "/utility-tools/english-to-ipa-translator": [
+    "/utility-tools/word-counter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/converter-tools/text-case-converter",
+    "/utility-tools/genz-translator",
+    "/utility-tools/morse-code-translator",
+    "/utility-tools/audio-bitrate-converter"
+  ],
+  "/utility-tools/audio-bitrate-converter": [
+    "/utility-tools/audio-format-converter",
+    "/utility-tools/video-to-audio-extractor",
+    "/utility-tools/converter-tools/video-compressor",
+    "/utility-tools/english-to-ipa-translator",
+    "/utility-tools/json-formatter-validator"
+  ],
+  "/utility-tools/audio-format-converter": [
+    "/utility-tools/audio-bitrate-converter",
+    "/utility-tools/video-to-audio-extractor",
+    "/utility-tools/converter-tools/video-compressor",
+    "/utility-tools/english-to-ipa-translator",
+    "/utility-tools/converter-tools/video-to-gif"
+  ],
+  "/utility-tools/video-to-audio-extractor": [
+    "/utility-tools/audio-bitrate-converter",
+    "/utility-tools/audio-format-converter",
+    "/utility-tools/converter-tools/video-compressor",
+    "/utility-tools/converter-tools/video-to-gif",
+    "/utility-tools/image-tools/gif-compressor",
+    "/utility-tools/gif-compressor"
+  ],
+  "/utility-tools/converter-tools/qr-code-scanner": [
+    "/utility-tools/qr-code-generator",
+    "/utility-tools/password-generator",
+    "/utility-tools/video-to-audio-extractor",
+    "/utility-tools/converter-tools/video-compressor",
+    "/utility-tools/converter-tools/video-to-gif",
+    "/utility-tools/audio-format-converter"
+  ],
+  "/utility-tools/image-tools/aspect-ratio-converter": [
+    "/utility-tools/image-tools/image-to-webp-converter",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/exif-data-remover",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/image-tools/gif-compressor"
+  ],
+  "/utility-tools/image-tools/color-blindness-simulator": [
+    "/utility-tools/image-tools/image-to-webp-converter",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/image-tools/aspect-ratio-converter",
+    "/utility-tools/exif-data-remover",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/converter-tools/rgb-to-pantone-converter"
+  ],
+  "/utility-tools/converter-tools/rgb-to-pantone-converter": [
+    "/utility-tools/converter-tools/rgb-to-hex-converter",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/converter-tools/svg-to-code-converter",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
+    "/utility-tools/image-tools/aspect-ratio-converter"
+  ],
+  "/utility-tools/converter-tools/gold-precious-metal-weight-converter": [
+    "/knowledge/calculators/fuel-calculator",
+    "/knowledge/calculators/carbon-footprint-calculator",
+    "/knowledge/calculators/zakat-calculator",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/budget-calculator",
+    "/finance/calculators/roi-calculator",
+    "/utility-tools/converter-tools/scrap-silver-calculator"
+  ],
+  "/utility-tools/converter-tools/svg-to-code-converter": [
+    "/utility-tools/html-to-markdown-converter",
+    "/utility-tools/markdown-file-viewer",
+    "/utility-tools/json-formatter-validator",
+    "/utility-tools/converter-tools/code-to-svg-converter",
+    "/utility-tools/converter-tools/rgb-to-pantone-converter",
+    "/utility-tools/converter-tools/rgb-to-hex-converter"
+  ],
+  "/utility-tools/converter-tools/code-to-svg-converter": [
+    "/utility-tools/html-to-markdown-converter",
+    "/utility-tools/markdown-file-viewer",
+    "/utility-tools/json-formatter-validator",
+    "/utility-tools/converter-tools/svg-to-code-converter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/image-tools/image-converter"
+  ],
+  "/utility-tools/converter-tools/video-to-gif": [
+    "/utility-tools/converter-tools/video-compressor",
+    "/utility-tools/video-to-audio-extractor",
+    "/utility-tools/image-tools/gif-compressor",
+    "/utility-tools/image-tools/gif-background-remover",
+    "/utility-tools/audio-format-converter",
+    "/utility-tools/gif-compressor"
+  ],
+  "/utility-tools/image-tools/gif-compressor": [
+    "/utility-tools/image-tools/image-to-webp-converter",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/image-tools/aspect-ratio-converter",
+    "/utility-tools/exif-data-remover",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/image-tools/gif-background-remover"
+  ],
+  "/utility-tools/image-tools/gif-background-remover": [
+    "/utility-tools/image-tools/gif-compressor",
+    "/utility-tools/converter-tools/video-to-gif",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/image-tools/image-to-webp-converter",
+    "/utility-tools/converter-tools/video-compressor",
+    "/utility-tools/exif-data-remover"
+  ],
+  "/utility-tools/converter-tools/video-compressor": [
+    "/utility-tools/audio-bitrate-converter",
+    "/utility-tools/audio-format-converter",
+    "/utility-tools/video-to-audio-extractor",
+    "/utility-tools/converter-tools/video-to-gif",
+    "/utility-tools/image-tools/gif-compressor",
+    "/utility-tools/gif-compressor"
+  ],
+  "/utility-tools/exif-data-remover": [
+    "/utility-tools/image-tools/image-to-webp-converter",
+    "/utility-tools/image-tools/image-converter",
+    "/utility-tools/image-tools/aspect-ratio-converter",
+    "/utility-tools/image-tools/color-blindness-simulator",
+    "/utility-tools/converter-tools/pdf-to-image-converter",
+    "/utility-tools/image-tools/gif-compressor"
+  ],
+  "/knowledge/calculators/gpa-calculator": [
+    "/knowledge/calculators/wpm-calculator",
+    "/utility-tools/word-counter",
+    "/knowledge/calculators/habit-formation-calculator",
+    "/knowledge/calculators/language-level-calculator",
+    "/knowledge/calculators/average-time-calculator",
+    "/knowledge/calculators/age-calculator",
+    "/knowledge/calculators/zodiac-moon-phase"
+  ],
+  "/knowledge/calculators/age-calculator": [
+    "/knowledge/calculators/chronological-age-calculator",
+    "/knowledge/calculators/zodiac-moon-phase",
+    "/knowledge/calculators/wpm-calculator",
+    "/knowledge/calculators/gpa-calculator",
+    "/knowledge/calculators/habit-formation-calculator"
+  ],
+  "/knowledge/calculators/wpm-calculator": [
+    "/knowledge/calculators/gpa-calculator",
+    "/utility-tools/word-counter",
+    "/knowledge/calculators/habit-formation-calculator",
+    "/knowledge/calculators/language-level-calculator",
+    "/knowledge/calculators/average-time-calculator",
+    "/knowledge/calculators/age-calculator",
+    "/knowledge/calculators/chronological-age-calculator"
+  ],
+  "/knowledge/calculators/habit-formation-calculator": [
+    "/knowledge/calculators/gpa-calculator",
+    "/knowledge/calculators/wpm-calculator",
+    "/utility-tools/word-counter",
+    "/knowledge/calculators/language-level-calculator",
+    "/knowledge/calculators/average-time-calculator",
+    "/knowledge/calculators/fuel-calculator"
+  ],
+  "/knowledge/calculators/language-level-calculator": [
+    "/knowledge/calculators/career-assessment-calculator",
+    "/knowledge/calculators/mbti-calculator",
+    "/knowledge/calculators/anxiety-assessment-calculator",
+    "/knowledge/calculators/trauma-assessment-calculator",
+    "/knowledge/calculators/gpa-calculator",
+    "/knowledge/calculators/wpm-calculator"
+  ],
+  "/knowledge/calculators/fuel-calculator": [
+    "/knowledge/calculators/carbon-footprint-calculator",
+    "/knowledge/calculators/zakat-calculator",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/budget-calculator",
+    "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
+    "/knowledge/calculators/average-time-calculator"
+  ],
+  "/knowledge/calculators/average-time-calculator": [
+    "/math/calculators/sse-calculator",
+    "/math/calculators/percent-error-calculator",
+    "/math/calculators/sig-fig-calculator",
+    "/math/calculators/decimal-calculator",
+    "/math/calculators/comparing-decimals-calculator",
+    "/math/calculators/percentage-calculator"
+  ],
+  "/knowledge/calculators/career-assessment-calculator": [
+    "/knowledge/calculators/mbti-calculator",
+    "/knowledge/calculators/anxiety-assessment-calculator",
+    "/knowledge/calculators/trauma-assessment-calculator",
+    "/knowledge/calculators/language-level-calculator",
+    "/knowledge/calculators/average-time-calculator",
+    "/knowledge/calculators/fuel-calculator"
+  ],
+  "/knowledge/calculators/trauma-assessment-calculator": [
+    "/knowledge/calculators/career-assessment-calculator",
+    "/knowledge/calculators/mbti-calculator",
+    "/knowledge/calculators/anxiety-assessment-calculator",
+    "/knowledge/calculators/language-level-calculator",
+    "/knowledge/calculators/average-time-calculator"
+  ],
+  "/knowledge/calculators/anxiety-assessment-calculator": [
+    "/knowledge/calculators/career-assessment-calculator",
+    "/knowledge/calculators/mbti-calculator",
+    "/knowledge/calculators/trauma-assessment-calculator",
+    "/knowledge/calculators/language-level-calculator",
+    "/knowledge/calculators/carbon-footprint-calculator"
+  ],
+  "/knowledge/calculators/mbti-calculator": [
+    "/knowledge/calculators/career-assessment-calculator",
+    "/knowledge/calculators/anxiety-assessment-calculator",
+    "/knowledge/calculators/trauma-assessment-calculator",
+    "/knowledge/calculators/language-level-calculator",
+    "/knowledge/calculators/carbon-footprint-calculator",
+    "/knowledge/calculators/zakat-calculator"
+  ],
+  "/knowledge/calculators/carbon-footprint-calculator": [
+    "/knowledge/calculators/fuel-calculator",
+    "/knowledge/calculators/zakat-calculator",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/budget-calculator",
+    "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
+    "/knowledge/calculators/mbti-calculator"
+  ],
+  "/knowledge/calculators/zakat-calculator": [
+    "/finance/calculators/budget-calculator",
+    "/finance/calculators/tax-calculator",
+    "/finance/calculators/sales-tax-calculator",
+    "/finance/calculators/insurance-calculator",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/debt-payoff-calculator"
+  ],
+  "/knowledge/calculators/zodiac-moon-phase": [
+    "/knowledge/calculators/age-calculator",
+    "/knowledge/calculators/chronological-age-calculator",
+    "/knowledge/calculators/zakat-calculator",
+    "/knowledge/calculators/gpa-calculator",
+    "/knowledge/calculators/carbon-footprint-calculator"
+  ],
+  "/knowledge/calculators/chronological-age-calculator": [
+    "/knowledge/calculators/age-calculator",
+    "/knowledge/calculators/zodiac-moon-phase",
+    "/knowledge/calculators/gpa-calculator",
+    "/knowledge/calculators/zakat-calculator"
+  ],
+  "/utility-tools/token-counter": [
+    "/utility-tools/word-counter",
+    "/utility-tools/diff-checker",
+    "/utility-tools/converter-tools/text-case-converter",
+    "/utility-tools/json-formatter-validator",
+    "/utility-tools/markdown-file-viewer"
+  ],
+  "/utility-tools/converter-tools/scrap-silver-calculator": [
+    "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
+    "/finance/calculators/currency-calculator",
+    "/finance/calculators/roi-calculator",
+    "/finance/calculators/sales-tax-calculator"
+  ]
 }

@@ -294,7 +294,7 @@ export default function QRCodeScanner() {
           <div className="bg-white/5 rounded-xl p-4 border border-white/10 flex items-center gap-3">
             <i className="fas fa-external-link-alt text-slate-400 text-sm"></i>
             <p className="text-[11px] text-slate-300">
-              Need to create QR codes? Try the <a href="/utility-tools/qr-code-generator" className="text-white font-bold underline hover:text-slate-200">QR Code Generator</a> or check our <a href="/utility-tools/converter-tools/reels-downloader" className="text-white font-bold underline hover:text-slate-200">Instagram Reels Downloader</a>.
+              Need to create QR codes? Try the <a href="/utility-tools/qr-code-generator" className="text-white font-bold underline hover:text-slate-200">QR Code Generator</a> or browse all <a href="/utility-tools" className="text-white font-bold underline hover:text-slate-200">Utility Tools</a>.
             </p>
           </div>
         </div>

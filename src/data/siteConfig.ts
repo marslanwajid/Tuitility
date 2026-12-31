@@ -59,7 +59,7 @@ export const staticPages: StaticPage[] = [
     path: '/methodology',
     title: `How We Build & Verify Tools | ${SITE_NAME}`,
     description:
-      'Learn how Tuitility designs, verifies, and maintains 116+ free calculators and browser utilities with transparent formulas and editorial standards.',
+      'Learn how Tuitility designs, verifies, and maintains 114+ free calculators and browser utilities with transparent formulas and editorial standards.',
   },
   {
     name: 'Contact',

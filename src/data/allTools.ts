@@ -608,20 +608,6 @@ export const allTools = [
     icon: "fas fa-video",
   },
   {
-    name: "Instagram Reels Downloader",
-    desc: "Download Instagram Reels videos",
-    url: "/utility-tools/converter-tools/reels-downloader",
-    category: "Utility",
-    icon: "fab fa-instagram",
-  },
-  {
-    name: "TikTok Downloader",
-    desc: "Download TikTok videos",
-    url: "/utility-tools/converter-tools/tiktok-downloader",
-    category: "Utility",
-    icon: "fab fa-tiktok",
-  },
-  {
     name: "QR Code Scanner",
     desc: "Scan and decode QR codes",
     url: "/utility-tools/converter-tools/qr-code-scanner",

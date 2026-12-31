@@ -80,7 +80,7 @@ export default function DisclaimerPage() {
             Currency exchange rates, AI model pricing tables, and commodity spot prices change frequently. Results should be cross-checked against live provider quotes before transacting.
           </p>
           <p className="text-sm leading-relaxed font-medium">
-            For media, document, and utility tools, users are solely responsible for ensuring they hold the necessary copyright or license to process any files or URLs. {SITE_NAME} does not endorse copyright infringement or unauthorized downloading of third-party content.
+            For media, document, and file conversion tools, users are solely responsible for ensuring they hold the necessary rights or permission to process any files they open in the browser.
           </p>
         </section>
 

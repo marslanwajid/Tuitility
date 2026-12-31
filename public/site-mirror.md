@@ -106,8 +106,6 @@ Tuitility is a free online tools platform built around calculators, converters, 
 - Gen Z Translator: https://tuitility.vercel.app/utility-tools/genz-translator
 - English to IPA Translator: https://tuitility.vercel.app/utility-tools/english-to-ipa-translator
 - Audio Bitrate Converter: https://tuitility.vercel.app/utility-tools/audio-bitrate-converter
-- Instagram Reels Downloader: https://tuitility.vercel.app/utility-tools/instagram-reels-downloader
-- TikTok Downloader: https://tuitility.vercel.app/utility-tools/tiktok-downloader
 - QR Code Scanner: https://tuitility.vercel.app/utility-tools/qr-code-scanner
 - Image to WebP Converter: https://tuitility.vercel.app/utility-tools/image-tools/image-to-webp-converter
 - Aspect Ratio Converter: https://tuitility.vercel.app/utility-tools/image-tools/aspect-ratio-converter

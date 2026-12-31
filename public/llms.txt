@@ -14,6 +14,8 @@ Primary public pages:
 - [Contact](https://tuitility.vercel.app/contact)
 - [Privacy Policy](https://tuitility.vercel.app/privacy-policy)
 - [Terms and Conditions](https://tuitility.vercel.app/terms-and-conditions)
+- [Disclaimer](https://tuitility.vercel.app/disclaimer)
+- [Methodology](https://tuitility.vercel.app/methodology)
 
 Category hubs:
 - [Math](https://tuitility.vercel.app/math)
@@ -109,8 +111,6 @@ Utility tools:
 - [Audio Bitrate Converter](https://tuitility.vercel.app/utility-tools/audio-bitrate-converter)
 - [Audio Format Converter](https://tuitility.vercel.app/utility-tools/audio-format-converter)
 - [Video to Audio Extractor](https://tuitility.vercel.app/utility-tools/video-to-audio-extractor)
-- [Instagram Reels Downloader](https://tuitility.vercel.app/utility-tools/converter-tools/reels-downloader)
-- [TikTok Downloader](https://tuitility.vercel.app/utility-tools/converter-tools/tiktok-downloader)
 - [QR Code Scanner](https://tuitility.vercel.app/utility-tools/converter-tools/qr-code-scanner)
 - [Aspect Ratio Converter](https://tuitility.vercel.app/utility-tools/image-tools/aspect-ratio-converter)
 - [Color Blindness Simulator](https://tuitility.vercel.app/utility-tools/image-tools/color-blindness-simulator)
