@@ -893,22 +893,28 @@
     ]
   },
   "/utility-tools/converter-tools/organize-pdf-pages": {
-    "title": "Organize PDF Pages: Reorder, Reverse & Rearrange",
-    "description": "Reorder PDF pages by dragging or using move buttons, reverse or shuffle the order, and download the reorganized PDF, processed locally in your browser. Free.",
+    "title": "Free PDF Page Organizer: Reorder & Rearrange PDF Online",
+    "description": "Organize PDF pages online for free with no signup or upload. Drag and drop to reorder, reverse, or rearrange pages locally in your browser and download.",
     "keywords": [
+      "free pdf page organizer",
+      "free pdf organizer",
+      "pdf page organizer",
+      "organize pdf online",
+      "how to organize pdf pages",
       "organize pdf pages",
       "reorder pdf pages",
       "rearrange pdf pages online",
       "reverse pdf page order"
     ],
-    "summary": "Organizing PDF pages means changing their order. This tool lets you drag pages to reorder them, move pages to the front or back, and reverse, shuffle or reset the order before downloading.",
-    "aboutHeading": "Organize PDF Pages: Reorder and Rearrange Pages Online",
+    "summary": "Reorder, reverse, and rearrange PDF pages online for free with no signup or watermarks. Drag page thumbnails into the exact sequence you want—all processing stays private inside your browser.",
+    "aboutHeading": "How to Organize PDF Pages Online Safely in Your Browser",
     "overview": [
       "Pages can end up out of order after scanning or combining documents. This tool lets you rearrange the pages of a PDF and download a new file in the chosen order.",
       "Drop a PDF or click to browse. Files up to 25 MB are supported. Tap and hold a page to reorder it, or use the move buttons. Move to front and move to back send a page to either end. Reverse flips the order, Shuffle randomizes it, and Reset restores the original order.",
-      "Set the output filename and compression option, then download the organized PDF. Processing happens locally in the browser."
+      "Set the output filename and compression option, then download the organized PDF. Processing happens locally in the browser.",
+      "Because PDF pages are rebuilt locally in your browser with pdf-lib, sensitive contracts, resumes, and study packets are never uploaded to an external server. Need to remove unwanted pages or convert pages to images? Use our [Delete PDF Pages](/utility-tools/converter-tools/delete-pdf-pages) or [PDF to Image Converter](/utility-tools/converter-tools/pdf-to-image-converter)."
     ],
-    "howToHeading": "How to Reorder PDF Pages",
+    "howToHeading": "How to Rearrange and Reorder Pages in a PDF",
     "howTo": [
       "Drop the PDF whose pages you want to reorder into the upload area or click to browse.",
       "Drag pages to the desired position, or use the move buttons.",
@@ -952,8 +958,17 @@
       {
         "question": "Is my PDF uploaded when reordering pages?",
         "answer": "No. Page reordering happens locally in your browser."
+      },
+      {
+        "question": "How do I organize PDF pages online for free?",
+        "answer": "Drop your PDF into the organizer, drag thumbnails or use the move buttons to reorder pages (or reverse the full order in one click), and click Download to save your reorganized PDF with no watermark."
+      },
+      {
+        "question": "Does organizing PDF pages reduce quality or alter text?",
+        "answer": "No. Pages are copied directly at their original resolution with vector text and formatting intact—only their page order changes."
       }
-    ]
+    ],
+    "h1": "Organize PDF Pages Online Free"
   },
   "/utility-tools/morse-code-translator": {
     "title": "Morse Code Translator: Text to Morse & Morse to Text",
@@ -1149,22 +1164,27 @@
     ]
   },
   "/utility-tools/audio-bitrate-converter": {
-    "title": "Audio Bitrate Converter: bps, kbps & Mbps",
-    "description": "Convert audio bitrates between bps, kbps and Mbps, and compare common audio bitrates such as 128, 192 and 320 kbps. Free online bitrate calculator.",
+    "title": "Audio Bitrate Converter & Calculator (bps, kbps, Mbps)",
+    "description": "Convert audio bitrates between bps, kbps, and Mbps and compare common MP3, AAC, and FLAC bitrates (128, 192, 320 kbps). Free online bitrate calculator.",
     "keywords": [
+      "bitrate converter",
+      "audio bitrate calculator",
       "audio bitrate converter",
+      "bit rate converter",
+      "bitrate changer",
       "kbps to mbps converter",
       "bitrate calculator",
       "mbps to kbps"
     ],
-    "summary": "Bitrate measures how much data is used per second of audio or video. This audio bitrate converter converts a bitrate between bps, kbps and Mbps and lists common bitrates for reference.",
-    "aboutHeading": "Audio Bitrate Converter for bps, kbps and Mbps",
+    "summary": "Convert audio bitrates between bps, kbps, and Mbps and compare standard streaming and studio quality tiers (64, 128, 192, 320 kbps, and lossless)—free online with no signup.",
+    "aboutHeading": "Audio Bitrate Conversion and File Size Calculation",
     "overview": [
       "Bitrate is usually written in bits per second (bps), kilobits per second (kbps) or megabits per second (Mbps). Higher bitrates generally mean better audio quality and larger files.",
       "Enter the input bitrate, choose the input unit (kbps or Mbps), choose the output unit (bps, kbps or Mbps), and click Calculate. The converter uses decimal units: 1 kbps = 1,000 bps and 1 Mbps = 1,000,000 bps.",
-      "A reference list shows common bitrates. This tool converts bitrate units only; it does not change audio files. To convert audio formats, use the Audio Format Converter, or extract audio from videos with the Video to Audio Extractor. Calculation happens locally in the browser."
+      "A reference list shows common bitrates. This tool converts bitrate units only; it does not change audio files. To convert audio formats, use the Audio Format Converter, or extract audio from videos with the Video to Audio Extractor. Calculation happens locally in the browser.",
+      "Use this bitrate calculator when configuring podcast exports, audio streams, or codec targets so you never mix up bits per second, kilobits per second, and megabits per second. Need to pull audio from a video file? Try our [Video to Audio Extractor](/utility-tools/video-to-audio-extractor)."
     ],
-    "howToHeading": "How to Convert Audio Bitrate Units",
+    "howToHeading": "How to Use the Audio Bitrate Converter and Calculator",
     "howTo": [
       "Enter the bitrate value.",
       "Choose the input unit, kbps or Mbps.",
@@ -1208,26 +1228,39 @@
       {
         "question": "What is a good audio bitrate?",
         "answer": "Common MP3 bitrates include 128 kbps, 192 kbps and 320 kbps; higher bitrates generally sound better."
+      },
+      {
+        "question": "How do I calculate audio file size from bitrate and duration?",
+        "answer": "Multiply the bitrate in kbps by the duration in seconds, then divide by 8,000 to get megabytes (MB). For example, a 3-minute (180 s) MP3 at 320 kbps is roughly (320 × 180) ÷ 8,000 = 7.2 MB."
+      },
+      {
+        "question": "How many kbps is 1 Mbps in audio bitrate?",
+        "answer": "1 Mbps equals 1,000 kbps (or 1,000,000 bps) in standard decimal networking and audio bitrate units. Uncompressed CD-quality stereo audio (44.1 kHz, 16-bit) runs at 1,411.2 kbps (~1.41 Mbps)."
       }
-    ]
+    ],
+    "h1": "Audio Bitrate Converter & Calculator"
   },
   "/utility-tools/markdown-file-viewer": {
-    "title": "Markdown Viewer: Preview .md Files Online",
-    "description": "Open and preview Markdown (.md) files in your browser, edit the source, switch light or GitHub dark themes, and export HTML. Free online viewer.",
+    "title": "Markdown Viewer Online Free: Open & Preview .md Files",
+    "description": "Open, preview, and edit Markdown (.md) files online free with no signup. Live GitHub-style rendering, light/dark themes, and HTML export in your browser.",
     "keywords": [
       "markdown viewer",
       "md file viewer",
+      "markdown viewer online",
+      "online markdown viewer",
+      "markdown online viewer",
       "markdown preview online",
       "open md file online"
     ],
-    "summary": "A Markdown viewer displays Markdown files as formatted pages. This Markdown file viewer opens .md and .markdown files, shows the source and rendered preview side by side, and can export HTML.",
-    "aboutHeading": "Markdown Viewer and .md File Viewer Online",
+    "summary": "Open and preview Markdown (.md) files online for free with no signup. Upload an .md file or paste Markdown text for live GitHub-style rendering, side-by-side editing, dark mode, and one-click HTML export—100% in your browser.",
+    "aboutHeading": "Preview .md Files Online with Live Markdown Rendering",
     "overview": [
       "Markdown files are plain text with simple formatting symbols, so opening them in a text editor shows the raw symbols. This viewer renders Markdown as formatted headings, lists, links, code and tables.",
       "Drop a .md or .markdown file (up to 500 KB) or paste Markdown into the source editor. The rendered preview updates as you edit. Choose Light or GitHub Dark theme, and open the preview fullscreen.",
-      "Copy the generated HTML, or download it as HTML or download the Markdown as .md. File processing happens locally in the browser."
+      "Copy the generated HTML, or download it as HTML or download the Markdown as .md. File processing happens locally in the browser.",
+      "All Markdown parsing happens locally in your browser so private README files, documentation drafts, and notes never leave your device. If you also compare document versions or inspect SVGs, try our [Diff Checker](/utility-tools/diff-checker) and [SVG Viewer](/utility-tools/converter-tools/code-to-svg-converter)."
     ],
-    "howToHeading": "How to View a Markdown File",
+    "howToHeading": "How to Open and View a Markdown (.md) File Online",
     "howTo": [
       "Drop a .md or .markdown file into the upload area, or paste Markdown into the source editor.",
       "Read the rendered preview.",
@@ -1271,8 +1304,17 @@
       {
         "question": "Is my file uploaded?",
         "answer": "No. File processing happens locally in your browser."
+      },
+      {
+        "question": "How do I open an .md file online without installing software?",
+        "answer": "Click Upload or drag and drop your .md file onto this Markdown viewer, or paste raw Markdown into the editor pane. The formatted preview renders immediately in your browser."
+      },
+      {
+        "question": "Does this online Markdown viewer support tables and code blocks?",
+        "answer": "Yes. It renders standard and GitHub-flavored Markdown including headings, tables, task lists, blockquotes, links, images, and fenced code blocks."
       }
-    ]
+    ],
+    "h1": "Online Markdown Viewer (.md File Preview)"
   },
   "/utility-tools/audio-format-converter": {
     "title": "Audio Converter: Convert Audio to MP3 or WAV",
@@ -1403,22 +1445,28 @@
     ]
   },
   "/utility-tools/converter-tools/qr-code-scanner": {
-    "title": "QR Code Scanner: Scan QR Codes with Camera or Image",
-    "description": "Scan QR codes using your camera or by uploading an image, then copy the result or open decoded links. Scanning runs locally in your browser. Free online.",
+    "title": "QR Code Scanner & QR to Text Converter Online Free",
+    "description": "Convert QR code to text online or test and scan QR codes using your camera or an uploaded image. 100% private in-browser decoding, free with no signup.",
     "keywords": [
+      "qr code to text converter online",
+      "qr code tester",
+      "qr code verifier",
+      "qr code checker",
+      "qr code scanner online",
       "qr code scanner",
       "scan qr code online",
       "qr code scanner from image",
       "online qr code reader"
     ],
-    "summary": "A QR code scanner reads the information stored in a QR code. This scanner uses your camera or an uploaded image to decode QR codes in your browser, then lets you copy the result or open a link.",
-    "aboutHeading": "QR Code Scanner with Camera and Image Upload",
+    "summary": "Scan and verify QR codes or convert any QR code image to plain text online for free with no signup. Upload a PNG/JPG screenshot or use your webcam to decode URLs, Wi-Fi strings, and text locally in your browser.",
+    "aboutHeading": "Convert QR Code to Text Online and Test QR Codes Privately",
     "overview": [
       "QR codes can contain links, text, WiFi details and contact information. This QR code scanner decodes them without installing an app.",
       "Click Start Camera to scan a QR code live, or upload an image containing a QR code. When a code is found, the scan result shows the decoded content. You can copy the result, or open it if it is a link.",
-      "Scanning happens locally in your browser. Camera access requires your permission, and some browsers may not support camera access."
+      "Scanning happens locally in your browser. Camera access requires your permission, and some browsers may not support camera access.",
+      "Use this tool as a fast QR code tester and checker before printing flyers or packaging—your images are decoded locally with jsQR and never uploaded to a server. Need to create a new code? Open our [QR Code Generator](/utility-tools/qr-code-generator)."
     ],
-    "howToHeading": "How to Scan a QR Code",
+    "howToHeading": "How to Scan or Convert a QR Code to Text Online",
     "howTo": [
       "Click Start Camera and allow camera access, or upload an image of a QR code.",
       "Point the camera at the QR code, or wait for the image to be processed.",
@@ -1463,8 +1511,17 @@
       {
         "question": "Are scanned images uploaded?",
         "answer": "No. Scanning happens locally in your browser."
+      },
+      {
+        "question": "How do I convert a QR code to text online?",
+        "answer": "Upload an image or screenshot containing the QR code (or point your webcam at it). The scanner immediately decodes the embedded payload into plain text or a clickable link that you can copy in one click."
+      },
+      {
+        "question": "Can I use this as a QR code tester and verifier before printing?",
+        "answer": "Yes. Upload your exported QR code graphic to verify it decodes cleanly and check the exact URL or text payload before sending it to print."
       }
-    ]
+    ],
+    "h1": "QR Code Scanner & QR to Text Converter"
   },
   "/utility-tools/image-tools/aspect-ratio-converter": {
     "title": "Aspect Ratio Calculator & Image Aspect Ratio Converter",
@@ -1786,22 +1843,28 @@
     ]
   },
   "/utility-tools/converter-tools/code-to-svg-converter": {
-    "title": "SVG Viewer: Preview SVG Code and Inspect Elements",
-    "description": "Paste or upload SVG code to preview it, zoom, toggle a grid, inspect colors, size and elements, and download the SVG or a PNG. Free online SVG viewer.",
+    "title": "SVG Viewer Online & Code to SVG Converter (Free Tool)",
+    "description": "Paste or upload SVG code to preview it in a free online SVG viewer, inspect elements and colors, and convert code to SVG or PNG locally—no signup.",
     "keywords": [
-      "svg viewer",
+      "code to svg",
+      "svg viewer online",
+      "online svg viewer",
+      "svg code to svg",
       "svg code viewer",
+      "render svg online",
+      "svg viewer",
       "view svg online",
       "svg preview online"
     ],
-    "summary": "An SVG viewer displays SVG code as an image. This tool previews pasted or uploaded SVG code, lets you zoom, show a grid, inspect colors, size and elements, and download the SVG or a PNG.",
-    "aboutHeading": "SVG Viewer and SVG Code Preview Online",
+    "summary": "Preview raw SVG markup in a free online SVG viewer and convert SVG code to a downloadable SVG or PNG file in seconds—with zoom, grid overlay, element inspection, and zero server uploads.",
+    "aboutHeading": "Online SVG Viewer and Code-to-SVG Converter Features",
     "overview": [
       "SVG files are written as XML code, so it is useful to see how the code renders. This SVG viewer lets you paste SVG markup or upload an SVG file and see the preview.",
       "Use zoom and grid options to inspect details. The SVG Info panel shows colors (fill and stroke), size and the number of elements. You can change fill and stroke colors and size, then copy or download the SVG or export a transparent PNG.",
-      "If the input does not contain valid SVG markup, the tool shows an error. Processing happens in your browser."
+      "If the input does not contain valid SVG markup, the tool shows an error. Processing happens in your browser.",
+      "Paste any `<svg>` snippet to render it live, verify viewBox dimensions and colors, and download clean SVG or raster PNG assets without opening desktop design software. Need the reverse workflow? Use our [SVG to Code Converter](/utility-tools/converter-tools/svg-to-code-converter) or [Markdown Viewer](/utility-tools/markdown-file-viewer)."
     ],
-    "howToHeading": "How to Preview SVG Code",
+    "howToHeading": "How to View SVG Code Online and Export SVG or PNG",
     "howTo": [
       "Paste SVG markup or upload an SVG file.",
       "View the preview.",
@@ -1845,8 +1908,17 @@
       {
         "question": "Is my SVG uploaded?",
         "answer": "No. The SVG preview is rendered in your browser."
+      },
+      {
+        "question": "Can I use this tool as a free online SVG viewer?",
+        "answer": "Yes. Paste raw SVG code or upload an .svg file to render it immediately with zoom controls, a transparency grid toggle, and an inspector for dimensions, colors, and element counts."
+      },
+      {
+        "question": "How do I convert SVG code to an SVG file?",
+        "answer": "Paste your `<svg>...</svg>` markup into the editor, confirm the live preview looks right, and click Download SVG to save a standards-compliant .svg file—or export a PNG image."
       }
-    ]
+    ],
+    "h1": "SVG Viewer Online & Code to SVG Converter"
   },
   "/utility-tools/converter-tools/video-to-gif": {
     "title": "Video to GIF Converter: MP4 to GIF Online",
@@ -1977,22 +2049,26 @@
     ]
   },
   "/utility-tools/image-tools/gif-background-remover": {
-    "title": "GIF Background Remover: Make GIF Background Transparent",
-    "description": "Remove a background color from an animated GIF, pick the color from the preview, adjust tolerance and edge softness, and make it transparent. Free.",
+    "title": "Remove BG from GIF Online Free: Transparent GIF Maker",
+    "description": "Remove background from animated GIFs online free with no signup. Pick any background color, refine edges, and download a transparent GIF in your browser.",
     "keywords": [
-      "gif background remover",
-      "transparent gif maker",
+      "remove bg from gif",
       "remove background from gif",
+      "gif background remover",
+      "remove gif background",
+      "transparent gif maker",
+      "bg remover gif",
       "gif background transparent"
     ],
-    "summary": "A GIF background remover deletes a chosen background color from every frame of an animated GIF. This tool makes GIF backgrounds transparent or replaces them with a solid color, in your browser.",
-    "aboutHeading": "GIF Background Remover for Transparent Animated GIFs",
+    "summary": "Remove the background from an animated GIF online in seconds, free and with no signup. Pick any background color right from the preview, adjust color tolerance and edge softness, and export a transparent or solid-color animated GIF locally in your browser.",
+    "aboutHeading": "How to Remove BG from a GIF Without Losing Animation",
     "overview": [
       "Stickers, logos and animations often look better with a transparent background. This tool removes a selected background color from an animated GIF.",
       "Upload a GIF and choose the background color to remove, or click directly on the original preview to sample its color. Adjust color tolerance (YCbCr match) to include similar shades, and edge softness (feathering) to smooth the edges. Choose a replacement background: transparent or a solid color.",
-      "Click Remove Background, compare the original and output previews, and download the reconstructed GIF. Processing happens locally in the browser."
+      "Click Remove Background, compare the original and output previews, and download the reconstructed GIF. Processing happens locally in the browser.",
+      "Because every frame is decoded and re-encoded directly in your browser using YCbCr color matching, you can remove bg from GIF files privately with zero file uploads or watermarks. After clearing the background, you can shrink the file with our [GIF Compressor](/utility-tools/image-tools/gif-compressor) or convert clips with the [Video to GIF Converter](/utility-tools/converter-tools/video-to-gif)."
     ],
-    "howToHeading": "How to Remove the Background from a GIF",
+    "howToHeading": "How to Remove Background from a GIF Online",
     "howTo": [
       "Upload the animated GIF whose background you want to remove.",
       "Pick the background color, or click it on the original preview.",
@@ -2037,8 +2113,17 @@
       {
         "question": "Is my GIF uploaded when removing its background?",
         "answer": "No. GIF background removal happens locally in your browser."
+      },
+      {
+        "question": "How do I remove bg from a GIF without losing animation?",
+        "answer": "Upload your animated GIF, click the background color on the preview canvas, adjust the color tolerance and feathering sliders until edges look clean, and click export. Every frame keeps its original timing and animation."
+      },
+      {
+        "question": "Is this GIF background remover free with no watermark?",
+        "answer": "Yes. It runs 100% free in your browser with no signup, no watermark, and no server upload."
       }
-    ]
+    ],
+    "h1": "GIF Background Remover"
   },
   "/utility-tools/exif-data-remover": {
     "title": "EXIF Data Remover: Remove Photo Metadata & GPS Location",

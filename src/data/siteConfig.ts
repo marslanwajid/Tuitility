@@ -103,14 +103,14 @@ export const categoryPageMeta = toolCategories.map((category) => ({
 }));
 
 export const featuredToolPaths = [
-  '/math/calculators/fraction-calculator',
-  '/math/calculators/percentage-calculator',
-  '/finance/calculators/mortgage-calculator',
-  '/finance/calculators/currency-calculator',
-  '/health/calculators/bmi-calculator',
-  '/utility-tools/qr-code-generator',
-  '/utility-tools/converter-tools/pdf-to-image-converter',
-  '/knowledge/calculators/age-calculator',
+  '/utility-tools/image-tools/gif-background-remover',
+  '/finance/calculators/credit-card-calculator',
+  '/health/calculators/ideal-body-weight-calculator',
+  '/finance/calculators/tax-calculator',
+  '/finance/calculators/sales-tax-calculator',
+  '/utility-tools/converter-tools/code-to-svg-converter',
+  '/utility-tools/markdown-file-viewer',
+  '/knowledge/calculators/fuel-calculator',
 ];
 
 export interface PopularOverride {

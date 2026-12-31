@@ -1,641 +1,697 @@
 {
- "/science/calculators/wave-speed-calculator": {
-  "title": "Wave Speed Calculator: Solve v = f × λ",
-  "description": "Calculate wave speed, frequency or wavelength from the other two using v = f × λ, with steps, period, angular frequency and wave classification. Free online.",
-  "keywords": [
-   "wave speed calculator",
-   "wave speed formula calculator",
-   "wavelength frequency calculator",
-   "v = f lambda calculator"
-  ],
-  "summary": "Wave speed equals frequency times wavelength: v = f x λ. This wave speed calculator solves for any one of the three when the other two are known, and shows derived wave properties.",
-  "aboutHeading": "Wave Speed Calculator: Solve v = f × λ for Speed, Frequency or Wavelength",
-  "overview": [
-   "The wave equation relates wave speed (v), frequency (f) and wavelength (λ): v = f x λ. Rearranged, f = v / λ and λ = v / f. Choose the target variable in Solve Target Variable and enter the other two values.",
-   "The results show propagation speed, frequency and wavelength, with a step-by-step resolution. Derived wave mechanics include wave period (T = 1 / f), angular frequency and wave number. The calculator also classifies the wave by spectral type and likely medium, and for electromagnetic waves shows photon energy and momentum.",
-   "Wave presets such as the A4 note, FM radio, red light and ultrasound fill in example values, and the live wave propagation scope visualises the wave."
-  ],
-  "howToHeading": "How to Calculate Wave Speed, Frequency or Wavelength",
-  "howTo": [
-   "Choose the variable to solve for: wave speed, frequency or wavelength.",
-   "Enter the other two values with their units.",
-   "Or pick a wave preset.",
-   "Press Calculate Wave Parameters.",
-   "Read the solved value, step-by-step resolution and derived wave properties."
-  ],
-  "exampleHeading": "Worked Example: A Sound Wave with 440 Hz and 0.78 m Wavelength",
-  "example": [
-   "Choose Wave Speed as the target, enter frequency 440 Hz and wavelength 0.78 m.",
-   "v = f x λ = 440 x 0.78 = 343.2 m/s, close to the speed of sound in air at room temperature.",
-   "Wave period T = 1 / f = 1 / 440 = about 0.00227 s.",
-   "To find wavelength instead, if v = 343 m/s and f = 440 Hz, λ = 343 / 440 = about 0.78 m."
-  ],
-  "featuresHeading": "Wave Speed Calculator Features",
-  "features": [
-   "Solve for wave speed, frequency or wavelength.",
-   "Step-by-step resolution.",
-   "Period, angular frequency and wave number.",
-   "Wave classification, likely medium and presets."
-  ],
-  "tipsHeading": "Tips for Wave Calculations",
-  "tips": [
-   "Use consistent units, such as metres for wavelength and hertz for frequency.",
-   "Frequency and wavelength are inversely related for a fixed wave speed.",
-   "Wave speed depends on the medium, so sound travels faster in water and solids than in air."
-  ],
-  "faqHeading": "Wave Speed Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the wave speed formula?",
-    "answer": "v = f x λ, where v is wave speed, f is frequency and λ is wavelength."
-   },
-   {
-    "question": "How do I find wavelength from speed and frequency?",
-    "answer": "Divide wave speed by frequency: λ = v / f. For 343 m/s and 440 Hz, λ is about 0.78 m."
-   },
-   {
-    "question": "How do I find frequency from wave speed and wavelength?",
-    "answer": "Divide wave speed by wavelength: f = v / λ."
-   },
-   {
-    "question": "What is the wave period?",
-    "answer": "The period is the time for one complete wave cycle, T = 1 / f."
-   }
-  ]
- },
- "/science/calculators/gravity-calculator": {
-  "title": "Gravity Calculator: Newton's Gravitational Force",
-  "description": "Calculate the gravitational force between two masses with Newton's law of gravitation, plus accelerations, potential energy, escape and orbital velocity. Free.",
-  "keywords": [
-   "gravitational force calculator",
-   "gravity calculator physics",
-   "newton's law of gravitation calculator",
-   "gravitational force formula"
-  ],
-  "summary": "Newton's law of universal gravitation says the force between two masses is F = G x m1 x m2 / r^2. This gravity calculator computes that force and related quantities such as potential energy and orbital velocity.",
-  "aboutHeading": "Gravity Calculator: Newton's Law of Universal Gravitation",
-  "overview": [
-   "Every pair of masses attracts each other with a force proportional to the product of the masses and inversely proportional to the square of the distance between their centres. This gravity calculator uses F = G x m1 x m2 / r^2, with the gravitational constant G set by default to 6.67430 x 10^-11, which you can change.",
-   "Enter mass 1 and mass 2 in units such as kilograms, Earth masses or Sun masses, and the distance in metres, kilometres, miles or light years. Common examples include Earth and Moon, Earth and Sun, Sun and Jupiter, laboratory objects and a binary star system.",
-   "Results include gravitational force, the acceleration of each mass, potential energy, field strength, escape velocity, orbital velocity and orbital period, with a step-by-step resolution in SI units and a two-body orbital simulator."
-  ],
-  "howToHeading": "How to Calculate Gravitational Force",
-  "howTo": [
-   "Optionally choose a common example.",
-   "Enter mass 1 and mass 2 and choose their units.",
-   "Enter the distance between the centres and its unit.",
-   "Press Calculate Gravitational Force.",
-   "Read the force, accelerations, energy and orbital values, and follow the steps."
-  ],
-  "exampleHeading": "Worked Example: Two 1 kg Masses 1 m Apart",
-  "example": [
-   "Mass 1 = 1 kg, mass 2 = 1 kg, distance = 1 m.",
-   "F = 6.67430 x 10^-11 x 1 x 1 / 1^2 = 6.67430 x 10^-11 N.",
-   "This is the laboratory objects example, and it shows how weak gravity is between small objects.",
-   "If the distance doubles to 2 m, the force becomes one quarter: about 1.6686 x 10^-11 N."
-  ],
-  "featuresHeading": "Gravity Calculator Features",
-  "features": [
-   "Gravitational force between two masses.",
-   "Mass units including Earth and Sun masses, and several distance units.",
-   "Accelerations, potential energy and field strength.",
-   "Escape velocity, orbital velocity, orbital period and orbital simulator."
-  ],
-  "tipsHeading": "Tips for Gravity Calculations",
-  "tips": [
-   "Use the distance between the centres of the two objects.",
-   "Convert all values to SI units when checking by hand.",
-   "Because force depends on 1 / r^2, small changes in distance can noticeably change the force."
-  ],
-  "faqHeading": "Gravity Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is Newton's law of universal gravitation?",
-    "answer": "It states that F = G x m1 x m2 / r^2, where G is the gravitational constant, m1 and m2 are the masses and r is the distance between their centres."
-   },
-   {
-    "question": "What is the value of G?",
-    "answer": "The calculator uses 6.67430 x 10^-11 N m^2 / kg^2 by default."
-   },
-   {
-    "question": "What is the gravitational force between two 1 kg masses 1 m apart?",
-    "answer": "About 6.6743 x 10^-11 N."
-   },
-   {
-    "question": "What happens to gravity if the distance doubles?",
-    "answer": "The force becomes one quarter as strong, because it is inversely proportional to the square of the distance."
-   }
-  ]
- },
- "/science/calculators/work-power-calculator": {
-  "title": "Work and Power Calculator: Physics Formulas with Steps",
-  "description": "Calculate mechanical work, power, force, distance or time using W = F × d × cos θ and P = W / t, with steps and a force vector visualizer. Free online.",
-  "keywords": [
-   "work and power calculator",
-   "work calculator physics",
-   "power calculator physics watts",
-   "work energy power calculator"
-  ],
-  "summary": "Work is done when a force moves an object: W = F x d x cos θ. Power is the rate of doing work: P = W / t. This calculator solves for work, power and related variables with steps.",
-  "aboutHeading": "Work and Power Calculator: Physics Formulas with Steps",
-  "overview": [
-   "In physics, work depends on the force, the displacement and the angle between them. Only the component of force along the displacement does work, which is why the formula includes cos θ. This calculator lets you choose the target variable and enter applied force, displacement distance, force angle and duration time.",
-   "Results show mechanical work done and average power level, with a step-by-step resolution in SI units. Units such as ft-lbf are supported for work. The force vector component visualiser shows the force vector, displacement axis and the component doing work.",
-   "Advanced mass and kinematics calibration lets you enter object mass and initial velocity to estimate acceleration, final velocity and change in kinetic energy. Presets include pushing a cart, lifting a box vertically, pulling at 30 degrees and frictional deceleration."
-  ],
-  "howToHeading": "How to Calculate Work and Power",
-  "howTo": [
-   "Choose the target variable to solve for.",
-   "Enter the known values: force, distance, angle and time.",
-   "Optionally enter object mass and initial velocity for kinematics results.",
-   "Press Calculate Work & Power.",
-   "Read work and power, follow the steps and view the force vector visualiser."
-  ],
-  "exampleHeading": "Worked Example: Pulling at 30 Degrees",
-  "example": [
-   "Force 50 N, distance 10 m, angle 30 degrees, time 5 s.",
-   "Work W = F x d x cos θ = 50 x 10 x cos 30 = 500 x 0.8660 = about 433.01 J.",
-   "Power P = W / t = 433.01 / 5 = about 86.60 W.",
-   "If the force were parallel to the displacement (0 degrees), work would be 50 x 10 = 500 J."
-  ],
-  "featuresHeading": "Work and Power Calculator Features",
-  "features": [
-   "Work with force angle using W = F x d x cos θ.",
-   "Power from work and time.",
-   "Solve for different target variables.",
-   "Kinematics results and force vector visualiser."
-  ],
-  "tipsHeading": "Tips for Work and Power Problems",
-  "tips": [
-   "Use the angle between the force and the displacement.",
-   "If the force is perpendicular to the displacement, cos 90 = 0 and no work is done by that force.",
-   "Use SI units (newtons, metres, seconds) to get joules and watts."
-  ],
-  "faqHeading": "Work and Power Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the formula for work in physics?",
-    "answer": "W = F x d x cos θ, where F is force, d is displacement and θ is the angle between the force and displacement."
-   },
-   {
-    "question": "What is the formula for power?",
-    "answer": "Average power P = W / t, work divided by time."
-   },
-   {
-    "question": "What are the units of work and power?",
-    "answer": "Work is measured in joules (J) and power in watts (W), where 1 W = 1 J/s."
-   },
-   {
-    "question": "Why does the angle matter?",
-    "answer": "Only the component of force in the direction of motion does work, and that component is F cos θ."
-   }
-  ]
- },
- "/science/calculators/dbm-watts-calculator": {
-  "title": "dBm to Watts Calculator: Watts to dBm Power Converter",
-  "description": "Convert dBm to watts or watts to dBm, with dBW, milliwatts, RMS voltage and current for a chosen impedance, plus steps and an RF power ruler. Free online.",
-  "keywords": [
-   "dbm to watts calculator",
-   "watts to dbm calculator",
-   "dbm to watts conversion chart",
-   "dbm to w converter"
-  ],
-  "summary": "dBm expresses power in decibels relative to 1 milliwatt: dBm = 10 x log10(P in mW). This calculator converts between dBm and watts (and other power units) in both directions.",
-  "aboutHeading": "dBm to Watts Calculator and Watts to dBm Power Converter",
-  "overview": [
-   "RF and audio engineers often express power levels in dBm because it compresses a wide range of powers into convenient numbers. 0 dBm is 1 mW, 30 dBm is 1 W and -30 dBm is 1 µW. To convert dBm to milliwatts, use P(mW) = 10^(dBm / 10); to convert to watts, divide by 1,000. The reverse is dBm = 10 x log10(P in mW).",
-   "Choose the solve target mode and enter the input power level in dBm or in watts, milliwatts, microwatts, nanowatts, kilowatts or megawatts. Enter the system impedance, with presets, to calculate RMS voltage and current.",
-   "Results show power in dBm, dBW, watts and milliwatts, linear equivalents, RMS voltage, peak and peak-to-peak voltage, RMS current and voltage level in dBµV, with a rule of thumb that dBµV = dBm + 107 at 50 ohms. A logarithmic RF power ruler and presets such as Wi-Fi router transmit power help put values in context."
-  ],
-  "howToHeading": "How to Convert dBm to Watts or Watts to dBm",
-  "howTo": [
-   "Choose the solve target mode for the conversion you want.",
-   "Enter the input power level and choose its unit.",
-   "Enter the system impedance if you want voltage and current values.",
-   "Press Calculate Power Levels.",
-   "Read power in dBm, dBW, watts and milliwatts, and the step-by-step calculations."
-  ],
-  "exampleHeading": "Worked Examples: 20 dBm and 1 W",
-  "example": [
-   "20 dBm to watts: P(mW) = 10^(20 / 10) = 10^2 = 100 mW = 0.1 W.",
-   "1 W to dBm: 1 W = 1,000 mW, so dBm = 10 x log10(1,000) = 30 dBm.",
-   "100 mW to dBm: 10 x log10(100) = 20 dBm.",
-   "For 20 dBm at 50 ohms, RMS voltage = sqrt(P x Z) = sqrt(0.1 x 50) = sqrt(5) = about 2.236 V."
-  ],
-  "featuresHeading": "dBm to Watts Calculator Features",
-  "features": [
-   "dBm to watts and watts to dBm conversion.",
-   "Power units from nanowatts to megawatts.",
-   "dBW, RMS voltage, current and dBµV for a chosen impedance.",
-   "Step-by-step calculations, RF power ruler and presets."
-  ],
-  "tipsHeading": "Tips for dBm Conversions",
-  "tips": [
-   "Remember that every 10 dB is a factor of 10 in power, and 3 dB is roughly double.",
-   "dBm is referenced to 1 mW, while dBW is referenced to 1 W, so dBm = dBW + 30.",
-   "Voltage depends on impedance, but dBm itself is a power measure."
-  ],
-  "faqHeading": "dBm to Watts Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do I convert dBm to watts?",
-    "answer": "Convert to milliwatts with P(mW) = 10^(dBm / 10), then divide by 1,000. For example, 20 dBm = 100 mW = 0.1 W."
-   },
-   {
-    "question": "How many dBm is 1 watt?",
-    "answer": "30 dBm, because 1 W = 1,000 mW and 10 x log10(1,000) = 30."
-   },
-   {
-    "question": "What is 0 dBm in watts?",
-    "answer": "0 dBm = 1 mW = 0.001 W."
-   },
-   {
-    "question": "What is the difference between dBm and dBW?",
-    "answer": "dBm is decibels relative to 1 milliwatt, and dBW is decibels relative to 1 watt. dBm = dBW + 30."
-   }
-  ]
- },
- "/science/calculators/dbm-milliwatts-calculator": {
-  "title": "dBm to Milliwatts Calculator: dBm to mW & mW to dBm",
-  "description": "Convert dBm to milliwatts or milliwatts to dBm, with microwatt and nanowatt units, signal strength classification, RMS voltage and steps. Free online.",
-  "keywords": [
-   "dbm to milliwatts calculator",
-   "dbm to mw conversion",
-   "mw to dbm calculator",
-   "dbm to milliwatt chart"
-  ],
-  "summary": "To convert dBm to milliwatts, calculate mW = 10^(dBm / 10). To convert milliwatts to dBm, calculate dBm = 10 x log10(mW). This calculator does both and classifies signal strength.",
-  "aboutHeading": "dBm to Milliwatts Calculator: dBm to mW and mW to dBm",
-  "overview": [
-   "Milliwatts are a convenient unit for low RF power levels, such as Wi-Fi and Bluetooth signals, and dBm expresses the same power on a logarithmic scale. This calculator converts between dBm and milliwatts, and accepts microwatts and nanowatts as input units.",
-   "Choose the solve target mode, enter the power level and unit, and set the system impedance. Results show power in dBm, mW and watts, plus picowatts, signal strength, RMS voltage, peak values, RMS current, dBµV and a power level classification.",
-   "The step-by-step calculations show the formula used, and the logarithmic RF power ruler and presets such as Bluetooth Class 3, Wi-Fi receiver limit and thermal noise floor give reference points."
-  ],
-  "howToHeading": "How to Convert dBm to Milliwatts",
-  "howTo": [
-   "Choose the solve target mode.",
-   "Enter the power level and select mW, µW, nW or dBm.",
-   "Set the system impedance if you need voltage or current.",
-   "Press Convert Power Level.",
-   "Read dBm, mW, watts, signal strength and the steps."
-  ],
-  "exampleHeading": "Worked Examples: -30 dBm and 5 mW",
-  "example": [
-   "-30 dBm to mW: mW = 10^(-30 / 10) = 10^-3 = 0.001 mW = 1 µW.",
-   "5 mW to dBm: dBm = 10 x log10(5) = 10 x 0.6990 = about 6.99 dBm.",
-   "10 mW to dBm: 10 x log10(10) = 10 dBm.",
-   "0 dBm = 1 mW."
-  ],
-  "featuresHeading": "dBm to Milliwatts Calculator Features",
-  "features": [
-   "dBm to mW and mW to dBm conversion.",
-   "Microwatt, nanowatt and picowatt values.",
-   "Signal strength and power level classification.",
-   "RMS voltage, current and step-by-step calculations."
-  ],
-  "tipsHeading": "Tips for dBm and Milliwatt Conversions",
-  "tips": [
-   "Negative dBm values correspond to powers below 1 mW.",
-   "Each 3 dB increase roughly doubles power.",
-   "Received signal strengths such as Wi-Fi RSSI are usually negative dBm values."
-  ],
-  "faqHeading": "dBm to Milliwatts Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do I convert dBm to milliwatts?",
-    "answer": "mW = 10^(dBm / 10). For example, -30 dBm = 0.001 mW."
-   },
-   {
-    "question": "How do I convert milliwatts to dBm?",
-    "answer": "dBm = 10 x log10(mW). For example, 5 mW is about 6.99 dBm."
-   },
-   {
-    "question": "How many milliwatts is 0 dBm?",
-    "answer": "1 mW."
-   },
-   {
-    "question": "What does a negative dBm value mean?",
-    "answer": "It means the power is less than 1 milliwatt. For example, -10 dBm = 0.1 mW."
-   }
-  ]
- },
- "/science/calculators/capacitance-calculator": {
-  "title": "Capacitance Calculator: Energy, Charge & RC Time Constant",
-  "description": "Calculate capacitance, stored energy or voltage from E = ½CV², with charge, RC time constant and cutoff frequency when resistance is given. Free online.",
-  "keywords": [
-   "capacitance calculator",
-   "capacitor calculator",
-   "capacitor energy calculator",
-   "capacitance formula calculator"
-  ],
-  "summary": "The energy stored in a capacitor is E = 1/2 x C x V^2. This capacitance calculator solves for capacitance, energy or voltage, and derives charge and RC parameters.",
-  "aboutHeading": "Capacitance Calculator: Stored Energy, Voltage and Charge",
-  "overview": [
-   "A capacitor stores energy in an electric field between its plates. The stored energy is E = 1/2 x C x V^2. Rearranged, capacitance C = 2E / V^2 and voltage V = sqrt(2E / C). Choose solve for C, solve for E or solve for V and enter the other two values.",
-   "If you enter a resistance, the calculator also derives RC parameters: the time constant τ = R x C and the cutoff frequency.",
-   "Results show capacitance, energy, voltage and charge (Q = C x V), capacitor analysis with capacitor type, typical use, energy density and capacitance range, and step-by-step calculations. Examples include small ceramic, film, electrolytic and supercapacitor values, and the charging visualiser animates charge and voltage."
-  ],
-  "howToHeading": "How to Use the Capacitance Calculator",
-  "howTo": [
-   "Choose whether to solve for capacitance, energy or voltage.",
-   "Enter the two known values with their units.",
-   "Optionally enter resistance to get RC parameters.",
-   "Press Calculate to get the capacitance result.",
-   "Read the results, charge and step-by-step calculations."
-  ],
-  "exampleHeading": "Worked Example: 100 µF Capacitor at 12 V",
-  "example": [
-   "Capacitance C = 100 µF = 0.0001 F, voltage V = 12 V.",
-   "Energy E = 1/2 x C x V^2 = 0.5 x 0.0001 x 144 = 0.0072 J = 7.2 mJ.",
-   "Charge Q = C x V = 0.0001 x 12 = 0.0012 C = 1.2 mC.",
-   "If resistance is 1,000 ohms, the time constant τ = R x C = 1,000 x 0.0001 = 0.1 s."
-  ],
-  "featuresHeading": "Capacitance Calculator Features",
-  "features": [
-   "Solve for capacitance, energy or voltage.",
-   "Charge calculation.",
-   "RC time constant and cutoff frequency.",
-   "Capacitor type analysis, examples and charging visualiser."
-  ],
-  "tipsHeading": "Tips for Capacitor Calculations",
-  "tips": [
-   "Convert microfarads to farads when calculating by hand: 1 µF = 10^-6 F.",
-   "Stored energy grows with the square of voltage.",
-   "Never exceed a capacitor's voltage rating."
-  ],
-  "faqHeading": "Capacitance Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the formula for energy stored in a capacitor?",
-    "answer": "E = 1/2 x C x V^2. For 100 µF at 12 V, E = 7.2 mJ."
-   },
-   {
-    "question": "How do I find capacitance from energy and voltage?",
-    "answer": "C = 2E / V^2."
-   },
-   {
-    "question": "What is the RC time constant?",
-    "answer": "The time constant τ = R x C is the time for a capacitor to charge to about 63.2% of the supply voltage through a resistor."
-   },
-   {
-    "question": "How is charge related to capacitance?",
-    "answer": "Q = C x V, so charge equals capacitance times voltage."
-   }
-  ]
- },
- "/science/calculators/electric-flux-calculator": {
-  "title": "Electric Flux Calculator: Gauss's Law with Steps",
-  "description": "Calculate electric flux from electric field, area and angle with Φ = E × A × cos θ, and flux through a closed surface using Gauss's law. Free online.",
-  "keywords": [
-   "electric flux calculator",
-   "gauss's law calculator",
-   "electric flux formula calculator",
-   "flux through a surface calculator"
-  ],
-  "summary": "Electric flux measures how much electric field passes through a surface: Φ = E x A x cos θ. This calculator computes flux from field, area and angle, and flux from enclosed charge using Gauss's law.",
-  "aboutHeading": "Electric Flux Calculator: Φ = E × A × cos θ and Gauss's Law",
-  "overview": [
-   "For a uniform electric field, the flux through a flat surface is Φ = E x A x cos θ, where θ is the angle between the field and the normal to the surface. Flux is maximum when the field is perpendicular to the surface (θ = 0) and zero when the field is parallel to it (θ = 90).",
-   "Gauss's law states that the total flux through a closed surface equals the enclosed charge divided by the permittivity: Φ = Q / ε. Enter the charge and permittivity, with presets such as vacuum permittivity, to get this value.",
-   "Enter electric field, angle (0 to 180 degrees), surface area, charge and permittivity, or choose an example such as uniform field, Gauss sphere, perpendicular max flux or parallel zero flux. Results show electric flux, the difference between methods, flux classification, field strength, surface orientation and step-by-step calculations, with a visualiser of field lines through a tilted surface."
-  ],
-  "howToHeading": "How to Calculate Electric Flux",
-  "howTo": [
-   "Optionally choose an example.",
-   "Enter the electric field and its unit.",
-   "Enter the angle between the field and the surface normal, and the surface area.",
-   "Enter charge and permittivity for the Gauss's law result.",
-   "Press Calculate Electric Flux and read the results and steps."
-  ],
-  "exampleHeading": "Worked Example: 10 V/m Field, 15 m² Area, 5 Degrees",
-  "example": [
-   "E = 10 V/m, A = 15 m², θ = 5 degrees.",
-   "cos 5° = about 0.9962.",
-   "Φ = E x A x cos θ = 10 x 15 x 0.9962 = about 149.43 V·m.",
-   "Gauss's law example: for an enclosed charge of 4.36 nC in vacuum, Φ = Q / ε0 = 4.36 x 10^-9 / 8.854 x 10^-12 = about 492.4 V·m through a closed surface."
-  ],
-  "featuresHeading": "Electric Flux Calculator Features",
-  "features": [
-   "Flux from field, area and angle.",
-   "Gauss's law flux from enclosed charge and permittivity.",
-   "Angle range 0 to 180 degrees, including opposite direction.",
-   "Examples, classification and field line visualiser."
-  ],
-  "tipsHeading": "Tips for Electric Flux Problems",
-  "tips": [
-   "Check whether the angle is measured from the normal or from the surface; the formula uses the angle from the normal.",
-   "Flux can be negative when the angle is greater than 90 degrees.",
-   "Gauss's law applies to closed surfaces."
-  ],
-  "faqHeading": "Electric Flux Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the electric flux formula?",
-    "answer": "For a uniform field and flat surface, Φ = E x A x cos θ, where θ is the angle between the field and the surface normal."
-   },
-   {
-    "question": "What is Gauss's law?",
-    "answer": "Gauss's law says the electric flux through a closed surface equals the enclosed charge divided by permittivity, Φ = Q / ε."
-   },
-   {
-    "question": "When is electric flux zero?",
-    "answer": "When the field is parallel to the surface, θ = 90 degrees and cos θ = 0, so the flux is zero."
-   },
-   {
-    "question": "What are the units of electric flux?",
-    "answer": "Volt-metres (V·m), equivalent to N·m²/C."
-   }
-  ]
- },
- "/science/calculators/average-atomic-mass-calculator": {
-  "title": "Average Atomic Mass Calculator from Isotope Abundance",
-  "description": "Calculate average atomic mass from isotope masses and percent abundances for up to 8 isotopes, or solve for isotope abundances from a target average mass. Free.",
-  "keywords": [
-   "average atomic mass calculator",
-   "atomic mass calculator isotopes",
-   "calculate average atomic mass from percent abundance",
-   "relative atomic mass calculator"
-  ],
-  "summary": "Average atomic mass is the weighted average of isotope masses by their abundances. This calculator finds it from up to 8 isotopes, or finds the abundances of two isotopes from a target average mass.",
-  "aboutHeading": "Average Atomic Mass Calculator from Isotope Masses and Abundances",
-  "overview": [
-   "Elements occur as isotopes with different masses. The average atomic mass is the sum of each isotope's mass multiplied by its fractional abundance: average mass = sum of (mass x abundance / 100). This calculator takes a list of isotopes with mass in unified atomic mass units (u) and abundance in percent.",
-   "In average mass mode, enter at least two isotopes, up to eight. Normalize to 100% adjusts abundances so they add up to 100%. In abundance mode, enter the target average mass and the masses of two isotopes to find their fractional abundances.",
-   "Results show the average atomic mass, a full isotope breakdown table, each isotope's contribution and step-by-step calculations. The isotopic distribution chart shows peaks and the balance point. Presets include hydrogen, chlorine and silicon. If calculated abundances are outside 0 to 100%, the calculator warns that they are physically impossible."
-  ],
-  "howToHeading": "How to Calculate Average Atomic Mass",
-  "howTo": [
-   "Choose the solve target: average mass or abundance.",
-   "Enter each isotope's mass and abundance, or choose a preset.",
-   "Use Normalize to 100% if the abundances do not add up to 100%.",
-   "Press Calculate Atomic Mass Properties.",
-   "Read the average atomic mass, breakdown table and steps."
-  ],
-  "exampleHeading": "Worked Example: Chlorine Isotopes",
-  "example": [
-   "Chlorine has two main isotopes: Cl-35 with mass about 34.969 u and abundance about 75.78%, and Cl-37 with mass about 36.966 u and abundance about 24.22%.",
-   "Contribution of Cl-35 = 34.969 x 0.7578 = about 26.500.",
-   "Contribution of Cl-37 = 36.966 x 0.2422 = about 8.953.",
-   "Average atomic mass = 26.500 + 8.953 = about 35.45 u, matching chlorine's standard atomic weight."
-  ],
-  "featuresHeading": "Average Atomic Mass Calculator Features",
-  "features": [
-   "Weighted average for 2 to 8 isotopes.",
-   "Normalize abundances to 100%.",
-   "Solve for two-isotope abundances from a target average mass.",
-   "Breakdown table, contribution chart and steps."
-  ],
-  "tipsHeading": "Tips for Average Atomic Mass",
-  "tips": [
-   "Make sure abundances add up to 100%, or use Normalize to 100%.",
-   "Use fractional abundances or divide percentages by 100 when calculating by hand.",
-   "Isotope masses are slightly different from mass numbers."
-  ],
-  "faqHeading": "Average Atomic Mass Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do you calculate average atomic mass?",
-    "answer": "Multiply each isotope's mass by its fractional abundance and add the results. For chlorine, about 34.969 x 0.7578 + 36.966 x 0.2422 = 35.45 u."
-   },
-   {
-    "question": "Can I calculate isotope abundances from average atomic mass?",
-    "answer": "Yes, for two isotopes. Enter the target average mass and both isotope masses, and the calculator solves for the abundances."
-   },
-   {
-    "question": "How many isotopes can I enter?",
-    "answer": "Between 2 and 8 isotopes."
-   },
-   {
-    "question": "What unit is atomic mass measured in?",
-    "answer": "Unified atomic mass units (u), also called daltons."
-   }
-  ]
- },
- "/science/calculators/dilution-calculator": {
-  "title": "Dilution Calculator: C1V1 = C2V2 Solver",
-  "description": "Solve dilution problems with C1V1 = C2V2 for any unknown: stock concentration, stock volume, final concentration or final volume, with steps. Free.",
-  "keywords": [
-   "dilution calculator",
-   "c1v1 c2v2 calculator",
-   "serial dilution calculator",
-   "solution dilution calculator"
-  ],
-  "summary": "The dilution equation C1V1 = C2V2 relates the concentration and volume of a stock solution to the diluted solution. This dilution calculator solves for any one of the four values when the other three are known.",
-  "aboutHeading": "Dilution Calculator: Solve C1V1 = C2V2 for Any Unknown",
-  "overview": [
-   "When a solution is diluted, the amount of solute stays the same, so the product of concentration and volume before dilution equals the product after dilution: C1 x V1 = C2 x V2. This calculator lets you choose which value to solve for: stock concentration (C1), stock volume (V1), final concentration (C2) or final volume (V2).",
-   "Enter the three known values. Units must be consistent: concentrations in the same units and volumes in the same units. Examples include making 100 mL of 0.5 M NaCl, diluting to 50 µM, finding stock molarity, serial dilution 1:100 and going from 1 M stock to 10 mM.",
-   "Results show the solved value, dilution factor, stock-to-final ratio, stock remaining, key parameters and step-by-step calculations, with a dilution visualiser."
-  ],
-  "howToHeading": "How to Solve a Dilution Problem",
-  "howTo": [
-   "Choose which value to solve for.",
-   "Enter the other three values, keeping units consistent.",
-   "Or choose an example.",
-   "Press Calculate to solve for the unknown dilution value.",
-   "Read the result, dilution factor and step-by-step calculations."
-  ],
-  "exampleHeading": "Worked Example: Diluting 1 M Stock to 10 mM",
-  "example": [
-   "Stock concentration C1 = 1 M = 1,000 mM, final concentration C2 = 10 mM, final volume V2 = 100 mL. Find the stock volume V1.",
-   "V1 = C2 x V2 / C1 = 10 x 100 / 1,000 = 1 mL.",
-   "So take 1 mL of 1 M stock and add solvent to make 100 mL.",
-   "Dilution factor = C1 / C2 = 1,000 / 10 = 100, a 1:100 dilution."
-  ],
-  "featuresHeading": "Dilution Calculator Features",
-  "features": [
-   "Solve for C1, V1, C2 or V2.",
-   "Dilution factor and stock-to-final ratio.",
-   "Worked examples including serial dilutions.",
-   "Step-by-step calculations and visualiser."
-  ],
-  "tipsHeading": "Tips for Dilution Calculations",
-  "tips": [
-   "Use the same concentration units for C1 and C2, and the same volume units for V1 and V2.",
-   "The stock volume cannot be larger than the final volume.",
-   "Add solvent up to the final volume, rather than adding the final volume of solvent."
-  ],
-  "faqHeading": "Dilution Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the dilution equation?",
-    "answer": "C1 x V1 = C2 x V2, where C1 and V1 are the stock concentration and volume, and C2 and V2 are the final concentration and volume."
-   },
-   {
-    "question": "How do I find how much stock solution to use?",
-    "answer": "V1 = C2 x V2 / C1. For 100 mL of 10 mM solution from 1,000 mM stock, V1 = 1 mL."
-   },
-   {
-    "question": "What is a dilution factor?",
-    "answer": "It is the ratio of stock concentration to final concentration, or final volume to stock volume. A 1:100 dilution has a dilution factor of 100."
-   },
-   {
-    "question": "Can I use different units?",
-    "answer": "You can use any units as long as both concentrations share the same unit and both volumes share the same unit."
-   }
-  ]
- },
- "/science/calculators/ph-calculator": {
-  "title": "pH Calculator: pH, pOH & Hydrogen Ion Concentration",
-  "description": "Calculate pH or pOH from hydrogen or hydroxide ion concentration, and find [H+] or [OH-] from pH or pOH, with formulas and steps. Free online pH calculator.",
-  "keywords": [
-   "ph calculator",
-   "ph from hydrogen ion concentration calculator",
-   "poh calculator",
-   "ph to h+ calculator"
-  ],
-  "summary": "pH measures acidity: pH = -log10[H+]. This pH calculator converts between hydrogen ion concentration, hydroxide ion concentration, pH and pOH, and shows the steps.",
-  "aboutHeading": "pH Calculator: pH, pOH and Hydrogen Ion Concentration",
-  "overview": [
-   "pH is the negative logarithm of the hydrogen ion concentration: pH = -log10[H+]. pOH is the negative logarithm of the hydroxide ion concentration: pOH = -log10[OH-]. In water at 25 °C, pH + pOH = 14.",
-   "Choose a mode: [H+] to pH, pH to [H+], [OH-] to pOH, pOH to [OH-], or pH and pOH conversion. Enter the value and press Calculate. The results show pH, pOH, [H+] and [OH-], whether the solution is acidic, neutral or basic, and a step-by-step resolution.",
-   "A solution with pH below 7 is acidic, pH 7 is neutral and pH above 7 is basic."
-  ],
-  "howToHeading": "How to Calculate pH",
-  "howTo": [
-   "Choose the conversion mode.",
-   "Enter the known value, such as [H+] in mol/L or a pH value.",
-   "Press Calculate to get the pH, pOH or concentration.",
-   "Read pH, pOH, [H+] and [OH-], and whether the solution is acidic, neutral or basic.",
-   "Follow the step-by-step resolution."
-  ],
-  "exampleHeading": "Worked Examples: [H+] = 0.001 M and [H+] = 2.5 × 10⁻⁴ M",
-  "example": [
-   "[H+] = 0.001 M = 1 x 10^-3 M. pH = -log10(1 x 10^-3) = 3. pOH = 14 - 3 = 11. The solution is acidic.",
-   "[H+] = 2.5 x 10^-4 M. pH = -log10(2.5 x 10^-4) = about 3.60.",
-   "Reverse: pH 5 means [H+] = 10^-5 = 0.00001 M."
-  ],
-  "featuresHeading": "pH Calculator Features",
-  "features": [
-   "pH from [H+] and [H+] from pH.",
-   "pOH from [OH-] and [OH-] from pOH.",
-   "pH and pOH conversion.",
-   "Acidic, neutral or basic classification and steps."
-  ],
-  "tipsHeading": "Tips for pH Calculations",
-  "tips": [
-   "Enter concentrations in mol/L.",
-   "Each decrease of 1 pH unit means a tenfold increase in [H+].",
-   "The relation pH + pOH = 14 applies to aqueous solutions at 25 °C."
-  ],
-  "faqHeading": "pH Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the formula for pH?",
-    "answer": "pH = -log10[H+], where [H+] is the hydrogen ion concentration in mol/L."
-   },
-   {
-    "question": "What is the pH of a solution with [H+] = 0.001 M?",
-    "answer": "pH = 3, which is acidic."
-   },
-   {
-    "question": "How do I find [H+] from pH?",
-    "answer": "[H+] = 10^(-pH). For pH 5, [H+] = 10^-5 M."
-   },
-   {
-    "question": "What is the relationship between pH and pOH?",
-    "answer": "In water at 25 °C, pH + pOH = 14."
-   }
-  ]
- }
+  "/science/calculators/wave-speed-calculator": {
+    "title": "Wave Speed Calculator & Formula Solver (v = f × λ)",
+    "description": "Calculate wave speed, frequency, or wavelength using the wave speed formula v = f × λ with step-by-step work, period, and angular frequency. Free online.",
+    "keywords": [
+      "wave speed",
+      "wave speed formula",
+      "wave speed calculator",
+      "wavespeed",
+      "calculating the speed of a wave",
+      "wave speed formula calculator",
+      "wavelength frequency calculator",
+      "v = f lambda calculator"
+    ],
+    "summary": "Calculate wave speed (v), frequency (f), or wavelength (λ) from any two known values using the wave speed formula v = f × λ, with step-by-step solutions, wave period, and unit conversions—free online with no signup.",
+    "aboutHeading": "Wave Speed Formula (v = f × λ) Explained",
+    "overview": [
+      "The wave equation relates wave speed (v), frequency (f) and wavelength (λ): v = f x λ. Rearranged, f = v / λ and λ = v / f. Choose the target variable in Solve Target Variable and enter the other two values.",
+      "The results show propagation speed, frequency and wavelength, with a step-by-step resolution. Derived wave mechanics include wave period (T = 1 / f), angular frequency and wave number. The calculator also classifies the wave by spectral type and likely medium, and for electromagnetic waves shows photon energy and momentum.",
+      "Wave presets such as the A4 note, FM radio, red light and ultrasound fill in example values, and the live wave propagation scope visualises the wave.",
+      "Enter any two variables in SI or common lab units (Hz, kHz, MHz, nm, m, m/s) to solve the third variable along with period (T = 1/f) and angular frequency (ω = 2πf). For RF and electromagnetics calculations, also check our [dBm to Watts Calculator](/science/calculators/dbm-watts-calculator) and [Electric Flux Calculator](/science/calculators/electric-flux-calculator)."
+    ],
+    "howToHeading": "How to Calculate the Speed of a Wave",
+    "howTo": [
+      "Choose the variable to solve for: wave speed, frequency or wavelength.",
+      "Enter the other two values with their units.",
+      "Or pick a wave preset.",
+      "Press Calculate Wave Parameters.",
+      "Read the solved value, step-by-step resolution and derived wave properties."
+    ],
+    "exampleHeading": "Worked Example: A Sound Wave with 440 Hz and 0.78 m Wavelength",
+    "example": [
+      "Choose Wave Speed as the target, enter frequency 440 Hz and wavelength 0.78 m.",
+      "v = f x λ = 440 x 0.78 = 343.2 m/s, close to the speed of sound in air at room temperature.",
+      "Wave period T = 1 / f = 1 / 440 = about 0.00227 s.",
+      "To find wavelength instead, if v = 343 m/s and f = 440 Hz, λ = 343 / 440 = about 0.78 m."
+    ],
+    "featuresHeading": "Wave Speed Calculator Features",
+    "features": [
+      "Solve for wave speed, frequency or wavelength.",
+      "Step-by-step resolution.",
+      "Period, angular frequency and wave number.",
+      "Wave classification, likely medium and presets."
+    ],
+    "tipsHeading": "Tips for Wave Calculations",
+    "tips": [
+      "Use consistent units, such as metres for wavelength and hertz for frequency.",
+      "Frequency and wavelength are inversely related for a fixed wave speed.",
+      "Wave speed depends on the medium, so sound travels faster in water and solids than in air."
+    ],
+    "faqHeading": "Wave Speed Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the wave speed formula?",
+        "answer": "v = f x λ, where v is wave speed, f is frequency and λ is wavelength."
+      },
+      {
+        "question": "How do I find wavelength from speed and frequency?",
+        "answer": "Divide wave speed by frequency: λ = v / f. For 343 m/s and 440 Hz, λ is about 0.78 m."
+      },
+      {
+        "question": "How do I find frequency from wave speed and wavelength?",
+        "answer": "Divide wave speed by wavelength: f = v / λ."
+      },
+      {
+        "question": "What is the wave period?",
+        "answer": "The period is the time for one complete wave cycle, T = 1 / f."
+      },
+      {
+        "question": "How do you calculate the speed of a wave?",
+        "answer": "Multiply the wave's frequency (f, in Hz) by its wavelength (λ, in meters): v = f × λ. For example, a 500 Hz sound wave with a 0.686 m wavelength travels at 343 m/s."
+      },
+      {
+        "question": "What units are used in the wave speed formula?",
+        "answer": "In standard SI units, wave speed v is in meters per second (m/s), frequency f is in hertz (Hz or 1/s), and wavelength λ is in meters (m). This calculator handles unit conversions automatically."
+      }
+    ],
+    "h1": "Wave Speed Calculator"
+  },
+  "/science/calculators/gravity-calculator": {
+    "title": "Gravity Calculator: Newton's Gravitational Force",
+    "description": "Calculate the gravitational force between two masses with Newton's law of gravitation, plus accelerations, potential energy, escape and orbital velocity. Free.",
+    "keywords": [
+      "gravitational force calculator",
+      "gravity calculator physics",
+      "newton's law of gravitation calculator",
+      "gravitational force formula"
+    ],
+    "summary": "Newton's law of universal gravitation says the force between two masses is F = G x m1 x m2 / r^2. This gravity calculator computes that force and related quantities such as potential energy and orbital velocity.",
+    "aboutHeading": "Gravity Calculator: Newton's Law of Universal Gravitation",
+    "overview": [
+      "Every pair of masses attracts each other with a force proportional to the product of the masses and inversely proportional to the square of the distance between their centres. This gravity calculator uses F = G x m1 x m2 / r^2, with the gravitational constant G set by default to 6.67430 x 10^-11, which you can change.",
+      "Enter mass 1 and mass 2 in units such as kilograms, Earth masses or Sun masses, and the distance in metres, kilometres, miles or light years. Common examples include Earth and Moon, Earth and Sun, Sun and Jupiter, laboratory objects and a binary star system.",
+      "Results include gravitational force, the acceleration of each mass, potential energy, field strength, escape velocity, orbital velocity and orbital period, with a step-by-step resolution in SI units and a two-body orbital simulator."
+    ],
+    "howToHeading": "How to Calculate Gravitational Force",
+    "howTo": [
+      "Optionally choose a common example.",
+      "Enter mass 1 and mass 2 and choose their units.",
+      "Enter the distance between the centres and its unit.",
+      "Press Calculate Gravitational Force.",
+      "Read the force, accelerations, energy and orbital values, and follow the steps."
+    ],
+    "exampleHeading": "Worked Example: Two 1 kg Masses 1 m Apart",
+    "example": [
+      "Mass 1 = 1 kg, mass 2 = 1 kg, distance = 1 m.",
+      "F = 6.67430 x 10^-11 x 1 x 1 / 1^2 = 6.67430 x 10^-11 N.",
+      "This is the laboratory objects example, and it shows how weak gravity is between small objects.",
+      "If the distance doubles to 2 m, the force becomes one quarter: about 1.6686 x 10^-11 N."
+    ],
+    "featuresHeading": "Gravity Calculator Features",
+    "features": [
+      "Gravitational force between two masses.",
+      "Mass units including Earth and Sun masses, and several distance units.",
+      "Accelerations, potential energy and field strength.",
+      "Escape velocity, orbital velocity, orbital period and orbital simulator."
+    ],
+    "tipsHeading": "Tips for Gravity Calculations",
+    "tips": [
+      "Use the distance between the centres of the two objects.",
+      "Convert all values to SI units when checking by hand.",
+      "Because force depends on 1 / r^2, small changes in distance can noticeably change the force."
+    ],
+    "faqHeading": "Gravity Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is Newton's law of universal gravitation?",
+        "answer": "It states that F = G x m1 x m2 / r^2, where G is the gravitational constant, m1 and m2 are the masses and r is the distance between their centres."
+      },
+      {
+        "question": "What is the value of G?",
+        "answer": "The calculator uses 6.67430 x 10^-11 N m^2 / kg^2 by default."
+      },
+      {
+        "question": "What is the gravitational force between two 1 kg masses 1 m apart?",
+        "answer": "About 6.6743 x 10^-11 N."
+      },
+      {
+        "question": "What happens to gravity if the distance doubles?",
+        "answer": "The force becomes one quarter as strong, because it is inversely proportional to the square of the distance."
+      }
+    ]
+  },
+  "/science/calculators/work-power-calculator": {
+    "title": "Work and Power Calculator: Physics Formulas with Steps",
+    "description": "Calculate mechanical work, power, force, distance or time using W = F × d × cos θ and P = W / t, with steps and a force vector visualizer. Free online.",
+    "keywords": [
+      "work and power calculator",
+      "work calculator physics",
+      "power calculator physics watts",
+      "work energy power calculator"
+    ],
+    "summary": "Work is done when a force moves an object: W = F x d x cos θ. Power is the rate of doing work: P = W / t. This calculator solves for work, power and related variables with steps.",
+    "aboutHeading": "Work and Power Calculator: Physics Formulas with Steps",
+    "overview": [
+      "In physics, work depends on the force, the displacement and the angle between them. Only the component of force along the displacement does work, which is why the formula includes cos θ. This calculator lets you choose the target variable and enter applied force, displacement distance, force angle and duration time.",
+      "Results show mechanical work done and average power level, with a step-by-step resolution in SI units. Units such as ft-lbf are supported for work. The force vector component visualiser shows the force vector, displacement axis and the component doing work.",
+      "Advanced mass and kinematics calibration lets you enter object mass and initial velocity to estimate acceleration, final velocity and change in kinetic energy. Presets include pushing a cart, lifting a box vertically, pulling at 30 degrees and frictional deceleration."
+    ],
+    "howToHeading": "How to Calculate Work and Power",
+    "howTo": [
+      "Choose the target variable to solve for.",
+      "Enter the known values: force, distance, angle and time.",
+      "Optionally enter object mass and initial velocity for kinematics results.",
+      "Press Calculate Work & Power.",
+      "Read work and power, follow the steps and view the force vector visualiser."
+    ],
+    "exampleHeading": "Worked Example: Pulling at 30 Degrees",
+    "example": [
+      "Force 50 N, distance 10 m, angle 30 degrees, time 5 s.",
+      "Work W = F x d x cos θ = 50 x 10 x cos 30 = 500 x 0.8660 = about 433.01 J.",
+      "Power P = W / t = 433.01 / 5 = about 86.60 W.",
+      "If the force were parallel to the displacement (0 degrees), work would be 50 x 10 = 500 J."
+    ],
+    "featuresHeading": "Work and Power Calculator Features",
+    "features": [
+      "Work with force angle using W = F x d x cos θ.",
+      "Power from work and time.",
+      "Solve for different target variables.",
+      "Kinematics results and force vector visualiser."
+    ],
+    "tipsHeading": "Tips for Work and Power Problems",
+    "tips": [
+      "Use the angle between the force and the displacement.",
+      "If the force is perpendicular to the displacement, cos 90 = 0 and no work is done by that force.",
+      "Use SI units (newtons, metres, seconds) to get joules and watts."
+    ],
+    "faqHeading": "Work and Power Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the formula for work in physics?",
+        "answer": "W = F x d x cos θ, where F is force, d is displacement and θ is the angle between the force and displacement."
+      },
+      {
+        "question": "What is the formula for power?",
+        "answer": "Average power P = W / t, work divided by time."
+      },
+      {
+        "question": "What are the units of work and power?",
+        "answer": "Work is measured in joules (J) and power in watts (W), where 1 W = 1 J/s."
+      },
+      {
+        "question": "Why does the angle matter?",
+        "answer": "Only the component of force in the direction of motion does work, and that component is F cos θ."
+      }
+    ]
+  },
+  "/science/calculators/dbm-watts-calculator": {
+    "title": "dBm to Watts & Watts to dBm Calculator (Free Converter)",
+    "description": "Convert dBm to watts, milliwatts, or dBW and watts to dBm instantly with formulas, steps, and RMS voltage for 50Ω or 75Ω loads. Free online RF converter.",
+    "keywords": [
+      "dbm to watts",
+      "watts to dbm",
+      "watt to dbm",
+      "dbm to watt",
+      "dbm to w",
+      "w to dbm",
+      "watts to dbm calculator",
+      "dbm to watts calculator",
+      "dbm to watts conversion chart",
+      "dbm to w converter"
+    ],
+    "summary": "Convert dBm to watts (dBm to W) and watts to dBm (W to dBm) instantly, complete with milliwatts, dBW, step-by-step logarithmic formulas, and RMS voltage/current for 50 Ω or 75 Ω impedance. Free online with no signup.",
+    "aboutHeading": "dBm to Watts and Watts to dBm Conversion Formulas",
+    "overview": [
+      "RF and audio engineers often express power levels in dBm because it compresses a wide range of powers into convenient numbers. 0 dBm is 1 mW, 30 dBm is 1 W and -30 dBm is 1 µW. To convert dBm to milliwatts, use P(mW) = 10^(dBm / 10); to convert to watts, divide by 1,000. The reverse is dBm = 10 x log10(P in mW).",
+      "Choose the solve target mode and enter the input power level in dBm or in watts, milliwatts, microwatts, nanowatts, kilowatts or megawatts. Enter the system impedance, with presets, to calculate RMS voltage and current.",
+      "Results show power in dBm, dBW, watts and milliwatts, linear equivalents, RMS voltage, peak and peak-to-peak voltage, RMS current and voltage level in dBµV, with a rule of thumb that dBµV = dBm + 107 at 50 ohms. A logarithmic RF power ruler and presets such as Wi-Fi router transmit power help put values in context.",
+      "Whether you are sizing RF amplifiers, Wi-Fi transmit power, or antenna links, you can switch between dBm, watts, milliwatts, and dBW in one click and inspect the exact step-by-step math. For related physics and electronics math, see our [Wave Speed Calculator](/science/calculators/wave-speed-calculator) and [Capacitance Calculator](/science/calculators/capacitance-calculator)."
+    ],
+    "howToHeading": "How to Convert dBm to Watts or Watts to dBm",
+    "howTo": [
+      "Choose the solve target mode for the conversion you want.",
+      "Enter the input power level and choose its unit.",
+      "Enter the system impedance if you want voltage and current values.",
+      "Press Calculate Power Levels.",
+      "Read power in dBm, dBW, watts and milliwatts, and the step-by-step calculations."
+    ],
+    "exampleHeading": "Worked Examples: 20 dBm and 1 W",
+    "example": [
+      "20 dBm to watts: P(mW) = 10^(20 / 10) = 10^2 = 100 mW = 0.1 W.",
+      "1 W to dBm: 1 W = 1,000 mW, so dBm = 10 x log10(1,000) = 30 dBm.",
+      "100 mW to dBm: 10 x log10(100) = 20 dBm.",
+      "For 20 dBm at 50 ohms, RMS voltage = sqrt(P x Z) = sqrt(0.1 x 50) = sqrt(5) = about 2.236 V."
+    ],
+    "featuresHeading": "dBm to Watts Calculator Features",
+    "features": [
+      "dBm to watts and watts to dBm conversion.",
+      "Power units from nanowatts to megawatts.",
+      "dBW, RMS voltage, current and dBµV for a chosen impedance.",
+      "Step-by-step calculations, RF power ruler and presets."
+    ],
+    "tipsHeading": "Tips for dBm Conversions",
+    "tips": [
+      "Remember that every 10 dB is a factor of 10 in power, and 3 dB is roughly double.",
+      "dBm is referenced to 1 mW, while dBW is referenced to 1 W, so dBm = dBW + 30.",
+      "Voltage depends on impedance, but dBm itself is a power measure."
+    ],
+    "faqHeading": "dBm to Watts Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do I convert dBm to watts?",
+        "answer": "Convert to milliwatts with P(mW) = 10^(dBm / 10), then divide by 1,000. For example, 20 dBm = 100 mW = 0.1 W."
+      },
+      {
+        "question": "How many dBm is 1 watt?",
+        "answer": "30 dBm, because 1 W = 1,000 mW and 10 x log10(1,000) = 30."
+      },
+      {
+        "question": "What is 0 dBm in watts?",
+        "answer": "0 dBm = 1 mW = 0.001 W."
+      },
+      {
+        "question": "What is the difference between dBm and dBW?",
+        "answer": "dBm is decibels relative to 1 milliwatt, and dBW is decibels relative to 1 watt. dBm = dBW + 30."
+      },
+      {
+        "question": "How do you convert dBm to watts (dBm to W)?",
+        "answer": "Use P(W) = 10^((P(dBm) − 30) / 10). For example, 30 dBm equals 1 watt, 20 dBm equals 0.1 watts (100 mW), and 40 dBm equals 10 watts."
+      },
+      {
+        "question": "How do you convert watts to dBm (W to dBm)?",
+        "answer": "Use P(dBm) = 10 × log10(P(W)) + 30. For example, 1 W is 30 dBm, 5 W is 36.99 dBm, and 100 W is 50 dBm."
+      }
+    ],
+    "h1": "dBm to Watts & Watts to dBm Calculator"
+  },
+  "/science/calculators/dbm-milliwatts-calculator": {
+    "title": "dBm to Milliwatts Calculator: dBm to mW & mW to dBm",
+    "description": "Convert dBm to milliwatts or milliwatts to dBm, with microwatt and nanowatt units, signal strength classification, RMS voltage and steps. Free online.",
+    "keywords": [
+      "dbm to milliwatts calculator",
+      "dbm to mw conversion",
+      "mw to dbm calculator",
+      "dbm to milliwatt chart"
+    ],
+    "summary": "To convert dBm to milliwatts, calculate mW = 10^(dBm / 10). To convert milliwatts to dBm, calculate dBm = 10 x log10(mW). This calculator does both and classifies signal strength.",
+    "aboutHeading": "dBm to Milliwatts Calculator: dBm to mW and mW to dBm",
+    "overview": [
+      "Milliwatts are a convenient unit for low RF power levels, such as Wi-Fi and Bluetooth signals, and dBm expresses the same power on a logarithmic scale. This calculator converts between dBm and milliwatts, and accepts microwatts and nanowatts as input units.",
+      "Choose the solve target mode, enter the power level and unit, and set the system impedance. Results show power in dBm, mW and watts, plus picowatts, signal strength, RMS voltage, peak values, RMS current, dBµV and a power level classification.",
+      "The step-by-step calculations show the formula used, and the logarithmic RF power ruler and presets such as Bluetooth Class 3, Wi-Fi receiver limit and thermal noise floor give reference points."
+    ],
+    "howToHeading": "How to Convert dBm to Milliwatts",
+    "howTo": [
+      "Choose the solve target mode.",
+      "Enter the power level and select mW, µW, nW or dBm.",
+      "Set the system impedance if you need voltage or current.",
+      "Press Convert Power Level.",
+      "Read dBm, mW, watts, signal strength and the steps."
+    ],
+    "exampleHeading": "Worked Examples: -30 dBm and 5 mW",
+    "example": [
+      "-30 dBm to mW: mW = 10^(-30 / 10) = 10^-3 = 0.001 mW = 1 µW.",
+      "5 mW to dBm: dBm = 10 x log10(5) = 10 x 0.6990 = about 6.99 dBm.",
+      "10 mW to dBm: 10 x log10(10) = 10 dBm.",
+      "0 dBm = 1 mW."
+    ],
+    "featuresHeading": "dBm to Milliwatts Calculator Features",
+    "features": [
+      "dBm to mW and mW to dBm conversion.",
+      "Microwatt, nanowatt and picowatt values.",
+      "Signal strength and power level classification.",
+      "RMS voltage, current and step-by-step calculations."
+    ],
+    "tipsHeading": "Tips for dBm and Milliwatt Conversions",
+    "tips": [
+      "Negative dBm values correspond to powers below 1 mW.",
+      "Each 3 dB increase roughly doubles power.",
+      "Received signal strengths such as Wi-Fi RSSI are usually negative dBm values."
+    ],
+    "faqHeading": "dBm to Milliwatts Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do I convert dBm to milliwatts?",
+        "answer": "mW = 10^(dBm / 10). For example, -30 dBm = 0.001 mW."
+      },
+      {
+        "question": "How do I convert milliwatts to dBm?",
+        "answer": "dBm = 10 x log10(mW). For example, 5 mW is about 6.99 dBm."
+      },
+      {
+        "question": "How many milliwatts is 0 dBm?",
+        "answer": "1 mW."
+      },
+      {
+        "question": "What does a negative dBm value mean?",
+        "answer": "It means the power is less than 1 milliwatt. For example, -10 dBm = 0.1 mW."
+      }
+    ]
+  },
+  "/science/calculators/capacitance-calculator": {
+    "title": "Capacitance Calculator: Energy, Charge & RC Time Constant",
+    "description": "Calculate capacitance, stored energy or voltage from E = ½CV², with charge, RC time constant and cutoff frequency when resistance is given. Free online.",
+    "keywords": [
+      "capacitance calculator",
+      "capacitor calculator",
+      "capacitor energy calculator",
+      "capacitance formula calculator"
+    ],
+    "summary": "The energy stored in a capacitor is E = 1/2 x C x V^2. This capacitance calculator solves for capacitance, energy or voltage, and derives charge and RC parameters.",
+    "aboutHeading": "Capacitance Calculator: Stored Energy, Voltage and Charge",
+    "overview": [
+      "A capacitor stores energy in an electric field between its plates. The stored energy is E = 1/2 x C x V^2. Rearranged, capacitance C = 2E / V^2 and voltage V = sqrt(2E / C). Choose solve for C, solve for E or solve for V and enter the other two values.",
+      "If you enter a resistance, the calculator also derives RC parameters: the time constant τ = R x C and the cutoff frequency.",
+      "Results show capacitance, energy, voltage and charge (Q = C x V), capacitor analysis with capacitor type, typical use, energy density and capacitance range, and step-by-step calculations. Examples include small ceramic, film, electrolytic and supercapacitor values, and the charging visualiser animates charge and voltage."
+    ],
+    "howToHeading": "How to Use the Capacitance Calculator",
+    "howTo": [
+      "Choose whether to solve for capacitance, energy or voltage.",
+      "Enter the two known values with their units.",
+      "Optionally enter resistance to get RC parameters.",
+      "Press Calculate to get the capacitance result.",
+      "Read the results, charge and step-by-step calculations."
+    ],
+    "exampleHeading": "Worked Example: 100 µF Capacitor at 12 V",
+    "example": [
+      "Capacitance C = 100 µF = 0.0001 F, voltage V = 12 V.",
+      "Energy E = 1/2 x C x V^2 = 0.5 x 0.0001 x 144 = 0.0072 J = 7.2 mJ.",
+      "Charge Q = C x V = 0.0001 x 12 = 0.0012 C = 1.2 mC.",
+      "If resistance is 1,000 ohms, the time constant τ = R x C = 1,000 x 0.0001 = 0.1 s."
+    ],
+    "featuresHeading": "Capacitance Calculator Features",
+    "features": [
+      "Solve for capacitance, energy or voltage.",
+      "Charge calculation.",
+      "RC time constant and cutoff frequency.",
+      "Capacitor type analysis, examples and charging visualiser."
+    ],
+    "tipsHeading": "Tips for Capacitor Calculations",
+    "tips": [
+      "Convert microfarads to farads when calculating by hand: 1 µF = 10^-6 F.",
+      "Stored energy grows with the square of voltage.",
+      "Never exceed a capacitor's voltage rating."
+    ],
+    "faqHeading": "Capacitance Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the formula for energy stored in a capacitor?",
+        "answer": "E = 1/2 x C x V^2. For 100 µF at 12 V, E = 7.2 mJ."
+      },
+      {
+        "question": "How do I find capacitance from energy and voltage?",
+        "answer": "C = 2E / V^2."
+      },
+      {
+        "question": "What is the RC time constant?",
+        "answer": "The time constant τ = R x C is the time for a capacitor to charge to about 63.2% of the supply voltage through a resistor."
+      },
+      {
+        "question": "How is charge related to capacitance?",
+        "answer": "Q = C x V, so charge equals capacitance times voltage."
+      }
+    ]
+  },
+  "/science/calculators/electric-flux-calculator": {
+    "title": "Electric Flux Calculator: Φ = E·A·cos(θ) & Gauss's Law",
+    "description": "Calculate electric flux through a flat surface (Φ = E·A·cos θ) or closed surface using Gauss's law (Φ = Q/ε₀) with step-by-step physics work. Free online.",
+    "keywords": [
+      "electric flux calculator",
+      "flux calculator",
+      "calculate electric flux",
+      "gauss law calculator",
+      "gauss's law calculator",
+      "electric flux formula calculator",
+      "flux through a surface calculator"
+    ],
+    "summary": "Calculate electric flux through a flat surface with Φ = E × A × cos(θ) or through a closed Gaussian surface using Gauss's law (Φ = Q_enc / ε₀), with full step-by-step working—free online with no signup.",
+    "aboutHeading": "Electric Flux Formula and Gauss's Law Explained",
+    "overview": [
+      "For a uniform electric field, the flux through a flat surface is Φ = E x A x cos θ, where θ is the angle between the field and the normal to the surface. Flux is maximum when the field is perpendicular to the surface (θ = 0) and zero when the field is parallel to it (θ = 90).",
+      "Gauss's law states that the total flux through a closed surface equals the enclosed charge divided by the permittivity: Φ = Q / ε. Enter the charge and permittivity, with presets such as vacuum permittivity, to get this value.",
+      "Enter electric field, angle (0 to 180 degrees), surface area, charge and permittivity, or choose an example such as uniform field, Gauss sphere, perpendicular max flux or parallel zero flux. Results show electric flux, the difference between methods, flux classification, field strength, surface orientation and step-by-step calculations, with a visualiser of field lines through a tilted surface.",
+      "Switch between uniform electric field mode (E, area A, and angle θ) and Gauss's law mode (enclosed charge Q divided by vacuum permittivity ε₀ = 8.854 × 10⁻¹² F/m) to solve homework and lab problems cleanly. Explore related physics tools like our [Capacitance Calculator](/science/calculators/capacitance-calculator) and [Wave Speed Calculator](/science/calculators/wave-speed-calculator)."
+    ],
+    "howToHeading": "How to Calculate Electric Flux and Enclosed Charge",
+    "howTo": [
+      "Optionally choose an example.",
+      "Enter the electric field and its unit.",
+      "Enter the angle between the field and the surface normal, and the surface area.",
+      "Enter charge and permittivity for the Gauss's law result.",
+      "Press Calculate Electric Flux and read the results and steps."
+    ],
+    "exampleHeading": "Worked Example: 10 V/m Field, 15 m² Area, 5 Degrees",
+    "example": [
+      "E = 10 V/m, A = 15 m², θ = 5 degrees.",
+      "cos 5° = about 0.9962.",
+      "Φ = E x A x cos θ = 10 x 15 x 0.9962 = about 149.43 V·m.",
+      "Gauss's law example: for an enclosed charge of 4.36 nC in vacuum, Φ = Q / ε0 = 4.36 x 10^-9 / 8.854 x 10^-12 = about 492.4 V·m through a closed surface."
+    ],
+    "featuresHeading": "Electric Flux Calculator Features",
+    "features": [
+      "Flux from field, area and angle.",
+      "Gauss's law flux from enclosed charge and permittivity.",
+      "Angle range 0 to 180 degrees, including opposite direction.",
+      "Examples, classification and field line visualiser."
+    ],
+    "tipsHeading": "Tips for Electric Flux Problems",
+    "tips": [
+      "Check whether the angle is measured from the normal or from the surface; the formula uses the angle from the normal.",
+      "Flux can be negative when the angle is greater than 90 degrees.",
+      "Gauss's law applies to closed surfaces."
+    ],
+    "faqHeading": "Electric Flux Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the electric flux formula?",
+        "answer": "For a uniform field and flat surface, Φ = E x A x cos θ, where θ is the angle between the field and the surface normal."
+      },
+      {
+        "question": "What is Gauss's law?",
+        "answer": "Gauss's law says the electric flux through a closed surface equals the enclosed charge divided by permittivity, Φ = Q / ε."
+      },
+      {
+        "question": "When is electric flux zero?",
+        "answer": "When the field is parallel to the surface, θ = 90 degrees and cos θ = 0, so the flux is zero."
+      },
+      {
+        "question": "What are the units of electric flux?",
+        "answer": "Volt-metres (V·m), equivalent to N·m²/C."
+      },
+      {
+        "question": "How do I calculate electric flux using Gauss's law?",
+        "answer": "Divide the total enclosed charge Q_enc (in coulombs) by the permittivity of free space ε₀ (8.854 × 10⁻¹² C²/(N·m²)): Φ_E = Q_enc / ε₀. The result is in N·m²/C (or V·m)."
+      },
+      {
+        "question": "What angle θ is used in Φ = E·A·cos(θ)?",
+        "answer": "θ is the angle between the electric field vector E and the area normal vector (perpendicular to the surface), not the surface itself. When the field is perpendicular to the surface, θ = 0° and flux is maximized."
+      }
+    ],
+    "h1": "Electric Flux & Gauss's Law Calculator"
+  },
+  "/science/calculators/average-atomic-mass-calculator": {
+    "title": "Average Atomic Mass Calculator from Isotope Abundance",
+    "description": "Calculate average atomic mass from isotope masses and percent abundances for up to 8 isotopes, or solve for isotope abundances from a target average mass. Free.",
+    "keywords": [
+      "average atomic mass calculator",
+      "atomic mass calculator isotopes",
+      "calculate average atomic mass from percent abundance",
+      "relative atomic mass calculator"
+    ],
+    "summary": "Average atomic mass is the weighted average of isotope masses by their abundances. This calculator finds it from up to 8 isotopes, or finds the abundances of two isotopes from a target average mass.",
+    "aboutHeading": "Average Atomic Mass Calculator from Isotope Masses and Abundances",
+    "overview": [
+      "Elements occur as isotopes with different masses. The average atomic mass is the sum of each isotope's mass multiplied by its fractional abundance: average mass = sum of (mass x abundance / 100). This calculator takes a list of isotopes with mass in unified atomic mass units (u) and abundance in percent.",
+      "In average mass mode, enter at least two isotopes, up to eight. Normalize to 100% adjusts abundances so they add up to 100%. In abundance mode, enter the target average mass and the masses of two isotopes to find their fractional abundances.",
+      "Results show the average atomic mass, a full isotope breakdown table, each isotope's contribution and step-by-step calculations. The isotopic distribution chart shows peaks and the balance point. Presets include hydrogen, chlorine and silicon. If calculated abundances are outside 0 to 100%, the calculator warns that they are physically impossible."
+    ],
+    "howToHeading": "How to Calculate Average Atomic Mass",
+    "howTo": [
+      "Choose the solve target: average mass or abundance.",
+      "Enter each isotope's mass and abundance, or choose a preset.",
+      "Use Normalize to 100% if the abundances do not add up to 100%.",
+      "Press Calculate Atomic Mass Properties.",
+      "Read the average atomic mass, breakdown table and steps."
+    ],
+    "exampleHeading": "Worked Example: Chlorine Isotopes",
+    "example": [
+      "Chlorine has two main isotopes: Cl-35 with mass about 34.969 u and abundance about 75.78%, and Cl-37 with mass about 36.966 u and abundance about 24.22%.",
+      "Contribution of Cl-35 = 34.969 x 0.7578 = about 26.500.",
+      "Contribution of Cl-37 = 36.966 x 0.2422 = about 8.953.",
+      "Average atomic mass = 26.500 + 8.953 = about 35.45 u, matching chlorine's standard atomic weight."
+    ],
+    "featuresHeading": "Average Atomic Mass Calculator Features",
+    "features": [
+      "Weighted average for 2 to 8 isotopes.",
+      "Normalize abundances to 100%.",
+      "Solve for two-isotope abundances from a target average mass.",
+      "Breakdown table, contribution chart and steps."
+    ],
+    "tipsHeading": "Tips for Average Atomic Mass",
+    "tips": [
+      "Make sure abundances add up to 100%, or use Normalize to 100%.",
+      "Use fractional abundances or divide percentages by 100 when calculating by hand.",
+      "Isotope masses are slightly different from mass numbers."
+    ],
+    "faqHeading": "Average Atomic Mass Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do you calculate average atomic mass?",
+        "answer": "Multiply each isotope's mass by its fractional abundance and add the results. For chlorine, about 34.969 x 0.7578 + 36.966 x 0.2422 = 35.45 u."
+      },
+      {
+        "question": "Can I calculate isotope abundances from average atomic mass?",
+        "answer": "Yes, for two isotopes. Enter the target average mass and both isotope masses, and the calculator solves for the abundances."
+      },
+      {
+        "question": "How many isotopes can I enter?",
+        "answer": "Between 2 and 8 isotopes."
+      },
+      {
+        "question": "What unit is atomic mass measured in?",
+        "answer": "Unified atomic mass units (u), also called daltons."
+      }
+    ]
+  },
+  "/science/calculators/dilution-calculator": {
+    "title": "Dilution Calculator: C1V1 = C2V2 Stock Solution Solver",
+    "description": "Calculate stock dilution volume or concentration using C1V1 = C2V2 with automatic unit conversion and step-by-step work. Free online chemistry calculator.",
+    "keywords": [
+      "dilution calculator",
+      "stock dilution calculator",
+      "concentration dilution calculator",
+      "stock concentration calculator",
+      "c1v1 c2v2 calculator",
+      "serial dilution calculator",
+      "solution dilution calculator"
+    ],
+    "summary": "Solve stock solution dilution problems using C1V1 = C2V2 in seconds. Leave any one of the four variables blank—stock concentration, stock volume, final concentration, or final volume—and get exact steps and solvent volume to add. Free with no signup.",
+    "aboutHeading": "Using C1V1 = C2V2 for Stock Solution Dilutions",
+    "overview": [
+      "When a solution is diluted, the amount of solute stays the same, so the product of concentration and volume before dilution equals the product after dilution: C1 x V1 = C2 x V2. This calculator lets you choose which value to solve for: stock concentration (C1), stock volume (V1), final concentration (C2) or final volume (V2).",
+      "Enter the three known values. Units must be consistent: concentrations in the same units and volumes in the same units. Examples include making 100 mL of 0.5 M NaCl, diluting to 50 µM, finding stock molarity, serial dilution 1:100 and going from 1 M stock to 10 mM.",
+      "Results show the solved value, dilution factor, stock-to-final ratio, stock remaining, key parameters and step-by-step calculations, with a dilution visualiser.",
+      "Enter concentrations in M, mM, µM, mg/mL, or % and volumes in L, mL, or µL; the calculator normalizes units automatically and tells you both the stock volume to pipette and the diluent volume needed. For more chemistry math, try our [Average Atomic Mass Calculator](/science/calculators/average-atomic-mass-calculator) and [Molarity Calculator](/science/calculators/molarity-calculator)."
+    ],
+    "howToHeading": "How to Calculate a Stock Solution Dilution",
+    "howTo": [
+      "Choose which value to solve for.",
+      "Enter the other three values, keeping units consistent.",
+      "Or choose an example.",
+      "Press Calculate to solve for the unknown dilution value.",
+      "Read the result, dilution factor and step-by-step calculations."
+    ],
+    "exampleHeading": "Worked Example: Diluting 1 M Stock to 10 mM",
+    "example": [
+      "Stock concentration C1 = 1 M = 1,000 mM, final concentration C2 = 10 mM, final volume V2 = 100 mL. Find the stock volume V1.",
+      "V1 = C2 x V2 / C1 = 10 x 100 / 1,000 = 1 mL.",
+      "So take 1 mL of 1 M stock and add solvent to make 100 mL.",
+      "Dilution factor = C1 / C2 = 1,000 / 10 = 100, a 1:100 dilution."
+    ],
+    "featuresHeading": "Dilution Calculator Features",
+    "features": [
+      "Solve for C1, V1, C2 or V2.",
+      "Dilution factor and stock-to-final ratio.",
+      "Worked examples including serial dilutions.",
+      "Step-by-step calculations and visualiser."
+    ],
+    "tipsHeading": "Tips for Dilution Calculations",
+    "tips": [
+      "Use the same concentration units for C1 and C2, and the same volume units for V1 and V2.",
+      "The stock volume cannot be larger than the final volume.",
+      "Add solvent up to the final volume, rather than adding the final volume of solvent."
+    ],
+    "faqHeading": "Dilution Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the dilution equation?",
+        "answer": "C1 x V1 = C2 x V2, where C1 and V1 are the stock concentration and volume, and C2 and V2 are the final concentration and volume."
+      },
+      {
+        "question": "How do I find how much stock solution to use?",
+        "answer": "V1 = C2 x V2 / C1. For 100 mL of 10 mM solution from 1,000 mM stock, V1 = 1 mL."
+      },
+      {
+        "question": "What is a dilution factor?",
+        "answer": "It is the ratio of stock concentration to final concentration, or final volume to stock volume. A 1:100 dilution has a dilution factor of 100."
+      },
+      {
+        "question": "Can I use different units?",
+        "answer": "You can use any units as long as both concentrations share the same unit and both volumes share the same unit."
+      },
+      {
+        "question": "How do you calculate stock dilution with C1V1 = C2V2?",
+        "answer": "Solve for the stock volume V1 = (C2 × V2) / C1, then subtract V1 from the final volume V2 to find how much solvent (water or buffer) to add."
+      },
+      {
+        "question": "How do I find the dilution factor from concentrations?",
+        "answer": "Divide the initial stock concentration by the final desired concentration (DF = C1 / C2). For example, diluting 10 M stock to 2 M gives a 5× (1:5) dilution factor."
+      }
+    ],
+    "h1": "Stock Dilution Calculator (C1V1 = C2V2)"
+  },
+  "/science/calculators/ph-calculator": {
+    "title": "pH Calculator: pH, pOH & Hydrogen Ion Concentration",
+    "description": "Calculate pH or pOH from hydrogen or hydroxide ion concentration, and find [H+] or [OH-] from pH or pOH, with formulas and steps. Free online pH calculator.",
+    "keywords": [
+      "ph calculator",
+      "ph from hydrogen ion concentration calculator",
+      "poh calculator",
+      "ph to h+ calculator"
+    ],
+    "summary": "pH measures acidity: pH = -log10[H+]. This pH calculator converts between hydrogen ion concentration, hydroxide ion concentration, pH and pOH, and shows the steps.",
+    "aboutHeading": "pH Calculator: pH, pOH and Hydrogen Ion Concentration",
+    "overview": [
+      "pH is the negative logarithm of the hydrogen ion concentration: pH = -log10[H+]. pOH is the negative logarithm of the hydroxide ion concentration: pOH = -log10[OH-]. In water at 25 °C, pH + pOH = 14.",
+      "Choose a mode: [H+] to pH, pH to [H+], [OH-] to pOH, pOH to [OH-], or pH and pOH conversion. Enter the value and press Calculate. The results show pH, pOH, [H+] and [OH-], whether the solution is acidic, neutral or basic, and a step-by-step resolution.",
+      "A solution with pH below 7 is acidic, pH 7 is neutral and pH above 7 is basic."
+    ],
+    "howToHeading": "How to Calculate pH",
+    "howTo": [
+      "Choose the conversion mode.",
+      "Enter the known value, such as [H+] in mol/L or a pH value.",
+      "Press Calculate to get the pH, pOH or concentration.",
+      "Read pH, pOH, [H+] and [OH-], and whether the solution is acidic, neutral or basic.",
+      "Follow the step-by-step resolution."
+    ],
+    "exampleHeading": "Worked Examples: [H+] = 0.001 M and [H+] = 2.5 × 10⁻⁴ M",
+    "example": [
+      "[H+] = 0.001 M = 1 x 10^-3 M. pH = -log10(1 x 10^-3) = 3. pOH = 14 - 3 = 11. The solution is acidic.",
+      "[H+] = 2.5 x 10^-4 M. pH = -log10(2.5 x 10^-4) = about 3.60.",
+      "Reverse: pH 5 means [H+] = 10^-5 = 0.00001 M."
+    ],
+    "featuresHeading": "pH Calculator Features",
+    "features": [
+      "pH from [H+] and [H+] from pH.",
+      "pOH from [OH-] and [OH-] from pOH.",
+      "pH and pOH conversion.",
+      "Acidic, neutral or basic classification and steps."
+    ],
+    "tipsHeading": "Tips for pH Calculations",
+    "tips": [
+      "Enter concentrations in mol/L.",
+      "Each decrease of 1 pH unit means a tenfold increase in [H+].",
+      "The relation pH + pOH = 14 applies to aqueous solutions at 25 °C."
+    ],
+    "faqHeading": "pH Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the formula for pH?",
+        "answer": "pH = -log10[H+], where [H+] is the hydrogen ion concentration in mol/L."
+      },
+      {
+        "question": "What is the pH of a solution with [H+] = 0.001 M?",
+        "answer": "pH = 3, which is acidic."
+      },
+      {
+        "question": "How do I find [H+] from pH?",
+        "answer": "[H+] = 10^(-pH). For pH 5, [H+] = 10^-5 M."
+      },
+      {
+        "question": "What is the relationship between pH and pOH?",
+        "answer": "In water at 25 °C, pH + pOH = 14."
+      }
+    ]
+  }
 }

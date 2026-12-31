@@ -1,1101 +1,1127 @@
 {
- "/math/calculators/fraction-calculator": {
-  "title": "Fraction Calculator with Steps: Add, Subtract, Multiply, Divide",
-  "description": "Add, subtract, multiply and divide 2 to 4 fractions with step-by-step working, simplified results, decimals and mixed numbers. Free, no signup.",
-  "keywords": [
-   "fraction calculator",
-   "fraction calculator with steps",
-   "mixed number calculator",
-   "simplify fractions calculator",
-   "adding fractions calculator"
-  ],
-  "summary": "This fraction calculator adds, subtracts, multiplies and divides two, three or four fractions and shows the simplified fraction, the decimal form and the mixed number, with every step written out.",
-  "aboutHeading": "Fraction Calculator with Steps for Two to Four Fractions",
-  "overview": [
-   "Fractions are easy to get wrong because each operation follows a different rule. Adding and subtracting need a common denominator, multiplying works straight across, and dividing means flipping the second fraction. The calculator on this page applies the right rule for each operator you choose and then reduces the answer by dividing the numerator and denominator by their greatest common divisor.",
-   "You can work with two, three or four fractions in one calculation by switching the tab above the inputs. Each gap between fractions has its own operator, so an expression such as 1/2 + 1/4 - 1/8 is handled in one go, working from left to right. Inputs are whole numbers: numerators cannot be negative and denominators must be at least 1.",
-   "The result panel lists the answer in three forms: the simplified fraction, its decimal value and, when the numerator is larger than the denominator, the mixed number. The step-by-step resolution shows the intermediate fraction after each operation, and the pie and bar views shade the result so you can see its size at a glance."
-  ],
-  "howToHeading": "How to Use the Fraction Calculator with Steps",
-  "howTo": [
-   "Choose the 2, 3 or 4 fractions tab, depending on how many fractions your problem has.",
-   "Type the numerator and denominator of each fraction. Denominators must be 1 or greater.",
-   "Pick the operator (+, -, x or /) between each pair of fractions.",
-   "Press Calculate to see the simplified fraction, decimal and mixed number.",
-   "Open the step-by-step resolution to follow how the answer was reached, and switch between Pie View and Bar View to visualise it."
-  ],
-  "exampleHeading": "Worked Example: 1/2 + 1/4 - 1/8",
-  "example": [
-   "Select the 3 fractions tab and enter 1/2, 1/4 and 1/8, with + between the first pair and - between the second pair.",
-   "Step 1: 1/2 + 1/4. The least common denominator of 2 and 4 is 4, so 1/2 becomes 2/4. Then 2/4 + 1/4 = 3/4.",
-   "Step 2: 3/4 - 1/8. The least common denominator of 4 and 8 is 8, so 3/4 becomes 6/8. Then 6/8 - 1/8 = 5/8.",
-   "Result: 5/8, which is 0.625 in decimal form. Because 5 is smaller than 8, there is no whole-number part to show as a mixed number."
-  ],
-  "featuresHeading": "What the Fraction Calculator Shows",
-  "features": [
-   "Addition, subtraction, multiplication and division of fractions, with a separate operator between each pair.",
-   "Two, three or four fractions in a single calculation.",
-   "Answers reduced to lowest terms, plus decimal and mixed-number forms.",
-   "Step-by-step resolution and pie or bar visualisations of the result."
-  ],
-  "tipsHeading": "Tips for Working with Fractions",
-  "tips": [
-   "Check that every denominator is correct before calculating; a denominator of 0 is not allowed and is reset to 1.",
-   "Operations run from left to right, so if your problem relies on multiplication coming before addition, calculate the multiplication first and use its result in the next step.",
-   "Use the decimal form to compare your answer with a calculator result, and the mixed number form when the answer is greater than 1."
-  ],
-  "faqHeading": "Fraction Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do you add fractions with different denominators?",
-    "answer": "Rewrite both fractions with a common denominator, add the numerators and keep the denominator, then simplify. For example, 1/2 + 1/4 = 2/4 + 1/4 = 3/4. The calculator does this automatically and shows the steps."
-   },
-   {
-    "question": "How do you divide fractions?",
-    "answer": "Keep the first fraction, flip the second fraction (swap its numerator and denominator) and multiply. For example, 1/2 / 1/4 = 1/2 x 4/1 = 4/2 = 2."
-   },
-   {
-    "question": "Can this fraction calculator handle mixed numbers?",
-    "answer": "You enter fractions as a numerator over a denominator, so convert a mixed number to an improper fraction first (for 2 1/3, enter 7/3). If the result is an improper fraction, the calculator shows it as a mixed number as well."
-   },
-   {
-    "question": "How does the calculator simplify fractions?",
-    "answer": "It finds the greatest common divisor of the numerator and denominator and divides both by it, so 6/8 becomes 3/4."
-   },
-   {
-    "question": "Can I calculate with three or four fractions at once?",
-    "answer": "Yes. Use the 3 fractions or 4 fractions tab and choose an operator between each pair. The calculation is carried out from left to right."
-   }
-  ]
- },
- "/math/calculators/percentage-calculator": {
-  "title": "Percentage Calculator: Percent Of, Increase, Decrease & Change",
-  "description": "Work out X% of Y, what percent X is of Y, reverse percentages, and percentage increase or decrease, with the equation and steps shown. Free online.",
-  "keywords": [
-   "percentage calculator",
-   "what is x percent of y",
-   "percentage increase calculator",
-   "percentage decrease calculator",
-   "reverse percentage calculator"
-  ],
-  "summary": "A percentage calculator answers questions such as \"what is 15% of 80?\", \"30 is what percent of 120?\" and \"by what percent did a value rise or fall?\". This one has 14 calculation types and shows the equation used for each.",
-  "aboutHeading": "Percentage Calculator for Percent Of, Increase and Decrease",
-  "overview": [
-   "Most percentage problems fall into a few families: finding a percentage of a number, finding what percentage one number is of another, working backwards from a percentage to the original number, and measuring an increase or decrease. This percentage calculator puts all of those in one Calculation Type menu, with 14 options in total, including wordings such as \"Y out of X is what %?\" and \"What plus P% is Y?\".",
-   "After you choose a type, the input labels change to match it, for example Percentage (P%), Original Number (X) and Final Number (Y). When you press Calculate, the result area shows the final answer, the equation for that type and a step-by-step resolution that substitutes your numbers into the formula.",
-   "The live concepts visualiser draws the result as a grid, a gauge or a bar. For increase and decrease questions the bar marks the baseline, the change and the final value, which makes it easier to see whether a change is large or small relative to the starting number."
-  ],
-  "howToHeading": "How to Use the Percentage Calculator",
-  "howTo": [
-   "Open the Calculation Type menu and pick the wording that matches your question, such as \"What is P% of X?\" or \"X plus what % is Y?\".",
-   "Enter the known values in the fields that appear. The labels tell you which value is the percentage (P), the whole or original (X) and the part or final value (Y).",
-   "Press Calculate to see the percentage result.",
-   "Read the final answer, then check the equation and the step-by-step resolution to see how it was worked out.",
-   "Use Grid View, Gauge View or Bar View to visualise the percentage."
-  ],
-  "exampleHeading": "Worked Examples: Percent Of and Percentage Increase",
-  "example": [
-   "What is 15% of 80? Choose \"What is P% of X?\", enter P = 15 and X = 80. The equation is Y = (P / 100) x X, so Y = (15 / 100) x 80 = 0.15 x 80 = 12.",
-   "A price rises from 200 to 250. By what percent did it increase? Choose \"X plus what % is Y?\", enter the original number X = 200 and the final number Y = 250. The equation is P% = ((Y - X) / X) x 100, so P% = ((250 - 200) / 200) x 100 = (50 / 200) x 100 = 25%.",
-   "Reverse percentage: 60 is 75% of what? Choose \"Y is P% of what?\" with Y = 60 and P = 75. X = Y / (P / 100) = 60 / 0.75 = 80."
-  ],
-  "featuresHeading": "Percentage Problems This Calculator Solves",
-  "features": [
-   "Percent of a number, and what percent one number is of another.",
-   "Reverse percentages: finding the whole when the part and the percentage are known.",
-   "Percentage increase and decrease, including finding the original value before a change.",
-   "Equation, step-by-step resolution and grid, gauge and bar visualisations for every type."
-  ],
-  "tipsHeading": "Tips for Percentage Calculations",
-  "tips": [
-   "For percentage change, always divide by the original value, not the new value. Going from 200 to 250 is a 25% increase, but going back from 250 to 200 is a 20% decrease.",
-   "If a field cannot be zero for the chosen type (for example the total when dividing), the calculator shows an error instead of a result.",
-   "Pick the calculation type by reading the question wording; several types are mathematically the same but are phrased differently."
-  ],
-  "faqHeading": "Percentage Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do I calculate what is X percent of Y?",
-    "answer": "Divide the percentage by 100 and multiply by the number: X% of Y = (X / 100) x Y. For example, 15% of 80 = 0.15 x 80 = 12."
-   },
-   {
-    "question": "How do I calculate a percentage increase?",
-    "answer": "Subtract the original value from the new value, divide by the original value and multiply by 100. From 200 to 250: ((250 - 200) / 200) x 100 = 25%."
-   },
-   {
-    "question": "How do I find the original price before a discount?",
-    "answer": "Divide the sale price by (1 - discount / 100). If an item costs 80 after a 20% discount, the original price is 80 / 0.8 = 100. In the calculator, use \"What minus P% is Y?\"."
-   },
-   {
-    "question": "Does this calculator work out percentage difference?",
-    "answer": "It calculates percentage increase and decrease relative to the original value. Percentage difference, which divides by the average of two values, is not a separate option here."
-   },
-   {
-    "question": "Can I enter decimal percentages?",
-    "answer": "Yes, decimal values are accepted in the number fields, so you can calculate results such as 7.5% of a number."
-   }
-  ]
- },
- "/math/calculators/lcm-calculator": {
-  "title": "LCM Calculator with Steps: Prime Factors & Listing Method",
-  "description": "Find the least common multiple of two or more numbers, with prime factorization, listing multiples and ladder division steps shown. Free online.",
-  "keywords": [
-   "lcm calculator",
-   "lcm calculator with steps",
-   "lcm of 3 numbers calculator",
-   "lcm by prime factorization"
-  ],
-  "summary": "The least common multiple (LCM) is the smallest positive number that is a multiple of every number in a set. This LCM calculator finds it for two or more numbers and shows the working by prime factors, by listing multiples and by ladder division.",
-  "aboutHeading": "LCM Calculator with Steps: Prime Factors, Listing and Ladder Methods",
-  "overview": [
-   "The LCM calculator finds the least common multiple of a list of positive whole numbers. You can add numbers one at a time with Add Number, or paste a comma-separated list and press Import List. Quick presets fill in sample sets so you can see how the methods work.",
-   "The result shows the LCM value and the numbers compared. Under Resolution Steps you can switch between three methods: Prime Factors, which breaks each number into primes and multiplies the highest power of each prime; Listing Multiples, which lists multiples of each number until a common one appears; and Ladder Division, which divides the numbers by shared primes until all quotients are 1.",
-   "The Prime Factor Grid Visualizer lays out each number's full factorization and highlights the highest powers that are multiplied together to get the LCM, which is useful when you need to show your working for homework."
-  ],
-  "howToHeading": "How to Use the LCM Calculator with Steps",
-  "howTo": [
-   "Enter at least two positive whole numbers, using Add Number for extra fields or pasting a comma-separated list and pressing Import List.",
-   "Press Calculate LCM.",
-   "Read the LCM value in the result panel.",
-   "Switch between Prime Factors, Listing Multiples and Ladder Division to see the same answer reached in different ways.",
-   "Use the prime factor grid to check which prime powers were used."
-  ],
-  "exampleHeading": "Worked Example: LCM of 12, 18 and 30",
-  "example": [
-   "Enter 12, 18, 30 and press Calculate LCM.",
-   "Prime factors: 12 = 2^2 x 3, 18 = 2 x 3^2 and 30 = 2 x 3 x 5.",
-   "Take the highest power of each prime: 2^2, 3^2 and 5.",
-   "LCM = 4 x 9 x 5 = 180. You can check it: 180 / 12 = 15, 180 / 18 = 10 and 180 / 30 = 6, so 180 is a multiple of all three numbers, and no smaller positive number is."
-  ],
-  "featuresHeading": "LCM Calculator Features",
-  "features": [
-   "LCM of two, three or more numbers in one calculation.",
-   "Three solution methods: prime factorization, listing multiples and ladder division.",
-   "Prime factor grid showing full factorizations and the highest powers used.",
-   "Paste a comma-separated list or use quick presets."
-  ],
-  "tipsHeading": "Tips for Finding the LCM",
-  "tips": [
-   "The LCM is always at least as large as the biggest number in the set, so a smaller answer means something went wrong.",
-   "If the numbers share no common factors, the LCM is simply their product, for example LCM(4, 9) = 36.",
-   "Use the listing method for small numbers and prime factorization for larger ones, where listing becomes long."
-  ],
-  "faqHeading": "LCM Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the least common multiple?",
-    "answer": "The least common multiple of a set of numbers is the smallest positive number that each of them divides exactly. For example, the LCM of 4 and 6 is 12."
-   },
-   {
-    "question": "How do you find the LCM by prime factorization?",
-    "answer": "Write each number as a product of primes, take the highest power of every prime that appears, and multiply those powers together. For 12 = 2^2 x 3 and 18 = 2 x 3^2, the LCM is 2^2 x 3^2 = 36."
-   },
-   {
-    "question": "Can I find the LCM of 3 or more numbers?",
-    "answer": "Yes. Add as many numbers as you need with Add Number, or paste a comma-separated list. At least two numbers are required."
-   },
-   {
-    "question": "What is the difference between LCM and GCD?",
-    "answer": "The LCM is the smallest shared multiple, while the greatest common divisor (GCD) is the largest number that divides all of them. For two numbers a and b, LCM(a, b) x GCD(a, b) = a x b."
-   }
-  ]
- },
- "/math/calculators/binary-calculator": {
-  "title": "Binary Calculator: Convert, Add, Subtract & Multiply Binary",
-  "description": "Add, subtract, multiply and divide binary numbers, and convert between binary, decimal, hexadecimal and octal with steps. Free online binary calculator.",
-  "keywords": [
-   "binary calculator",
-   "binary to decimal converter",
-   "decimal to binary calculator",
-   "binary addition calculator"
-  ],
-  "summary": "This binary calculator has two modes: Binary Arithmetic, which adds, subtracts, multiplies and divides two binary numbers, and Base Converter, which converts a value between binary, decimal, hexadecimal and octal.",
-  "aboutHeading": "Binary Calculator and Base Converter for Binary, Decimal, Hex and Octal",
-  "overview": [
-   "Binary arithmetic follows the same rules as decimal arithmetic, except that each digit is only 0 or 1 and a carry happens at 2 instead of 10. In Binary Arithmetic mode you enter two binary operands, choose an operation and get the result together with a step-by-step resolution. For addition, the steps include the carry row, so you can see where each carry was produced.",
-   "Base Converter mode takes a value in any of four bases, Decimal (Base 10), Binary (Base 2), Hexadecimal (Base 16) or Octal (Base 8), and shows the same value in all four. Each input is checked against its base, so letters or digits that do not belong to the chosen base are rejected with a message.",
-   "The interactive 8-bit register visualizer lets you click individual bits to toggle them and see the decimal value change, which is a quick way to learn how place values 128, 64, 32, 16, 8, 4, 2 and 1 add up."
-  ],
-  "howToHeading": "How to Use the Binary Calculator",
-  "howTo": [
-   "Choose Binary Arithmetic to calculate with two binary numbers, or Base Converter to change a number between bases.",
-   "For arithmetic, type Operand 1 and Operand 2 using only 0 and 1, then choose add, subtract, multiply or divide.",
-   "For conversion, type the Input Value and select its Input Base.",
-   "Press Calculate and read the result, the hexadecimal value and the step-by-step resolution.",
-   "Click bits in the 8-bit register visualizer to explore how binary place values work."
-  ],
-  "exampleHeading": "Worked Examples: Binary Addition and Binary to Decimal",
-  "example": [
-   "Add 1011 and 1101. Starting from the right: 1 + 1 = 10, write 0 carry 1. Next column: 1 + 0 + carry 1 = 10, write 0 carry 1. Next: 0 + 1 + carry 1 = 10, write 0 carry 1. Last: 1 + 1 + carry 1 = 11, write 1 carry 1. The carry becomes a new leading bit, so 1011 + 1101 = 11000.",
-   "Check in decimal: 1011 = 8 + 2 + 1 = 11, 1101 = 8 + 4 + 1 = 13, and 11 + 13 = 24. 11000 = 16 + 8 = 24.",
-   "Convert 11000 to hexadecimal: group bits in fours from the right, 0001 1000, which gives 1 and 8, so 18 in hex."
-  ],
-  "featuresHeading": "Binary Calculator Features",
-  "features": [
-   "Binary addition, subtraction, multiplication and division with step-by-step resolution.",
-   "Carry row shown for binary addition.",
-   "Conversion between binary, decimal, hexadecimal and octal in both directions.",
-   "Interactive 8-bit register where you toggle bits by clicking."
-  ],
-  "tipsHeading": "Tips for Binary Calculations",
-  "tips": [
-   "Only 0 and 1 are valid in binary operands; a 2 or a letter will trigger an error.",
-   "Binary division by zero is not allowed.",
-   "Base Converter works with integers, so it is not meant for fractional binary values."
-  ],
-  "faqHeading": "Binary Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do I convert binary to decimal?",
-    "answer": "Multiply each bit by its place value, starting with 1 on the right and doubling for each place to the left, then add the results. For example, 1011 = 8 + 0 + 2 + 1 = 11. You can also use Base Converter with Binary as the input base."
-   },
-   {
-    "question": "How do I convert decimal to binary?",
-    "answer": "Divide the number by 2 repeatedly and write down the remainders, then read the remainders from bottom to top. For 13: 13 = 6 remainder 1, 6 = 3 remainder 0, 3 = 1 remainder 1, 1 = 0 remainder 1, so 13 = 1101."
-   },
-   {
-    "question": "How does binary addition work?",
-    "answer": "Add column by column from the right. 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 0 with a carry of 1, and 1 + 1 + 1 = 1 with a carry of 1."
-   },
-   {
-    "question": "Can this calculator convert hexadecimal and octal?",
-    "answer": "Yes. In Base Converter mode you can enter a decimal, binary, hexadecimal or octal integer and see it in all four bases."
-   }
-  ]
- },
- "/math/calculators/comparing-fractions-calculator": {
-  "title": "Compare Fractions Calculator: Which Fraction Is Bigger?",
-  "description": "Compare several fractions, including ones with unlike denominators, and see which is bigger, with a sorted order and step-by-step working. Free online.",
-  "keywords": [
-   "compare fractions calculator",
-   "comparing fractions with unlike denominators",
-   "which fraction is bigger calculator",
-   "order fractions calculator"
-  ],
-  "summary": "To compare fractions with unlike denominators, rewrite them with a common denominator or compare their decimal values. This compare fractions calculator does it for you and shows the fractions ranked from smallest to largest.",
-  "aboutHeading": "Compare Fractions Calculator: Which Fraction Is Bigger?",
-  "overview": [
-   "When fractions have the same denominator, the one with the larger numerator is bigger. With unlike denominators you first need to put them on equal terms. This compare fractions calculator takes a list of fractions, works out their order and displays the comparison result, the sorted expression and the ranked order from smallest to largest.",
-   "The step-by-step resolution lists each fraction with its decimal value, finds the least common denominator of all the denominators, rewrites every fraction with that denominator and then compares the new numerators.",
-   "The live concepts visualiser draws each fraction as a pie or a bar, which makes it easy to see why, for example, 2/3 is larger than 3/5 even though 3/5 has the larger numerator and denominator."
-  ],
-  "howToHeading": "How to Compare Fractions with This Calculator",
-  "howTo": [
-   "Choose the 2, 3 or 4 fractions tab, then enter the numerator and denominator of each fraction.",
-   "Press Compare.",
-   "Read the comparison result and the sorted expression.",
-   "Check the ranked order, which lists the fractions from smallest to largest.",
-   "Open the step-by-step resolution and use Pie View or Bar View to visualise the sizes."
-  ],
-  "exampleHeading": "Worked Example: Which Is Bigger, 2/3 or 3/5?",
-  "example": [
-   "Enter 2/3 and 3/5 and press Compare.",
-   "The least common denominator of 3 and 5 is 15. 2/3 = 10/15 and 3/5 = 9/15.",
-   "Because 10/15 is greater than 9/15, 2/3 is bigger than 3/5.",
-   "Cross-multiplication gives the same answer: 2 x 5 = 10 and 3 x 3 = 9, and 10 > 9, so 2/3 > 3/5. As decimals, 2/3 is about 0.667 and 3/5 is 0.6."
-  ],
-  "featuresHeading": "Compare Fractions Calculator Features",
-  "features": [
-   "Compare fractions with like or unlike denominators.",
-   "Sorted expression and ranked order from smallest to largest.",
-   "Step-by-step resolution of the comparison.",
-   "Pie and bar visualisations of each fraction."
-  ],
-  "tipsHeading": "Tips for Comparing Fractions",
-  "tips": [
-   "Do not compare numerators alone when denominators differ; 3/5 is not bigger than 2/3 just because 3 is bigger than 2.",
-   "For two fractions, cross-multiplication is usually the quickest manual check.",
-   "Fractions that are equal in value, such as 1/2 and 2/4, rank the same."
-  ],
-  "faqHeading": "Compare Fractions Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do you compare fractions with unlike denominators?",
-    "answer": "Rewrite the fractions with a common denominator and compare the numerators, or cross-multiply and compare the products. For 2/3 and 3/5: 2 x 5 = 10 and 3 x 3 = 9, so 2/3 is larger."
-   },
-   {
-    "question": "Can I order more than two fractions?",
-    "answer": "Yes. Enter all the fractions you want to compare, and the calculator shows them ranked from smallest to largest."
-   },
-   {
-    "question": "Which is bigger, 3/4 or 5/6?",
-    "answer": "5/6. With a common denominator of 12, 3/4 = 9/12 and 5/6 = 10/12, so 5/6 is larger."
-   },
-   {
-    "question": "Can I compare fractions by converting them to decimals?",
-    "answer": "Yes. Divide each numerator by its denominator and compare the decimals. For example, 3/4 = 0.75 and 5/6 is about 0.833."
-   }
-  ]
- },
- "/math/calculators/decimal-to-fraction-calculator": {
-  "title": "Decimal to Fraction Calculator with Steps",
-  "description": "Convert any decimal, including repeating decimals, to a simplified fraction or mixed number with step-by-step working. Free online.",
-  "keywords": [
-   "decimal to fraction calculator",
-   "convert decimal to fraction with steps",
-   "repeating decimal to fraction calculator",
-   "0.75 as a fraction"
-  ],
-  "summary": "To convert a decimal to a fraction, write the decimal digits over a power of 10 and simplify. This decimal to fraction calculator does that for terminating decimals and uses an algebraic method for repeating decimals, showing each step.",
-  "aboutHeading": "Decimal to Fraction Calculator with Steps, Including Repeating Decimals",
-  "overview": [
-   "A terminating decimal such as 0.75 can be written as a fraction by placing the digits after the decimal point over 10, 100, 1000 and so on, depending on how many decimal places there are, and then reducing the fraction. The decimal to fraction calculator counts the decimal places, builds that fraction, divides the numerator and denominator by their greatest common divisor and, when the value is greater than 1, also shows the mixed number.",
-   "Repeating decimals need a different approach. Turn on Repeating Decimal (Recurring)? and enter the non-repeating part, meaning the digits before the repeat begins, and the repeating period. For 0.1666..., the non-repeating part is 0.1 and the repeating period is 6. The calculator then applies the algebraic method, where the number is multiplied by powers of 10 and one equation is subtracted from another to remove the repeating tail.",
-   "Alongside the fraction form, the conversion details show the decimal form and the percentage form. The visualiser places the value on a number line or shades a pie to show the fractional part."
-  ],
-  "howToHeading": "How to Convert a Decimal to a Fraction",
-  "howTo": [
-   "For a terminating decimal, type the value in Decimal Value, for example 0.375 or 2.6.",
-   "For a repeating decimal, switch on Repeating Decimal (Recurring)?, then enter the Non-Repeating Part and the Repeating Period.",
-   "Press Convert to Fraction to see the decimal as a fraction.",
-   "Read the fraction form and, if shown, the mixed number, plus the decimal and percentage forms.",
-   "Follow the algebraic step-by-step working and switch between the Number Line and Pie Shading views."
-  ],
-  "exampleHeading": "Worked Examples: 0.75 and the Repeating Decimal 0.1666...",
-  "example": [
-   "0.75 as a fraction: 0.75 has two decimal places, so write 75/100. The greatest common divisor of 75 and 100 is 25. Dividing both by 25 gives 3/4.",
-   "2.6 as a mixed number: 2.6 = 26/10 = 13/5 = 2 3/5.",
-   "0.1666... as a fraction: let x = 0.1666... Then 10x = 1.666... and 100x = 16.666... Subtracting, 100x - 10x = 16.666... - 1.666..., so 90x = 15 and x = 15/90 = 1/6."
-  ],
-  "featuresHeading": "Decimal to Fraction Calculator Features",
-  "features": [
-   "Terminating decimals converted to fractions in lowest terms.",
-   "Repeating decimals converted with the algebraic method.",
-   "Mixed numbers shown for values greater than 1.",
-   "Decimal, fraction and percentage forms, with number line and pie visualisations."
-  ],
-  "tipsHeading": "Tips for Converting Decimals to Fractions",
-  "tips": [
-   "Enter repeating decimals with the recurring option turned on; typing 0.1667 as a terminating decimal gives a fraction close to, but not equal to, 1/6.",
-   "Trailing zeros do not change the value, so 0.50 and 0.5 give the same fraction.",
-   "Negative decimals are supported and keep their sign in the fraction."
-  ],
-  "faqHeading": "Decimal to Fraction Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is 0.75 as a fraction?",
-    "answer": "0.75 = 75/100, which simplifies to 3/4."
-   },
-   {
-    "question": "How do you convert a repeating decimal to a fraction?",
-    "answer": "Set x equal to the decimal, multiply by powers of 10 so the repeating parts line up, subtract to remove the repeating tail, then solve for x and simplify. For example, 0.333... = 1/3 and 0.1666... = 1/6."
-   },
-   {
-    "question": "Can the result be a mixed number?",
-    "answer": "Yes. If the decimal is greater than 1 and the simplified fraction is improper, the calculator also shows the mixed number, such as 2.6 = 2 3/5."
-   },
-   {
-    "question": "What is 0.125 as a fraction?",
-    "answer": "0.125 = 125/1000, which simplifies to 1/8."
-   }
-  ]
- },
- "/math/calculators/lcd-calculator": {
-  "title": "LCD Calculator: Least Common Denominator with Steps",
-  "description": "Find the least common denominator of two to four fractions, with steps, and see the equivalent fractions rewritten with that denominator. Free online.",
-  "keywords": [
-   "lcd calculator",
-   "least common denominator calculator",
-   "lcd of fractions calculator",
-   "lcd with steps"
-  ],
-  "summary": "The least common denominator (LCD) of a set of fractions is the least common multiple of their denominators. This LCD calculator finds it for two to four fractions and rewrites each fraction with that denominator.",
-  "aboutHeading": "LCD Calculator: Least Common Denominator of Fractions with Steps",
-  "overview": [
-   "Adding, subtracting or comparing fractions is much easier once they share a denominator. The least common denominator is the smallest number that all the denominators divide into, which is the least common multiple of those denominators. This LCD calculator finds that value and then shows the equivalent fractions, each rewritten so its denominator equals the LCD.",
-   "Use Add Fraction to include more fractions, up to four in total. The step-by-step LCD resolution explains how the LCD was found and how each numerator was scaled by the same factor as its denominator.",
-   "The equivalent subdivision visualiser draws the original fractions and the equivalent fractions as pies or bars. Each equivalent shape is divided into the same number of equal parts, while the shaded portion of each shape stays the same, which shows why the rewritten fractions have equal value."
-  ],
-  "howToHeading": "How to Find the Least Common Denominator",
-  "howTo": [
-   "Enter the numerator and denominator of the first two fractions.",
-   "Press Add Fraction to add a third or fourth fraction if needed.",
-   "Press Calculate LCD.",
-   "Read the lowest common denominator and the list of equivalent fractions.",
-   "Open the step-by-step LCD resolution and compare the original and equivalent shapes in Pie View or Bar View."
-  ],
-  "exampleHeading": "Worked Example: LCD of 1/4, 1/6 and 1/8",
-  "example": [
-   "Enter 1/4 and 1/6, press Add Fraction and enter 1/8, then press Calculate LCD.",
-   "Multiples of 4: 4, 8, 12, 16, 20, 24. Multiples of 6: 6, 12, 18, 24. Multiples of 8: 8, 16, 24.",
-   "The smallest number in all three lists is 24, so the LCD is 24.",
-   "Equivalent fractions: 1/4 = 6/24, 1/6 = 4/24 and 1/8 = 3/24. Now the fractions can be added: 6/24 + 4/24 + 3/24 = 13/24."
-  ],
-  "featuresHeading": "LCD Calculator Features",
-  "features": [
-   "Least common denominator for two to four fractions.",
-   "Equivalent fractions rewritten with the LCD as denominator.",
-   "Step-by-step LCD resolution.",
-   "Pie and bar visualisations comparing original and equivalent fractions."
-  ],
-  "tipsHeading": "Tips for Using the LCD",
-  "tips": [
-   "The LCD is never smaller than the largest denominator.",
-   "If one denominator is a multiple of all the others, it is the LCD, for example the LCD of 1/3 and 1/6 is 6.",
-   "Once fractions share the LCD, add or subtract only the numerators and keep the denominator."
-  ],
-  "faqHeading": "LCD Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the least common denominator?",
-    "answer": "It is the smallest positive number that is a multiple of every denominator in a set of fractions. For 1/4 and 1/6, the LCD is 12."
-   },
-   {
-    "question": "How is the LCD related to the LCM?",
-    "answer": "The LCD of a set of fractions is the least common multiple (LCM) of their denominators."
-   },
-   {
-    "question": "What is the LCD of 1/3, 1/4 and 1/5?",
-    "answer": "60, because 60 is the smallest number divisible by 3, 4 and 5. The equivalent fractions are 20/60, 15/60 and 12/60."
-   },
-   {
-    "question": "How many fractions can I enter?",
-    "answer": "You can enter between two and four fractions."
-   }
-  ]
- },
- "/math/calculators/fraction-to-percent-calculator": {
-  "title": "Fraction to Percent Calculator with Steps",
-  "description": "Convert any fraction or mixed number to a percentage with the formula and steps shown, plus decimal form and pie, bar and dial visuals. Free online.",
-  "keywords": [
-   "fraction to percent calculator",
-   "convert fraction to percentage with steps",
-   "3/8 as a percentage",
-   "fraction to percent formula"
-  ],
-  "summary": "To convert a fraction to a percent, divide the numerator by the denominator and multiply by 100. This fraction to percent calculator does that for simple fractions, mixed numbers and whole numbers, and shows each step.",
-  "aboutHeading": "Fraction to Percent Calculator with Steps for Fractions and Mixed Numbers",
-  "overview": [
-   "The fraction to percent formula is (numerator / denominator) x 100. This calculator applies it to three input types: a simple fraction, a mixed number and a whole number. For a mixed number, the whole number and the fraction portion are combined into an improper fraction before dividing.",
-   "The conversion results show the input value, the percentage form and the decimal form. The step-by-step mathematical resolution writes out the division and the multiplication by 100, so you can copy the method for homework.",
-   "Visual aids include a percent dial, plus pie and bar views that shade the fraction, which helps connect the fraction, its decimal value and its percentage."
-  ],
-  "howToHeading": "How to Convert a Fraction to a Percentage",
-  "howTo": [
-   "Choose Simple Fraction, Mixed Number or Whole.",
-   "Enter the numerator and denominator, and the whole number if you chose Mixed Number.",
-   "Press Convert to Percent.",
-   "Read the percentage form and the decimal form.",
-   "Use the step-by-step resolution and the percent dial, pie or bar views to check the result."
-  ],
-  "exampleHeading": "Worked Examples: 3/8 and 2 1/4 as Percentages",
-  "example": [
-   "3/8 as a percentage: divide 3 by 8 to get 0.375, then multiply by 100. 0.375 x 100 = 37.5%.",
-   "2 1/4 as a percentage: convert to an improper fraction, 2 1/4 = 9/4. Then 9 / 4 = 2.25, and 2.25 x 100 = 225%.",
-   "5/6 as a percentage: 5 / 6 = 0.8333..., so the percentage is about 83.33%."
-  ],
-  "featuresHeading": "Fraction to Percent Calculator Features",
-  "features": [
-   "Simple fractions, mixed numbers and whole numbers converted to percentages.",
-   "Percentage and decimal forms shown together.",
-   "Step-by-step mathematical resolution.",
-   "Percent dial, pie view and bar view."
-  ],
-  "tipsHeading": "Tips for Fraction to Percent Conversions",
-  "tips": [
-   "A fraction greater than 1 gives a percentage greater than 100%, such as 5/4 = 125%.",
-   "If the division does not end, round the percentage to a sensible number of decimal places.",
-   "The denominator cannot be zero."
-  ],
-  "faqHeading": "Fraction to Percent Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the fraction to percent formula?",
-    "answer": "Percentage = (numerator / denominator) x 100. For 3/8, 3 / 8 = 0.375 and 0.375 x 100 = 37.5%."
-   },
-   {
-    "question": "What is 3/8 as a percentage?",
-    "answer": "3/8 = 37.5%."
-   },
-   {
-    "question": "How do I convert a mixed number to a percentage?",
-    "answer": "Turn it into an improper fraction first. For 1 1/2, that is 3/2, and 3 / 2 x 100 = 150%."
-   },
-   {
-    "question": "What is 1/3 as a percentage?",
-    "answer": "1/3 is about 33.33%, because 1 / 3 = 0.3333..."
-   }
-  ]
- },
- "/math/calculators/improper-fraction-to-mixed-calculator": {
-  "title": "Improper Fraction to Mixed Number Calculator with Steps",
-  "description": "Turn an improper fraction into a mixed number with step-by-step division, a whole, numerator and denominator breakdown, and pie and bar visuals. Free.",
-  "keywords": [
-   "improper fraction to mixed number calculator",
-   "convert improper fraction to mixed number with steps",
-   "7/3 as a mixed number",
-   "mixed number converter"
-  ],
-  "summary": "To convert an improper fraction to a mixed number, divide the numerator by the denominator; the quotient is the whole number and the remainder is the new numerator. This calculator does that and shows the steps.",
-  "aboutHeading": "Improper Fraction to Mixed Number Calculator with Steps",
-  "overview": [
-   "An improper fraction has a numerator that is greater than or equal to its denominator, such as 7/3. A mixed number writes the same value as a whole number plus a proper fraction, such as 2 1/3. This calculator takes the numerator and denominator of an improper fraction and returns the mixed number form, written as a b/c, together with a \"Read as\" line in the form \"2 and 1/3\".",
-   "The step-by-step mathematical resolution shows the division: how many times the denominator fits into the numerator, and what is left over. If the numerator divides evenly, the result is a whole number.",
-   "The live mixed number visualiser shows the improper fraction shape and the mixed representation as pies or bars, so you can see that, for example, 7/3 fills two whole circles and one third of a third circle."
-  ],
-  "howToHeading": "How to Convert an Improper Fraction to a Mixed Number",
-  "howTo": [
-   "Enter the numerator and denominator of the improper fraction as positive whole numbers.",
-   "Press Convert to Mixed Number.",
-   "Read the mixed number form and the \"Read as\" line.",
-   "Follow the step-by-step resolution to see the division and remainder.",
-   "Use Pie View or Bar View to visualise the mixed number."
-  ],
-  "exampleHeading": "Worked Example: 7/3 as a Mixed Number",
-  "example": [
-   "Enter numerator 7 and denominator 3, then press Convert to Mixed Number.",
-   "Divide 7 by 3: 3 goes into 7 twice, because 2 x 3 = 6.",
-   "The remainder is 7 - 6 = 1, which becomes the numerator of the fraction part.",
-   "So 7/3 = 2 1/3, read as \"2 and 1/3\"."
-  ],
-  "featuresHeading": "Improper to Mixed Number Calculator Features",
-  "features": [
-   "Converts improper fractions to mixed numbers or whole numbers.",
-   "Shows the result in a b/c form with a plain-English reading.",
-   "Step-by-step division with quotient and remainder.",
-   "Pie and bar visualisations of the improper fraction and mixed representation."
-  ],
-  "tipsHeading": "Tips for Mixed Numbers",
-  "tips": [
-   "If the remainder is 0, the improper fraction equals a whole number, such as 8/4 = 2.",
-   "If the numerator is smaller than the denominator, the fraction is already proper and has no whole-number part.",
-   "Only positive whole numbers are accepted as inputs."
-  ],
-  "faqHeading": "Improper Fraction to Mixed Number FAQs",
-  "faqs": [
-   {
-    "question": "What is 7/3 as a mixed number?",
-    "answer": "7/3 = 2 1/3, because 7 divided by 3 is 2 with a remainder of 1."
-   },
-   {
-    "question": "How do you convert an improper fraction to a mixed number?",
-    "answer": "Divide the numerator by the denominator. The whole-number quotient becomes the whole part, the remainder becomes the new numerator, and the denominator stays the same."
-   },
-   {
-    "question": "What is 11/4 as a mixed number?",
-    "answer": "11/4 = 2 3/4, because 4 goes into 11 twice (8) with a remainder of 3."
-   },
-   {
-    "question": "How do you turn a mixed number back into an improper fraction?",
-    "answer": "Multiply the whole number by the denominator, add the numerator, and keep the denominator. For 2 1/3: 2 x 3 + 1 = 7, so 7/3."
-   }
-  ]
- },
- "/math/calculators/percent-to-fraction-calculator": {
-  "title": "Percent to Fraction Calculator with Steps",
-  "description": "Convert any percentage, including decimals, to a fraction in simplest form with step-by-step working and proportion visuals. Free online.",
-  "keywords": [
-   "percent to fraction calculator",
-   "convert percent to fraction with steps",
-   "12.5 percent as a fraction",
-   "percentage to fraction in simplest form"
-  ],
-  "summary": "To convert a percent to a fraction, write the percentage over 100 and simplify. This percent to fraction calculator does that for whole and decimal percentages and shows the simplified fraction with each step.",
-  "aboutHeading": "Percent to Fraction Calculator with Steps and Simplest Form",
-  "overview": [
-   "Percent means \"per hundred\", so any percentage can be written as a fraction with denominator 100. The percent to fraction calculator takes the percentage you enter, writes it over 100, clears any decimal places by multiplying the top and bottom by 10 for each decimal place, and then reduces the fraction by dividing by the greatest common divisor.",
-   "You can type the percentage or use the tactile number pad. Decimal percentages such as 12.5 are accepted, and so are negative percentages.",
-   "The conversion results show the input percentage, its decimal equivalent and the simplified fraction, and note whether the greatest common divisor is 1, meaning the fraction was already in simplest form. The live proportion visualisers show the proportion as a pie or bar, and a percentage dial shows the input."
-  ],
-  "howToHeading": "How to Convert a Percent to a Fraction",
-  "howTo": [
-   "Type the percentage in the Percent field, or use the number pad.",
-   "Press Convert to Fraction.",
-   "Read the simplified fraction and the decimal equivalent.",
-   "Follow the step-by-step mathematical resolution to see how the fraction was reduced.",
-   "Use Pie View or Bar View to see the proportion."
-  ],
-  "exampleHeading": "Worked Examples: 12.5% and 45% as Fractions",
-  "example": [
-   "12.5% as a fraction: write 12.5/100. Multiply top and bottom by 10 to remove the decimal: 125/1000. The greatest common divisor of 125 and 1000 is 125, so 125/1000 = 1/8.",
-   "45% as a fraction: 45/100. The greatest common divisor of 45 and 100 is 5, so 45/100 = 9/20.",
-   "60% as a fraction: 60/100 = 3/5."
-  ],
-  "featuresHeading": "Percent to Fraction Calculator Features",
-  "features": [
-   "Whole-number and decimal percentages converted to fractions.",
-   "Fractions reduced to simplest form using the greatest common divisor.",
-   "Decimal equivalent shown next to the fraction.",
-   "Step-by-step resolution, percentage dial and pie or bar visualisers."
-  ],
-  "tipsHeading": "Tips for Percent to Fraction Conversions",
-  "tips": [
-   "Always simplify at the end; 50/100 is correct but 1/2 is the simplest form.",
-   "Percentages over 100 give improper fractions, such as 150% = 3/2.",
-   "For a repeating decimal percentage, rounding the input will give a close but not exact fraction."
-  ],
-  "faqHeading": "Percent to Fraction Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is 12.5 percent as a fraction?",
-    "answer": "12.5% = 12.5/100 = 125/1000 = 1/8."
-   },
-   {
-    "question": "How do you convert a percentage to a fraction in simplest form?",
-    "answer": "Write the percentage over 100, remove any decimal point by multiplying numerator and denominator by a power of 10, then divide both by their greatest common divisor."
-   },
-   {
-    "question": "What is 33% as a fraction?",
-    "answer": "33% = 33/100, which is already in simplest form because 33 and 100 share no common factor."
-   },
-   {
-    "question": "Can I convert a percentage greater than 100 to a fraction?",
-    "answer": "Yes. For example, 125% = 125/100 = 5/4."
-   }
-  ]
- },
- "/math/calculators/sse-calculator": {
-  "title": "Sum of Squared Errors (SSE) Calculator with Steps",
-  "description": "Calculate the sum of squared errors (residual sum of squares) from actual and predicted values, with a table of each error and MSE and RMSE. Free.",
-  "keywords": [
-   "sum of squared errors calculator",
-   "sse calculator statistics",
-   "residual sum of squares calculator",
-   "how to calculate sse by hand"
-  ],
-  "summary": "The sum of squared errors (SSE), also called the residual sum of squares, adds up the squared differences between observed values and predicted values. This SSE calculator computes it from two lists of numbers and shows each residual in a table.",
-  "aboutHeading": "Sum of Squared Errors (SSE) Calculator with Residual Table",
-  "overview": [
-   "SSE measures how far a model's predictions are from the observed data: SSE = sum of (y - y-hat)^2. Squaring the residuals makes every error positive and gives more weight to large misses. This calculator takes the actual data points (y) and the predicted values (y-hat), which you can paste separated by commas, spaces or new lines, as long as both lists have the same length.",
-   "The results show the observation count, the sum of squared errors, the mean squared error (MSE = SSE / n) and the root mean squared error (RMSE, the square root of MSE). The tabular breakdown lists each point with its error (y - y-hat) and squared error (y - y-hat)^2, ending with the sum of squares, so you can check the calculation by hand.",
-   "The live residual error scatter plot draws the actual and predicted values and the residual for each point, which helps you see which observations contribute most to the total error."
-  ],
-  "howToHeading": "How to Calculate the Sum of Squared Errors",
-  "howTo": [
-   "Paste or type the actual data points (y), separated by commas, spaces or line breaks.",
-   "Paste or type the predicted values (y-hat) in the same order and with the same number of values.",
-   "Press Calculate SSE.",
-   "Read the SSE, MSE, RMSE and observation count.",
-   "Use the tabular breakdown to see each error and squared error, and the scatter plot to see the residuals."
-  ],
-  "exampleHeading": "Worked Example: SSE by Hand",
-  "example": [
-   "Actual values: 2, 4, 6, 8. Predicted values: 1.5, 3.5, 5.5, 7.5.",
-   "Errors (y - y-hat): 0.5, 0.5, 0.5, 0.5.",
-   "Squared errors: 0.25, 0.25, 0.25, 0.25.",
-   "SSE = 0.25 + 0.25 + 0.25 + 0.25 = 1. With 4 observations, MSE = 1 / 4 = 0.25 and RMSE = 0.5."
-  ],
-  "featuresHeading": "SSE Calculator Features",
-  "features": [
-   "Sum of squared errors for lists of any matching length.",
-   "Mean squared error and root mean squared error.",
-   "Table of each point, error and squared error.",
-   "Residual scatter plot of actual versus predicted values."
-  ],
-  "tipsHeading": "Tips for Calculating SSE",
-  "tips": [
-   "Keep the actual and predicted lists in the same order, because each actual value is compared with the predicted value in the same position.",
-   "Both lists must contain the same number of values.",
-   "A smaller SSE means predictions are closer to the observed values, but SSE grows with the number of observations, so use MSE or RMSE to compare data sets of different sizes."
-  ],
-  "faqHeading": "SSE Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the sum of squared errors?",
-    "answer": "SSE is the sum of the squared differences between observed values and predicted values: SSE = sum of (y - y-hat)^2. It is also called the residual sum of squares."
-   },
-   {
-    "question": "What is the difference between SSE, MSE and RMSE?",
-    "answer": "SSE is the total of the squared residuals. MSE is SSE divided by the number of observations. RMSE is the square root of MSE and is in the same units as the data."
-   },
-   {
-    "question": "How do I calculate SSE by hand?",
-    "answer": "For each observation, subtract the predicted value from the actual value, square the result, then add all the squared values together."
-   },
-   {
-    "question": "Can residuals be negative?",
-    "answer": "Yes, a residual is negative when the prediction is higher than the actual value, but squaring makes every term in the SSE positive."
-   }
-  ]
- },
- "/math/calculators/comparing-decimals-calculator": {
-  "title": "Compare Decimals Calculator: Which Decimal Is Greater?",
-  "description": "Compare up to four decimals side by side with place-value alignment and see which is greater, sorted ascending or descending, with steps. Free online.",
-  "keywords": [
-   "compare decimals calculator",
-   "comparing decimals with different lengths",
-   "which decimal is greater",
-   "order decimals calculator"
-  ],
-  "summary": "To compare decimals, line up the decimal points and compare digits from left to right. This compare decimals calculator does that for two, three or four decimals and sorts them from smallest to largest and largest to smallest.",
-  "aboutHeading": "Compare Decimals Calculator: Which Decimal Is Greater?",
-  "overview": [
-   "Decimals with different lengths can be confusing, because a longer decimal is not always larger: 0.45 is greater than 0.405 even though 405 looks bigger than 45. This compare decimals calculator lines the numbers up by place value and compares them digit by digit, starting at the largest place.",
-   "Choose the 2, 3 or 4 decimals tab and enter the values. Negative numbers are supported with the positive/negative toggle. The results show the comparison, the ascending and descending sort orders and the ranked positions from smallest to largest, followed by a step-by-step comparison walkthrough.",
-   "The decimal place alignment visualiser offers a column aligner table, relative bars and a digit-by-digit place value chart, so you can see exactly which place decides the order."
-  ],
-  "howToHeading": "How to Compare Decimals",
-  "howTo": [
-   "Choose the 2, 3 or 4 decimals tab.",
-   "Enter each decimal. Use the positive/negative toggle for negative values.",
-   "Press Compare Decimals.",
-   "Read the ascending and descending orders and the ranked positions.",
-   "Open the step-by-step walkthrough and use the column aligner, relative bars or place value chart to see the comparison."
-  ],
-  "exampleHeading": "Worked Example: Which Is Greater, 0.45 or 0.405?",
-  "example": [
-   "Enter 0.45 and 0.405 on the 2 decimals tab and press Compare Decimals.",
-   "Line up the decimal points. Both numbers have 0 ones and 4 tenths.",
-   "Compare the hundredths: 0.45 has 5 hundredths, while 0.405 has 0 hundredths.",
-   "Because 5 > 0, 0.45 is greater than 0.405. Adding zeros to the end of 0.45 gives 0.450, which makes the comparison clearer: 0.450 > 0.405."
-  ],
-  "featuresHeading": "Compare Decimals Calculator Features",
-  "features": [
-   "Compare two, three or four decimals, including negative decimals.",
-   "Ascending and descending sort orders with ranked positions.",
-   "Step-by-step comparison walkthrough.",
-   "Column aligner, relative bars and digit-by-digit place value chart."
-  ],
-  "tipsHeading": "Tips for Comparing Decimals",
-  "tips": [
-   "Compare place values, not the number of digits.",
-   "Adding trailing zeros does not change a decimal's value and can make alignment easier.",
-   "For negative decimals, the number closer to zero is greater, so -0.3 is greater than -0.7."
-  ],
-  "faqHeading": "Compare Decimals Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do you compare decimals with different lengths?",
-    "answer": "Line up the decimal points, add trailing zeros if needed, and compare digits from left to right until they differ. The number with the larger digit in that place is greater."
-   },
-   {
-    "question": "Which is greater, 0.7 or 0.65?",
-    "answer": "0.7 is greater. Writing it as 0.70, the tenths are 7 and 6, and 7 > 6."
-   },
-   {
-    "question": "How many decimals can I compare at once?",
-    "answer": "Up to four, using the 2, 3 or 4 decimals tabs."
-   },
-   {
-    "question": "How do you order decimals from least to greatest?",
-    "answer": "Compare them by place value and arrange them so each number is less than or equal to the next. The calculator shows this as the ascending sort order."
-   }
-  ]
- },
- "/math/calculators/decimal-calculator": {
-  "title": "Decimal Calculator: Add, Subtract, Multiply & Divide Decimals",
-  "description": "Add, subtract, multiply and divide decimals with step-by-step working and a decimal point alignment table. Free online decimal calculator.",
-  "keywords": [
-   "decimal calculator",
-   "add decimals calculator",
-   "multiply decimals calculator",
-   "divide decimals calculator with steps"
-  ],
-  "summary": "This decimal calculator adds, subtracts, multiplies and divides two decimal numbers and shows the working step by step, with the decimal points lined up in a column alignment table.",
-  "aboutHeading": "Decimal Calculator: Add, Subtract, Multiply and Divide Decimals",
-  "overview": [
-   "Decimal arithmetic depends on keeping the decimal points in the right place. When adding or subtracting, the decimal points must be lined up; when multiplying, you count the total decimal places in both numbers; when dividing, you move the decimal point so the divisor becomes a whole number. This decimal calculator performs all four operations on two values and explains the steps.",
-   "Enter Value 1 and Value 2, choose an operator and press Calculate Decimal. The results show the decimal answer and a step-by-step decimal resolution.",
-   "The decimal representation visualiser includes a column aligner and a decimal point column alignment table, with columns labelled from thousands down to ten-thousandths, so you can see how digits line up by place value."
-  ],
-  "howToHeading": "How to Use the Decimal Calculator",
-  "howTo": [
-   "Enter the first decimal in Value 1 and the second in Value 2.",
-   "Choose the operator: add, subtract, multiply or divide.",
-   "Press Calculate Decimal.",
-   "Read the decimal answer and the step-by-step resolution.",
-   "Use the column aligner or alignment table to see the place values."
-  ],
-  "exampleHeading": "Worked Examples: Adding and Multiplying Decimals",
-  "example": [
-   "Add 1.25 and 0.5: line up the decimal points so 1.25 is above 0.50, then add as whole numbers: 125 + 50 = 175. Put the decimal point in the same place to get 1.75.",
-   "Multiply 1.25 by 0.5: multiply 125 x 5 = 625. 1.25 has two decimal places and 0.5 has one, so the answer has three decimal places: 0.625.",
-   "Divide 1.25 by 0.5: multiply both numbers by 10 to make the divisor whole, giving 12.5 / 5 = 2.5."
-  ],
-  "featuresHeading": "Decimal Calculator Features",
-  "features": [
-   "Addition, subtraction, multiplication and division of decimals.",
-   "Step-by-step decimal resolution.",
-   "Column aligner and decimal point alignment table.",
-   "Place value columns from thousands to ten-thousandths."
-  ],
-  "tipsHeading": "Tips for Decimal Arithmetic",
-  "tips": [
-   "When adding or subtracting, line up decimal points, not the last digits.",
-   "When multiplying, the number of decimal places in the answer equals the total decimal places in the two numbers.",
-   "Division by zero is not allowed."
-  ],
-  "faqHeading": "Decimal Calculator FAQs",
-  "faqs": [
-   {
-    "question": "How do you add decimals?",
-    "answer": "Line up the decimal points, add as if the numbers were whole numbers, then place the decimal point in the answer directly below the others. For example, 1.25 + 0.5 = 1.75."
-   },
-   {
-    "question": "How do you multiply decimals?",
-    "answer": "Multiply the numbers without the decimal points, then count the total decimal places in both numbers and place the decimal point that many places from the right. For example, 1.25 x 0.5 = 0.625."
-   },
-   {
-    "question": "How do you divide decimals?",
-    "answer": "Move the decimal point in the divisor to the right until it is a whole number, move the decimal point in the dividend the same number of places, then divide. For example, 1.25 / 0.5 = 12.5 / 5 = 2.5."
-   },
-   {
-    "question": "Can I use negative decimals?",
-    "answer": "Yes, you can type a minus sign in front of a value."
-   }
-  ]
- },
- "/math/calculators/derivative-calculator": {
-  "title": "Derivative Calculator with Steps: Power & Product Rules",
-  "description": "Differentiate polynomials, powers, sin, cos, tan, ln and e^x with step-by-step rules, higher-order derivatives up to the 5th, and a tangent plot. Free.",
-  "keywords": [
-   "derivative calculator",
-   "derivative calculator with steps",
-   "derivative rules calculator",
-   "second derivative calculator"
-  ],
-  "summary": "A derivative measures how fast a function changes. This derivative calculator differentiates polynomials and common functions such as sin(x), cos(x), tan(x), ln(x) and e^x, shows the rule used at each step, and can find derivatives up to the 5th order.",
-  "aboutHeading": "Derivative Calculator with Steps: Power Rule, Product Rule and More",
-  "overview": [
-   "The derivative of a function gives its rate of change, and on a graph it is the slope of the tangent line. This derivative calculator takes a function typed with the keyboard or the math helper keypad, differentiates it with respect to the variable you choose (x, y, z or t), and lists the rules applied, such as the power rule, the constant rule, the linear rule and the product rule.",
-   "The Derivative Order menu lets you ask for the 1st through 5th derivative. Each order is differentiated in turn, and the detailed steps show the result of each pass. If you enter a point value, the calculator evaluates the derivative there, which gives the slope of the tangent at that point.",
-   "The derivative curve and tangent plot draws the original function and the tangent line, so you can see the slope visually. Results and steps can be copied with the Copy Details button.",
-   "The calculator recognises specific forms: polynomial terms such as 3x^2, the basic trigonometric functions sin(x), cos(x) and tan(x), ln(x), e^x, and products of two factors such as x*sin(x). Expressions outside these forms, such as composite functions like sin(2x) or quotients, may be returned unchanged, so check the steps when you enter more complex expressions."
-  ],
-  "howToHeading": "How to Use the Derivative Calculator with Steps",
-  "howTo": [
-   "Type the function, for example x^3 + 2*x^2 + x, or build it with the math helper keypad.",
-   "Choose the variable (x, y, z or t) and the derivative order from 1st to 5th.",
-   "Optionally enter a point value to evaluate the derivative at that point.",
-   "Keep \"Show step-by-step differentiation details\" on if you want the working.",
-   "Press Calculate Derivative, then read the result, the steps and the rules, and look at the curve and tangent plot."
-  ],
-  "exampleHeading": "Worked Example: Derivative of x^3 + 2x^2 + x",
-  "example": [
-   "Enter x^3 + 2*x^2 + x, keep the variable as x and the order as 1st Derivative, and press Calculate Derivative.",
-   "Power rule on x^3: bring down the exponent 3 and reduce the power by 1, giving 3x^2.",
-   "Power rule on 2x^2: 2 x 2 = 4, and the power becomes 1, giving 4x.",
-   "The derivative of x is 1. So the derivative is 3x^2 + 4x + 1.",
-   "At x = 2, the slope is 3(4) + 4(2) + 1 = 12 + 8 + 1 = 21."
-  ],
-  "featuresHeading": "Derivative Calculator Features",
-  "features": [
-   "Polynomials, powers, sin(x), cos(x), tan(x), ln(x), e^x and simple products.",
-   "Derivatives from the 1st to the 5th order.",
-   "Step-by-step details with the differentiation rules listed.",
-   "Curve and tangent line plot, math helper keypad and copy button."
-  ],
-  "tipsHeading": "Tips for Differentiation",
-  "tips": [
-   "Use ^ or ** for powers, for example x^3 or x**3, and * for multiplication.",
-   "Check the steps: if a term appears unchanged in the result, the calculator did not recognise its form.",
-   "For a second derivative, choose 2nd Derivative instead of differentiating the result again by hand."
-  ],
-  "faqHeading": "Derivative Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the power rule?",
-    "answer": "The derivative of x^n is n x^(n-1). For example, the derivative of x^3 is 3x^2, and the derivative of 2x^2 is 4x."
-   },
-   {
-    "question": "What is the product rule?",
-    "answer": "The derivative of f times g is f' g + f g'. For example, the derivative of x sin(x) is sin(x) + x cos(x)."
-   },
-   {
-    "question": "Can this calculator find second or higher derivatives?",
-    "answer": "Yes. Choose the derivative order from 1st to 5th, and the calculator differentiates the function that many times, showing each pass."
-   },
-   {
-    "question": "What is the derivative of sin(x), ln(x) and e^x?",
-    "answer": "The derivative of sin(x) is cos(x), the derivative of ln(x) is 1/x, and the derivative of e^x is e^x."
-   },
-   {
-    "question": "Does it handle partial derivatives?",
-    "answer": "You can choose x, y, z or t as the variable, but the calculator differentiates single-variable expressions term by term; it is not designed for multivariable partial derivatives."
-   }
-  ]
- },
- "/math/calculators/integral-calculator": {
-  "title": "Integral Calculator with Steps: Definite & Indefinite",
-  "description": "Evaluate definite and indefinite integrals of common functions such as powers of x, sin(x), cos(x), e^x and 1/x, with step-by-step working. Free online.",
-  "keywords": [
-   "integral calculator",
-   "integral calculator with steps",
-   "definite integral calculator",
-   "antiderivative calculator"
-  ],
-  "summary": "An integral finds the antiderivative of a function, and a definite integral gives the signed area under its curve between two limits. This integral calculator handles a set of common functions and shows the antiderivative, the steps and, for definite integrals, the numeric area.",
-  "aboutHeading": "Integral Calculator with Steps for Definite and Indefinite Integrals",
-  "overview": [
-   "Integration reverses differentiation: the antiderivative of a function is a function whose derivative gives back the original. This integral calculator works with a library of common integrals. It recognises powers such as x, x^2, x^3 and x^4, constants, 2x, 3x, 5x and 2x^2, the polynomials x^2 + 3x + 2, x^2 + x + 1 and x^3 + 2x^2 + x, and functions such as sin(x), cos(x), tan(x), sec(x), e^x, e^(2x), 1/x, ln(x), 1/x^2, 1/x^3, sqrt(x) and 1/(1 + x^2).",
-   "Choose Indefinite Integral to get the antiderivative with + C, or Definite Integral and enter the lower limit (a) and upper limit (b) to get the definite area value. The calculator finds the antiderivative, then substitutes the upper and lower limits and subtracts, following the fundamental theorem of calculus.",
-   "The detailed calculation steps show the rule used, such as the power rule, sum rule, constant multiple rule, trigonometric rules or integration by parts for ln(x). For definite integrals, the shaded area visualiser shows the area under the curve between the limits.",
-   "Because the calculator matches the input against its list of supported functions, an expression that is not on the list cannot be integrated and the page reports that it could not calculate the integral or leaves the expression unintegrated. It works with x as the variable in its stored rules."
-  ],
-  "howToHeading": "How to Use the Integral Calculator with Steps",
-  "howTo": [
-   "Type the function to integrate, for example x^2, sin(x) or x^2 + 3*x + 2, or use the math helper keypad.",
-   "Choose Indefinite Integral or Definite Integral.",
-   "For a definite integral, enter the lower boundary limit (a) and upper boundary limit (b).",
-   "Keep the step-by-step option on to see the working.",
-   "Press Calculate Integral and read the antiderivative, the definite area value if applicable, and the steps."
-  ],
-  "exampleHeading": "Worked Example: Definite Integral of x^2 from 0 to 2",
-  "example": [
-   "Enter x^2, choose Definite Integral, set the lower limit to 0 and the upper limit to 2, and press Calculate Integral.",
-   "Antiderivative: by the power rule, the integral of x^2 is x^3/3.",
-   "Substitute the limits: F(2) = 8/3 = 2.6667 and F(0) = 0.",
-   "F(2) - F(0) = 2.6667, so the definite integral is 8/3, about 2.6667.",
-   "For the indefinite integral of x^2, the result is x^3/3 + C."
-  ],
-  "featuresHeading": "Integral Calculator Features",
-  "features": [
-   "Indefinite integrals with + C and definite integrals with lower and upper limits.",
-   "Common powers, polynomials, trigonometric, exponential and logarithmic functions from its supported list.",
-   "Step-by-step working with the integration rule named.",
-   "Shaded area visualiser for definite integrals."
-  ],
-  "tipsHeading": "Tips for Using the Integral Calculator",
-  "tips": [
-   "Type functions in the forms the calculator recognises, such as x^2, 3*x or sin(x); spacing is accepted for some polynomials.",
-   "If the result repeats your input or an error appears, the function is outside the supported list.",
-   "Remember + C for indefinite integrals: antiderivatives differ by a constant."
-  ],
-  "faqHeading": "Integral Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the difference between a definite and an indefinite integral?",
-    "answer": "An indefinite integral is the antiderivative, written with + C. A definite integral evaluates the antiderivative at an upper and a lower limit and subtracts, giving a number that represents signed area."
-   },
-   {
-    "question": "What is the integral of x^2?",
-    "answer": "The indefinite integral of x^2 is x^3/3 + C. From 0 to 2, the definite integral is 8/3, about 2.6667."
-   },
-   {
-    "question": "What is the integral of sin(x) and cos(x)?",
-    "answer": "The integral of sin(x) is -cos(x) + C, and the integral of cos(x) is sin(x) + C."
-   },
-   {
-    "question": "Why does the calculator say it could not calculate the integral?",
-    "answer": "The calculator integrates a fixed list of common functions. If your expression is not one of them, it cannot find the antiderivative."
-   }
-  ]
- },
- "/math/calculators/sig-fig-calculator": {
-  "title": "Significant Figures Calculator: Count & Round Sig Figs",
-  "description": "Count the significant figures in any number with digit-by-digit rule explanations, or round a number to a target number of sig figs. Free online.",
-  "keywords": [
-   "significant figures calculator",
-   "sig fig calculator",
-   "round to significant figures calculator",
-   "counting significant figures rules"
-  ],
-  "summary": "Significant figures are the digits in a number that carry meaning about its precision. This significant figures calculator counts them with a digit-by-digit explanation of the rules, and can round a number to a chosen number of significant figures.",
-  "aboutHeading": "Significant Figures Calculator: Count and Round Sig Figs",
-  "overview": [
-   "Counting significant figures depends on where the zeros are. Non-zero digits always count, zeros between non-zero digits count, leading zeros never count, trailing zeros after a decimal point count, and trailing zeros in a whole number without a decimal point are ambiguous. This calculator applies those rules and marks each digit as significant or not significant, with the rule that applies to it.",
-   "Count Sig Figs mode shows the original number, how many significant figures it has, the digit-by-digit significance breakdown and the rules applied. Round to Sig Figs mode takes a number and a target from 1 to 15 significant figures and returns the rounded result with steps.",
-   "Quick presets such as 3.14159, 0.00450 and 100 let you see how the rules treat different kinds of zeros."
-  ],
-  "howToHeading": "How to Count or Round Significant Figures",
-  "howTo": [
-   "Choose Count Sig Figs or Round to Sig Figs.",
-   "Enter the number, or pick a quick preset.",
-   "For rounding, enter the target number of significant figures (1 to 15).",
-   "Read the result: the count of significant figures, or the rounded number.",
-   "Check the digit-by-digit breakdown and the rules applied to understand why each digit counts or does not."
-  ],
-  "exampleHeading": "Worked Examples: Counting and Rounding Sig Figs",
-  "example": [
-   "0.00450: the leading zeros are placeholders and do not count. The digits 4 and 5 count, and the trailing zero after the decimal point counts because it shows precision. So 0.00450 has 3 significant figures.",
-   "100: without a decimal point, the trailing zeros are ambiguous, and the calculator treats them as not significant by default, giving 1 significant figure. Writing 100. with a decimal point would make all three digits significant.",
-   "Round 3.14159 to 3 significant figures: the first three significant digits are 3, 1 and 4, and the next digit is 1, so it rounds to 3.14."
-  ],
-  "featuresHeading": "Significant Figures Calculator Features",
-  "features": [
-   "Count significant figures with each digit labelled significant or not significant.",
-   "Round to between 1 and 15 significant figures.",
-   "Rules applied listed step by step.",
-   "Quick presets for common examples."
-  ],
-  "tipsHeading": "Tips for Significant Figures",
-  "tips": [
-   "Leading zeros are never significant, even after a decimal point.",
-   "A trailing zero after a decimal point is significant, so 2.50 has 3 significant figures.",
-   "Use scientific notation to show significant trailing zeros in whole numbers, for example 1.00 x 10^2 for 100 with 3 significant figures."
-  ],
-  "faqHeading": "Significant Figures Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What are the rules for counting significant figures?",
-    "answer": "All non-zero digits are significant. Zeros between non-zero digits are significant. Leading zeros are not significant. Trailing zeros after a decimal point are significant. Trailing zeros in a whole number without a decimal point are ambiguous."
-   },
-   {
-    "question": "How many significant figures does 0.00450 have?",
-    "answer": "Three: 4, 5 and the trailing 0. The leading zeros only place the decimal point."
-   },
-   {
-    "question": "How do you round to a number of significant figures?",
-    "answer": "Count from the first non-zero digit to the required number of significant digits, then look at the next digit. Round up if it is 5 or more and leave the digit unchanged otherwise, replacing dropped digits with zeros where needed to keep place value."
-   },
-   {
-    "question": "How many significant figures does 100 have?",
-    "answer": "Without a decimal point it is ambiguous and could be 1, 2 or 3. This calculator treats trailing zeros in a whole number without a decimal point as not significant, so it reports 1."
-   }
-  ]
- },
- "/math/calculators/percent-error-calculator": {
-  "title": "Percent Error Calculator: Absolute & Percentage Error with Steps",
-  "description": "Calculate percent error and absolute error between experimental and theoretical values, with the formula worked step by step. Free online.",
-  "keywords": [
-   "percent error calculator",
-   "percent error formula calculator",
-   "absolute error and percent error calculator",
-   "percent difference vs percent error"
-  ],
-  "summary": "Percent error compares a measured (experimental) value with an accepted (theoretical) value: percent error = |experimental - theoretical| / |theoretical| x 100%. This calculator works it out and shows the absolute error and each step.",
-  "aboutHeading": "Percent Error Calculator: Absolute and Percentage Error with Steps",
-  "overview": [
-   "In science labs, percent error tells you how close an experimental result is to the accepted or theoretical value. This percent error calculator takes the experimental value (E) and the theoretical value (T) and returns the absolute error, which is the absolute difference |E - T|, and the percent error.",
-   "The step-by-step resolution writes the formula, substitutes your values, shows the absolute difference, divides by the absolute theoretical value and multiplies by 100. Using absolute values means the percent error is never negative, whether the measurement was too high or too low.",
-   "The theoretical value cannot be zero, because the formula divides by it."
-  ],
-  "howToHeading": "How to Calculate Percent Error",
-  "howTo": [
-   "Enter your measured result as the Experimental Value (E).",
-   "Enter the accepted or expected result as the Theoretical Value (T).",
-   "Press Calculate to get the absolute and percent error.",
-   "Read the absolute error and the percent error.",
-   "Follow the step-by-step resolution to see the formula with your numbers."
-  ],
-  "exampleHeading": "Worked Example: Experimental 85, Theoretical 100",
-  "example": [
-   "Enter 85 as the experimental value and 100 as the theoretical value, then press Calculate.",
-   "Absolute error = |85 - 100| = |-15| = 15.",
-   "Percent error = 15 / |100| x 100% = 0.15 x 100% = 15%.",
-   "So the measurement is 15% away from the accepted value."
-  ],
-  "featuresHeading": "Percent Error Calculator Features",
-  "features": [
-   "Absolute error between experimental and theoretical values.",
-   "Percent error using the standard absolute-value formula.",
-   "Step-by-step resolution with the formula and substitutions.",
-   "Error message when the theoretical value is zero."
-  ],
-  "tipsHeading": "Tips for Percent Error",
-  "tips": [
-   "Use the accepted or theoretical value as the denominator, not the experimental value.",
-   "Percent error is reported as a positive number; the direction of the error is shown by comparing the two values.",
-   "A smaller percent error means the measurement is closer to the accepted value."
-  ],
-  "faqHeading": "Percent Error Calculator FAQs",
-  "faqs": [
-   {
-    "question": "What is the percent error formula?",
-    "answer": "Percent error = |experimental value - theoretical value| / |theoretical value| x 100%."
-   },
-   {
-    "question": "What is absolute error?",
-    "answer": "Absolute error is the absolute difference between the experimental and theoretical values, |E - T|. For 85 and 100, it is 15."
-   },
-   {
-    "question": "What is the difference between percent error and percent difference?",
-    "answer": "Percent error compares a measurement with an accepted value and divides by the accepted value. Percent difference compares two measurements and usually divides by their average."
-   },
-   {
-    "question": "Can percent error be more than 100%?",
-    "answer": "Yes. If the difference is larger than the theoretical value, for example experimental 250 and theoretical 100, the percent error is 150%."
-   }
-  ]
- }
+  "/math/calculators/fraction-calculator": {
+    "title": "Fraction Calculator with Steps: Add, Subtract, Multiply, Divide",
+    "description": "Add, subtract, multiply and divide 2 to 4 fractions with step-by-step working, simplified results, decimals and mixed numbers. Free, no signup.",
+    "keywords": [
+      "fraction calculator",
+      "fraction calculator with steps",
+      "mixed number calculator",
+      "simplify fractions calculator",
+      "adding fractions calculator"
+    ],
+    "summary": "This fraction calculator adds, subtracts, multiplies and divides two, three or four fractions and shows the simplified fraction, the decimal form and the mixed number, with every step written out.",
+    "aboutHeading": "Fraction Calculator with Steps for Two to Four Fractions",
+    "overview": [
+      "Fractions are easy to get wrong because each operation follows a different rule. Adding and subtracting need a common denominator, multiplying works straight across, and dividing means flipping the second fraction. The calculator on this page applies the right rule for each operator you choose and then reduces the answer by dividing the numerator and denominator by their greatest common divisor.",
+      "You can work with two, three or four fractions in one calculation by switching the tab above the inputs. Each gap between fractions has its own operator, so an expression such as 1/2 + 1/4 - 1/8 is handled in one go, working from left to right. Inputs are whole numbers: numerators cannot be negative and denominators must be at least 1.",
+      "The result panel lists the answer in three forms: the simplified fraction, its decimal value and, when the numerator is larger than the denominator, the mixed number. The step-by-step resolution shows the intermediate fraction after each operation, and the pie and bar views shade the result so you can see its size at a glance."
+    ],
+    "howToHeading": "How to Use the Fraction Calculator with Steps",
+    "howTo": [
+      "Choose the 2, 3 or 4 fractions tab, depending on how many fractions your problem has.",
+      "Type the numerator and denominator of each fraction. Denominators must be 1 or greater.",
+      "Pick the operator (+, -, x or /) between each pair of fractions.",
+      "Press Calculate to see the simplified fraction, decimal and mixed number.",
+      "Open the step-by-step resolution to follow how the answer was reached, and switch between Pie View and Bar View to visualise it."
+    ],
+    "exampleHeading": "Worked Example: 1/2 + 1/4 - 1/8",
+    "example": [
+      "Select the 3 fractions tab and enter 1/2, 1/4 and 1/8, with + between the first pair and - between the second pair.",
+      "Step 1: 1/2 + 1/4. The least common denominator of 2 and 4 is 4, so 1/2 becomes 2/4. Then 2/4 + 1/4 = 3/4.",
+      "Step 2: 3/4 - 1/8. The least common denominator of 4 and 8 is 8, so 3/4 becomes 6/8. Then 6/8 - 1/8 = 5/8.",
+      "Result: 5/8, which is 0.625 in decimal form. Because 5 is smaller than 8, there is no whole-number part to show as a mixed number."
+    ],
+    "featuresHeading": "What the Fraction Calculator Shows",
+    "features": [
+      "Addition, subtraction, multiplication and division of fractions, with a separate operator between each pair.",
+      "Two, three or four fractions in a single calculation.",
+      "Answers reduced to lowest terms, plus decimal and mixed-number forms.",
+      "Step-by-step resolution and pie or bar visualisations of the result."
+    ],
+    "tipsHeading": "Tips for Working with Fractions",
+    "tips": [
+      "Check that every denominator is correct before calculating; a denominator of 0 is not allowed and is reset to 1.",
+      "Operations run from left to right, so if your problem relies on multiplication coming before addition, calculate the multiplication first and use its result in the next step.",
+      "Use the decimal form to compare your answer with a calculator result, and the mixed number form when the answer is greater than 1."
+    ],
+    "faqHeading": "Fraction Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do you add fractions with different denominators?",
+        "answer": "Rewrite both fractions with a common denominator, add the numerators and keep the denominator, then simplify. For example, 1/2 + 1/4 = 2/4 + 1/4 = 3/4. The calculator does this automatically and shows the steps."
+      },
+      {
+        "question": "How do you divide fractions?",
+        "answer": "Keep the first fraction, flip the second fraction (swap its numerator and denominator) and multiply. For example, 1/2 / 1/4 = 1/2 x 4/1 = 4/2 = 2."
+      },
+      {
+        "question": "Can this fraction calculator handle mixed numbers?",
+        "answer": "You enter fractions as a numerator over a denominator, so convert a mixed number to an improper fraction first (for 2 1/3, enter 7/3). If the result is an improper fraction, the calculator shows it as a mixed number as well."
+      },
+      {
+        "question": "How does the calculator simplify fractions?",
+        "answer": "It finds the greatest common divisor of the numerator and denominator and divides both by it, so 6/8 becomes 3/4."
+      },
+      {
+        "question": "Can I calculate with three or four fractions at once?",
+        "answer": "Yes. Use the 3 fractions or 4 fractions tab and choose an operator between each pair. The calculation is carried out from left to right."
+      }
+    ]
+  },
+  "/math/calculators/percentage-calculator": {
+    "title": "Percentage Calculator: Percent Of, Increase, Decrease & Change",
+    "description": "Work out X% of Y, what percent X is of Y, reverse percentages, and percentage increase or decrease, with the equation and steps shown. Free online.",
+    "keywords": [
+      "percentage calculator",
+      "what is x percent of y",
+      "percentage increase calculator",
+      "percentage decrease calculator",
+      "reverse percentage calculator"
+    ],
+    "summary": "A percentage calculator answers questions such as \"what is 15% of 80?\", \"30 is what percent of 120?\" and \"by what percent did a value rise or fall?\". This one has 14 calculation types and shows the equation used for each.",
+    "aboutHeading": "Percentage Calculator for Percent Of, Increase and Decrease",
+    "overview": [
+      "Most percentage problems fall into a few families: finding a percentage of a number, finding what percentage one number is of another, working backwards from a percentage to the original number, and measuring an increase or decrease. This percentage calculator puts all of those in one Calculation Type menu, with 14 options in total, including wordings such as \"Y out of X is what %?\" and \"What plus P% is Y?\".",
+      "After you choose a type, the input labels change to match it, for example Percentage (P%), Original Number (X) and Final Number (Y). When you press Calculate, the result area shows the final answer, the equation for that type and a step-by-step resolution that substitutes your numbers into the formula.",
+      "The live concepts visualiser draws the result as a grid, a gauge or a bar. For increase and decrease questions the bar marks the baseline, the change and the final value, which makes it easier to see whether a change is large or small relative to the starting number."
+    ],
+    "howToHeading": "How to Use the Percentage Calculator",
+    "howTo": [
+      "Open the Calculation Type menu and pick the wording that matches your question, such as \"What is P% of X?\" or \"X plus what % is Y?\".",
+      "Enter the known values in the fields that appear. The labels tell you which value is the percentage (P), the whole or original (X) and the part or final value (Y).",
+      "Press Calculate to see the percentage result.",
+      "Read the final answer, then check the equation and the step-by-step resolution to see how it was worked out.",
+      "Use Grid View, Gauge View or Bar View to visualise the percentage."
+    ],
+    "exampleHeading": "Worked Examples: Percent Of and Percentage Increase",
+    "example": [
+      "What is 15% of 80? Choose \"What is P% of X?\", enter P = 15 and X = 80. The equation is Y = (P / 100) x X, so Y = (15 / 100) x 80 = 0.15 x 80 = 12.",
+      "A price rises from 200 to 250. By what percent did it increase? Choose \"X plus what % is Y?\", enter the original number X = 200 and the final number Y = 250. The equation is P% = ((Y - X) / X) x 100, so P% = ((250 - 200) / 200) x 100 = (50 / 200) x 100 = 25%.",
+      "Reverse percentage: 60 is 75% of what? Choose \"Y is P% of what?\" with Y = 60 and P = 75. X = Y / (P / 100) = 60 / 0.75 = 80."
+    ],
+    "featuresHeading": "Percentage Problems This Calculator Solves",
+    "features": [
+      "Percent of a number, and what percent one number is of another.",
+      "Reverse percentages: finding the whole when the part and the percentage are known.",
+      "Percentage increase and decrease, including finding the original value before a change.",
+      "Equation, step-by-step resolution and grid, gauge and bar visualisations for every type."
+    ],
+    "tipsHeading": "Tips for Percentage Calculations",
+    "tips": [
+      "For percentage change, always divide by the original value, not the new value. Going from 200 to 250 is a 25% increase, but going back from 250 to 200 is a 20% decrease.",
+      "If a field cannot be zero for the chosen type (for example the total when dividing), the calculator shows an error instead of a result.",
+      "Pick the calculation type by reading the question wording; several types are mathematically the same but are phrased differently."
+    ],
+    "faqHeading": "Percentage Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do I calculate what is X percent of Y?",
+        "answer": "Divide the percentage by 100 and multiply by the number: X% of Y = (X / 100) x Y. For example, 15% of 80 = 0.15 x 80 = 12."
+      },
+      {
+        "question": "How do I calculate a percentage increase?",
+        "answer": "Subtract the original value from the new value, divide by the original value and multiply by 100. From 200 to 250: ((250 - 200) / 200) x 100 = 25%."
+      },
+      {
+        "question": "How do I find the original price before a discount?",
+        "answer": "Divide the sale price by (1 - discount / 100). If an item costs 80 after a 20% discount, the original price is 80 / 0.8 = 100. In the calculator, use \"What minus P% is Y?\"."
+      },
+      {
+        "question": "Does this calculator work out percentage difference?",
+        "answer": "It calculates percentage increase and decrease relative to the original value. Percentage difference, which divides by the average of two values, is not a separate option here."
+      },
+      {
+        "question": "Can I enter decimal percentages?",
+        "answer": "Yes, decimal values are accepted in the number fields, so you can calculate results such as 7.5% of a number."
+      }
+    ]
+  },
+  "/math/calculators/lcm-calculator": {
+    "title": "LCM Calculator with Steps: Prime Factors & Listing Method",
+    "description": "Find the least common multiple of two or more numbers, with prime factorization, listing multiples and ladder division steps shown. Free online.",
+    "keywords": [
+      "lcm calculator",
+      "lcm calculator with steps",
+      "lcm of 3 numbers calculator",
+      "lcm by prime factorization"
+    ],
+    "summary": "The least common multiple (LCM) is the smallest positive number that is a multiple of every number in a set. This LCM calculator finds it for two or more numbers and shows the working by prime factors, by listing multiples and by ladder division.",
+    "aboutHeading": "LCM Calculator with Steps: Prime Factors, Listing and Ladder Methods",
+    "overview": [
+      "The LCM calculator finds the least common multiple of a list of positive whole numbers. You can add numbers one at a time with Add Number, or paste a comma-separated list and press Import List. Quick presets fill in sample sets so you can see how the methods work.",
+      "The result shows the LCM value and the numbers compared. Under Resolution Steps you can switch between three methods: Prime Factors, which breaks each number into primes and multiplies the highest power of each prime; Listing Multiples, which lists multiples of each number until a common one appears; and Ladder Division, which divides the numbers by shared primes until all quotients are 1.",
+      "The Prime Factor Grid Visualizer lays out each number's full factorization and highlights the highest powers that are multiplied together to get the LCM, which is useful when you need to show your working for homework."
+    ],
+    "howToHeading": "How to Use the LCM Calculator with Steps",
+    "howTo": [
+      "Enter at least two positive whole numbers, using Add Number for extra fields or pasting a comma-separated list and pressing Import List.",
+      "Press Calculate LCM.",
+      "Read the LCM value in the result panel.",
+      "Switch between Prime Factors, Listing Multiples and Ladder Division to see the same answer reached in different ways.",
+      "Use the prime factor grid to check which prime powers were used."
+    ],
+    "exampleHeading": "Worked Example: LCM of 12, 18 and 30",
+    "example": [
+      "Enter 12, 18, 30 and press Calculate LCM.",
+      "Prime factors: 12 = 2^2 x 3, 18 = 2 x 3^2 and 30 = 2 x 3 x 5.",
+      "Take the highest power of each prime: 2^2, 3^2 and 5.",
+      "LCM = 4 x 9 x 5 = 180. You can check it: 180 / 12 = 15, 180 / 18 = 10 and 180 / 30 = 6, so 180 is a multiple of all three numbers, and no smaller positive number is."
+    ],
+    "featuresHeading": "LCM Calculator Features",
+    "features": [
+      "LCM of two, three or more numbers in one calculation.",
+      "Three solution methods: prime factorization, listing multiples and ladder division.",
+      "Prime factor grid showing full factorizations and the highest powers used.",
+      "Paste a comma-separated list or use quick presets."
+    ],
+    "tipsHeading": "Tips for Finding the LCM",
+    "tips": [
+      "The LCM is always at least as large as the biggest number in the set, so a smaller answer means something went wrong.",
+      "If the numbers share no common factors, the LCM is simply their product, for example LCM(4, 9) = 36.",
+      "Use the listing method for small numbers and prime factorization for larger ones, where listing becomes long."
+    ],
+    "faqHeading": "LCM Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the least common multiple?",
+        "answer": "The least common multiple of a set of numbers is the smallest positive number that each of them divides exactly. For example, the LCM of 4 and 6 is 12."
+      },
+      {
+        "question": "How do you find the LCM by prime factorization?",
+        "answer": "Write each number as a product of primes, take the highest power of every prime that appears, and multiply those powers together. For 12 = 2^2 x 3 and 18 = 2 x 3^2, the LCM is 2^2 x 3^2 = 36."
+      },
+      {
+        "question": "Can I find the LCM of 3 or more numbers?",
+        "answer": "Yes. Add as many numbers as you need with Add Number, or paste a comma-separated list. At least two numbers are required."
+      },
+      {
+        "question": "What is the difference between LCM and GCD?",
+        "answer": "The LCM is the smallest shared multiple, while the greatest common divisor (GCD) is the largest number that divides all of them. For two numbers a and b, LCM(a, b) x GCD(a, b) = a x b."
+      }
+    ]
+  },
+  "/math/calculators/binary-calculator": {
+    "title": "Binary Calculator: Convert, Add, Subtract & Multiply Binary",
+    "description": "Add, subtract, multiply and divide binary numbers, and convert between binary, decimal, hexadecimal and octal with steps. Free online binary calculator.",
+    "keywords": [
+      "binary calculator",
+      "binary to decimal converter",
+      "decimal to binary calculator",
+      "binary addition calculator"
+    ],
+    "summary": "This binary calculator has two modes: Binary Arithmetic, which adds, subtracts, multiplies and divides two binary numbers, and Base Converter, which converts a value between binary, decimal, hexadecimal and octal.",
+    "aboutHeading": "Binary Calculator and Base Converter for Binary, Decimal, Hex and Octal",
+    "overview": [
+      "Binary arithmetic follows the same rules as decimal arithmetic, except that each digit is only 0 or 1 and a carry happens at 2 instead of 10. In Binary Arithmetic mode you enter two binary operands, choose an operation and get the result together with a step-by-step resolution. For addition, the steps include the carry row, so you can see where each carry was produced.",
+      "Base Converter mode takes a value in any of four bases, Decimal (Base 10), Binary (Base 2), Hexadecimal (Base 16) or Octal (Base 8), and shows the same value in all four. Each input is checked against its base, so letters or digits that do not belong to the chosen base are rejected with a message.",
+      "The interactive 8-bit register visualizer lets you click individual bits to toggle them and see the decimal value change, which is a quick way to learn how place values 128, 64, 32, 16, 8, 4, 2 and 1 add up."
+    ],
+    "howToHeading": "How to Use the Binary Calculator",
+    "howTo": [
+      "Choose Binary Arithmetic to calculate with two binary numbers, or Base Converter to change a number between bases.",
+      "For arithmetic, type Operand 1 and Operand 2 using only 0 and 1, then choose add, subtract, multiply or divide.",
+      "For conversion, type the Input Value and select its Input Base.",
+      "Press Calculate and read the result, the hexadecimal value and the step-by-step resolution.",
+      "Click bits in the 8-bit register visualizer to explore how binary place values work."
+    ],
+    "exampleHeading": "Worked Examples: Binary Addition and Binary to Decimal",
+    "example": [
+      "Add 1011 and 1101. Starting from the right: 1 + 1 = 10, write 0 carry 1. Next column: 1 + 0 + carry 1 = 10, write 0 carry 1. Next: 0 + 1 + carry 1 = 10, write 0 carry 1. Last: 1 + 1 + carry 1 = 11, write 1 carry 1. The carry becomes a new leading bit, so 1011 + 1101 = 11000.",
+      "Check in decimal: 1011 = 8 + 2 + 1 = 11, 1101 = 8 + 4 + 1 = 13, and 11 + 13 = 24. 11000 = 16 + 8 = 24.",
+      "Convert 11000 to hexadecimal: group bits in fours from the right, 0001 1000, which gives 1 and 8, so 18 in hex."
+    ],
+    "featuresHeading": "Binary Calculator Features",
+    "features": [
+      "Binary addition, subtraction, multiplication and division with step-by-step resolution.",
+      "Carry row shown for binary addition.",
+      "Conversion between binary, decimal, hexadecimal and octal in both directions.",
+      "Interactive 8-bit register where you toggle bits by clicking."
+    ],
+    "tipsHeading": "Tips for Binary Calculations",
+    "tips": [
+      "Only 0 and 1 are valid in binary operands; a 2 or a letter will trigger an error.",
+      "Binary division by zero is not allowed.",
+      "Base Converter works with integers, so it is not meant for fractional binary values."
+    ],
+    "faqHeading": "Binary Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do I convert binary to decimal?",
+        "answer": "Multiply each bit by its place value, starting with 1 on the right and doubling for each place to the left, then add the results. For example, 1011 = 8 + 0 + 2 + 1 = 11. You can also use Base Converter with Binary as the input base."
+      },
+      {
+        "question": "How do I convert decimal to binary?",
+        "answer": "Divide the number by 2 repeatedly and write down the remainders, then read the remainders from bottom to top. For 13: 13 = 6 remainder 1, 6 = 3 remainder 0, 3 = 1 remainder 1, 1 = 0 remainder 1, so 13 = 1101."
+      },
+      {
+        "question": "How does binary addition work?",
+        "answer": "Add column by column from the right. 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 0 with a carry of 1, and 1 + 1 + 1 = 1 with a carry of 1."
+      },
+      {
+        "question": "Can this calculator convert hexadecimal and octal?",
+        "answer": "Yes. In Base Converter mode you can enter a decimal, binary, hexadecimal or octal integer and see it in all four bases."
+      }
+    ]
+  },
+  "/math/calculators/comparing-fractions-calculator": {
+    "title": "Compare Fractions Calculator: Which Fraction Is Bigger?",
+    "description": "Compare several fractions, including ones with unlike denominators, and see which is bigger, with a sorted order and step-by-step working. Free online.",
+    "keywords": [
+      "compare fractions calculator",
+      "comparing fractions with unlike denominators",
+      "which fraction is bigger calculator",
+      "order fractions calculator"
+    ],
+    "summary": "To compare fractions with unlike denominators, rewrite them with a common denominator or compare their decimal values. This compare fractions calculator does it for you and shows the fractions ranked from smallest to largest.",
+    "aboutHeading": "Compare Fractions Calculator: Which Fraction Is Bigger?",
+    "overview": [
+      "When fractions have the same denominator, the one with the larger numerator is bigger. With unlike denominators you first need to put them on equal terms. This compare fractions calculator takes a list of fractions, works out their order and displays the comparison result, the sorted expression and the ranked order from smallest to largest.",
+      "The step-by-step resolution lists each fraction with its decimal value, finds the least common denominator of all the denominators, rewrites every fraction with that denominator and then compares the new numerators.",
+      "The live concepts visualiser draws each fraction as a pie or a bar, which makes it easy to see why, for example, 2/3 is larger than 3/5 even though 3/5 has the larger numerator and denominator."
+    ],
+    "howToHeading": "How to Compare Fractions with This Calculator",
+    "howTo": [
+      "Choose the 2, 3 or 4 fractions tab, then enter the numerator and denominator of each fraction.",
+      "Press Compare.",
+      "Read the comparison result and the sorted expression.",
+      "Check the ranked order, which lists the fractions from smallest to largest.",
+      "Open the step-by-step resolution and use Pie View or Bar View to visualise the sizes."
+    ],
+    "exampleHeading": "Worked Example: Which Is Bigger, 2/3 or 3/5?",
+    "example": [
+      "Enter 2/3 and 3/5 and press Compare.",
+      "The least common denominator of 3 and 5 is 15. 2/3 = 10/15 and 3/5 = 9/15.",
+      "Because 10/15 is greater than 9/15, 2/3 is bigger than 3/5.",
+      "Cross-multiplication gives the same answer: 2 x 5 = 10 and 3 x 3 = 9, and 10 > 9, so 2/3 > 3/5. As decimals, 2/3 is about 0.667 and 3/5 is 0.6."
+    ],
+    "featuresHeading": "Compare Fractions Calculator Features",
+    "features": [
+      "Compare fractions with like or unlike denominators.",
+      "Sorted expression and ranked order from smallest to largest.",
+      "Step-by-step resolution of the comparison.",
+      "Pie and bar visualisations of each fraction."
+    ],
+    "tipsHeading": "Tips for Comparing Fractions",
+    "tips": [
+      "Do not compare numerators alone when denominators differ; 3/5 is not bigger than 2/3 just because 3 is bigger than 2.",
+      "For two fractions, cross-multiplication is usually the quickest manual check.",
+      "Fractions that are equal in value, such as 1/2 and 2/4, rank the same."
+    ],
+    "faqHeading": "Compare Fractions Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do you compare fractions with unlike denominators?",
+        "answer": "Rewrite the fractions with a common denominator and compare the numerators, or cross-multiply and compare the products. For 2/3 and 3/5: 2 x 5 = 10 and 3 x 3 = 9, so 2/3 is larger."
+      },
+      {
+        "question": "Can I order more than two fractions?",
+        "answer": "Yes. Enter all the fractions you want to compare, and the calculator shows them ranked from smallest to largest."
+      },
+      {
+        "question": "Which is bigger, 3/4 or 5/6?",
+        "answer": "5/6. With a common denominator of 12, 3/4 = 9/12 and 5/6 = 10/12, so 5/6 is larger."
+      },
+      {
+        "question": "Can I compare fractions by converting them to decimals?",
+        "answer": "Yes. Divide each numerator by its denominator and compare the decimals. For example, 3/4 = 0.75 and 5/6 is about 0.833."
+      }
+    ]
+  },
+  "/math/calculators/decimal-to-fraction-calculator": {
+    "title": "Decimal to Fraction Calculator (Terminating & Repeating)",
+    "description": "Convert any terminating or repeating decimal to a simplified fraction or mixed number with step-by-step work. Free online decimal to fraction converter.",
+    "keywords": [
+      "decimal to fraction calculator",
+      "decimal to fraction converter",
+      "convert decimals to fractions calculator",
+      "repeating decimal to fraction calculator",
+      "convert decimal to fraction with steps",
+      "0.75 as a fraction"
+    ],
+    "summary": "Convert any terminating or repeating decimal into a simplified fraction or mixed number with full step-by-step working—free online with no signup. Supports negative decimals, repeating digits, and visual fraction bars.",
+    "aboutHeading": "How to Convert Terminating and Repeating Decimals to Fractions",
+    "overview": [
+      "A terminating decimal such as 0.75 can be written as a fraction by placing the digits after the decimal point over 10, 100, 1000 and so on, depending on how many decimal places there are, and then reducing the fraction. The decimal to fraction calculator counts the decimal places, builds that fraction, divides the numerator and denominator by their greatest common divisor and, when the value is greater than 1, also shows the mixed number.",
+      "Repeating decimals need a different approach. Turn on Repeating Decimal (Recurring)? and enter the non-repeating part, meaning the digits before the repeat begins, and the repeating period. For 0.1666..., the non-repeating part is 0.1 and the repeating period is 6. The calculator then applies the algebraic method, where the number is multiplied by powers of 10 and one equation is subtracted from another to remove the repeating tail.",
+      "Alongside the fraction form, the conversion details show the decimal form and the percentage form. The visualiser places the value on a number line or shades a pie to show the fractional part.",
+      "Switch on the Repeating Decimal mode whenever you need to convert recurring decimals like 0.333... or 0.1666... using exact algebraic reduction. Working with improper fractions next? Continue with our [Improper Fraction to Mixed Number Calculator](/math/calculators/improper-fraction-to-mixed-calculator) or [Compare Fractions Calculator](/math/calculators/comparing-fractions-calculator)."
+    ],
+    "howToHeading": "How to Use the Decimal to Fraction Converter",
+    "howTo": [
+      "For a terminating decimal, type the value in Decimal Value, for example 0.375 or 2.6.",
+      "For a repeating decimal, switch on Repeating Decimal (Recurring)?, then enter the Non-Repeating Part and the Repeating Period.",
+      "Press Convert to Fraction to see the decimal as a fraction.",
+      "Read the fraction form and, if shown, the mixed number, plus the decimal and percentage forms.",
+      "Follow the algebraic step-by-step working and switch between the Number Line and Pie Shading views."
+    ],
+    "exampleHeading": "Worked Examples: 0.75 and the Repeating Decimal 0.1666...",
+    "example": [
+      "0.75 as a fraction: 0.75 has two decimal places, so write 75/100. The greatest common divisor of 75 and 100 is 25. Dividing both by 25 gives 3/4.",
+      "2.6 as a mixed number: 2.6 = 26/10 = 13/5 = 2 3/5.",
+      "0.1666... as a fraction: let x = 0.1666... Then 10x = 1.666... and 100x = 16.666... Subtracting, 100x - 10x = 16.666... - 1.666..., so 90x = 15 and x = 15/90 = 1/6."
+    ],
+    "featuresHeading": "Decimal to Fraction Calculator Features",
+    "features": [
+      "Terminating decimals converted to fractions in lowest terms.",
+      "Repeating decimals converted with the algebraic method.",
+      "Mixed numbers shown for values greater than 1.",
+      "Decimal, fraction and percentage forms, with number line and pie visualisations."
+    ],
+    "tipsHeading": "Tips for Converting Decimals to Fractions",
+    "tips": [
+      "Enter repeating decimals with the recurring option turned on; typing 0.1667 as a terminating decimal gives a fraction close to, but not equal to, 1/6.",
+      "Trailing zeros do not change the value, so 0.50 and 0.5 give the same fraction.",
+      "Negative decimals are supported and keep their sign in the fraction."
+    ],
+    "faqHeading": "Decimal to Fraction Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is 0.75 as a fraction?",
+        "answer": "0.75 = 75/100, which simplifies to 3/4."
+      },
+      {
+        "question": "How do you convert a repeating decimal to a fraction?",
+        "answer": "Set x equal to the decimal, multiply by powers of 10 so the repeating parts line up, subtract to remove the repeating tail, then solve for x and simplify. For example, 0.333... = 1/3 and 0.1666... = 1/6."
+      },
+      {
+        "question": "Can the result be a mixed number?",
+        "answer": "Yes. If the decimal is greater than 1 and the simplified fraction is improper, the calculator also shows the mixed number, such as 2.6 = 2 3/5."
+      },
+      {
+        "question": "What is 0.125 as a fraction?",
+        "answer": "0.125 = 125/1000, which simplifies to 1/8."
+      },
+      {
+        "question": "How do I use the repeating decimal to fraction calculator mode?",
+        "answer": "Toggle on Repeating Decimal, enter the non-repeating prefix (such as 0.1) and the repeating digits (such as 6 for 0.1666...), and the calculator solves the exact simplified fraction (1/6) with every algebraic step shown."
+      },
+      {
+        "question": "How does a decimal to fraction converter simplify the result?",
+        "answer": "After writing the decimal over a power of 10 (or 9s for repeating decimals), it computes the Greatest Common Divisor (GCD) of the numerator and denominator and divides both to reach lowest terms."
+      }
+    ],
+    "h1": "Decimal to Fraction Calculator"
+  },
+  "/math/calculators/lcd-calculator": {
+    "title": "LCD Calculator: Least Common Denominator with Steps",
+    "description": "Find the least common denominator of two to four fractions, with steps, and see the equivalent fractions rewritten with that denominator. Free online.",
+    "keywords": [
+      "lcd calculator",
+      "least common denominator calculator",
+      "lcd of fractions calculator",
+      "lcd with steps"
+    ],
+    "summary": "The least common denominator (LCD) of a set of fractions is the least common multiple of their denominators. This LCD calculator finds it for two to four fractions and rewrites each fraction with that denominator.",
+    "aboutHeading": "LCD Calculator: Least Common Denominator of Fractions with Steps",
+    "overview": [
+      "Adding, subtracting or comparing fractions is much easier once they share a denominator. The least common denominator is the smallest number that all the denominators divide into, which is the least common multiple of those denominators. This LCD calculator finds that value and then shows the equivalent fractions, each rewritten so its denominator equals the LCD.",
+      "Use Add Fraction to include more fractions, up to four in total. The step-by-step LCD resolution explains how the LCD was found and how each numerator was scaled by the same factor as its denominator.",
+      "The equivalent subdivision visualiser draws the original fractions and the equivalent fractions as pies or bars. Each equivalent shape is divided into the same number of equal parts, while the shaded portion of each shape stays the same, which shows why the rewritten fractions have equal value."
+    ],
+    "howToHeading": "How to Find the Least Common Denominator",
+    "howTo": [
+      "Enter the numerator and denominator of the first two fractions.",
+      "Press Add Fraction to add a third or fourth fraction if needed.",
+      "Press Calculate LCD.",
+      "Read the lowest common denominator and the list of equivalent fractions.",
+      "Open the step-by-step LCD resolution and compare the original and equivalent shapes in Pie View or Bar View."
+    ],
+    "exampleHeading": "Worked Example: LCD of 1/4, 1/6 and 1/8",
+    "example": [
+      "Enter 1/4 and 1/6, press Add Fraction and enter 1/8, then press Calculate LCD.",
+      "Multiples of 4: 4, 8, 12, 16, 20, 24. Multiples of 6: 6, 12, 18, 24. Multiples of 8: 8, 16, 24.",
+      "The smallest number in all three lists is 24, so the LCD is 24.",
+      "Equivalent fractions: 1/4 = 6/24, 1/6 = 4/24 and 1/8 = 3/24. Now the fractions can be added: 6/24 + 4/24 + 3/24 = 13/24."
+    ],
+    "featuresHeading": "LCD Calculator Features",
+    "features": [
+      "Least common denominator for two to four fractions.",
+      "Equivalent fractions rewritten with the LCD as denominator.",
+      "Step-by-step LCD resolution.",
+      "Pie and bar visualisations comparing original and equivalent fractions."
+    ],
+    "tipsHeading": "Tips for Using the LCD",
+    "tips": [
+      "The LCD is never smaller than the largest denominator.",
+      "If one denominator is a multiple of all the others, it is the LCD, for example the LCD of 1/3 and 1/6 is 6.",
+      "Once fractions share the LCD, add or subtract only the numerators and keep the denominator."
+    ],
+    "faqHeading": "LCD Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the least common denominator?",
+        "answer": "It is the smallest positive number that is a multiple of every denominator in a set of fractions. For 1/4 and 1/6, the LCD is 12."
+      },
+      {
+        "question": "How is the LCD related to the LCM?",
+        "answer": "The LCD of a set of fractions is the least common multiple (LCM) of their denominators."
+      },
+      {
+        "question": "What is the LCD of 1/3, 1/4 and 1/5?",
+        "answer": "60, because 60 is the smallest number divisible by 3, 4 and 5. The equivalent fractions are 20/60, 15/60 and 12/60."
+      },
+      {
+        "question": "How many fractions can I enter?",
+        "answer": "You can enter between two and four fractions."
+      }
+    ]
+  },
+  "/math/calculators/fraction-to-percent-calculator": {
+    "title": "Fraction to Percent Calculator with Steps",
+    "description": "Convert any fraction or mixed number to a percentage with the formula and steps shown, plus decimal form and pie, bar and dial visuals. Free online.",
+    "keywords": [
+      "fraction to percent calculator",
+      "convert fraction to percentage with steps",
+      "3/8 as a percentage",
+      "fraction to percent formula"
+    ],
+    "summary": "To convert a fraction to a percent, divide the numerator by the denominator and multiply by 100. This fraction to percent calculator does that for simple fractions, mixed numbers and whole numbers, and shows each step.",
+    "aboutHeading": "Fraction to Percent Calculator with Steps for Fractions and Mixed Numbers",
+    "overview": [
+      "The fraction to percent formula is (numerator / denominator) x 100. This calculator applies it to three input types: a simple fraction, a mixed number and a whole number. For a mixed number, the whole number and the fraction portion are combined into an improper fraction before dividing.",
+      "The conversion results show the input value, the percentage form and the decimal form. The step-by-step mathematical resolution writes out the division and the multiplication by 100, so you can copy the method for homework.",
+      "Visual aids include a percent dial, plus pie and bar views that shade the fraction, which helps connect the fraction, its decimal value and its percentage."
+    ],
+    "howToHeading": "How to Convert a Fraction to a Percentage",
+    "howTo": [
+      "Choose Simple Fraction, Mixed Number or Whole.",
+      "Enter the numerator and denominator, and the whole number if you chose Mixed Number.",
+      "Press Convert to Percent.",
+      "Read the percentage form and the decimal form.",
+      "Use the step-by-step resolution and the percent dial, pie or bar views to check the result."
+    ],
+    "exampleHeading": "Worked Examples: 3/8 and 2 1/4 as Percentages",
+    "example": [
+      "3/8 as a percentage: divide 3 by 8 to get 0.375, then multiply by 100. 0.375 x 100 = 37.5%.",
+      "2 1/4 as a percentage: convert to an improper fraction, 2 1/4 = 9/4. Then 9 / 4 = 2.25, and 2.25 x 100 = 225%.",
+      "5/6 as a percentage: 5 / 6 = 0.8333..., so the percentage is about 83.33%."
+    ],
+    "featuresHeading": "Fraction to Percent Calculator Features",
+    "features": [
+      "Simple fractions, mixed numbers and whole numbers converted to percentages.",
+      "Percentage and decimal forms shown together.",
+      "Step-by-step mathematical resolution.",
+      "Percent dial, pie view and bar view."
+    ],
+    "tipsHeading": "Tips for Fraction to Percent Conversions",
+    "tips": [
+      "A fraction greater than 1 gives a percentage greater than 100%, such as 5/4 = 125%.",
+      "If the division does not end, round the percentage to a sensible number of decimal places.",
+      "The denominator cannot be zero."
+    ],
+    "faqHeading": "Fraction to Percent Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the fraction to percent formula?",
+        "answer": "Percentage = (numerator / denominator) x 100. For 3/8, 3 / 8 = 0.375 and 0.375 x 100 = 37.5%."
+      },
+      {
+        "question": "What is 3/8 as a percentage?",
+        "answer": "3/8 = 37.5%."
+      },
+      {
+        "question": "How do I convert a mixed number to a percentage?",
+        "answer": "Turn it into an improper fraction first. For 1 1/2, that is 3/2, and 3 / 2 x 100 = 150%."
+      },
+      {
+        "question": "What is 1/3 as a percentage?",
+        "answer": "1/3 is about 33.33%, because 1 / 3 = 0.3333..."
+      }
+    ]
+  },
+  "/math/calculators/improper-fraction-to-mixed-calculator": {
+    "title": "Improper Fraction to Mixed Number Calculator with Steps",
+    "description": "Convert improper fractions to mixed numbers free online with step-by-step division, formula breakdown, and visual pie/bar models. No signup required.",
+    "keywords": [
+      "improper fraction to mixed number calculator",
+      "improper fraction calculator",
+      "how to convert improper fraction into mixed fraction calculator",
+      "improper fractions to mixed numbers calculator",
+      "improper fraction formula calculator",
+      "convert improper fraction to mixed number with steps",
+      "7/3 as a mixed number",
+      "mixed number converter"
+    ],
+    "summary": "Convert any improper fraction into a simplified mixed number with step-by-step long division, quotient and remainder breakdown, and visual pie or bar charts—free online with no signup.",
+    "aboutHeading": "Improper Fraction to Mixed Number Formula and Steps",
+    "overview": [
+      "An improper fraction has a numerator that is greater than or equal to its denominator, such as 7/3. A mixed number writes the same value as a whole number plus a proper fraction, such as 2 1/3. This calculator takes the numerator and denominator of an improper fraction and returns the mixed number form, written as a b/c, together with a \"Read as\" line in the form \"2 and 1/3\".",
+      "The step-by-step mathematical resolution shows the division: how many times the denominator fits into the numerator, and what is left over. If the numerator divides evenly, the result is a whole number.",
+      "The live mixed number visualiser shows the improper fraction shape and the mixed representation as pies or bars, so you can see that, for example, 7/3 fills two whole circles and one third of a third circle.",
+      "Whenever the numerator is greater than or equal to the denominator, dividing numerator by denominator gives the whole number (quotient) and leftover numerator (remainder) over the original denominator. You can also convert decimals with our [Decimal to Fraction Calculator](/math/calculators/decimal-to-fraction-calculator) or rank fractions with the [Compare Fractions Calculator](/math/calculators/comparing-fractions-calculator)."
+    ],
+    "howToHeading": "How to Convert an Improper Fraction to a Mixed Number",
+    "howTo": [
+      "Enter the numerator and denominator of the improper fraction as positive whole numbers.",
+      "Press Convert to Mixed Number.",
+      "Read the mixed number form and the \"Read as\" line.",
+      "Follow the step-by-step resolution to see the division and remainder.",
+      "Use Pie View or Bar View to visualise the mixed number."
+    ],
+    "exampleHeading": "Worked Example: 7/3 as a Mixed Number",
+    "example": [
+      "Enter numerator 7 and denominator 3, then press Convert to Mixed Number.",
+      "Divide 7 by 3: 3 goes into 7 twice, because 2 x 3 = 6.",
+      "The remainder is 7 - 6 = 1, which becomes the numerator of the fraction part.",
+      "So 7/3 = 2 1/3, read as \"2 and 1/3\"."
+    ],
+    "featuresHeading": "Improper to Mixed Number Calculator Features",
+    "features": [
+      "Converts improper fractions to mixed numbers or whole numbers.",
+      "Shows the result in a b/c form with a plain-English reading.",
+      "Step-by-step division with quotient and remainder.",
+      "Pie and bar visualisations of the improper fraction and mixed representation."
+    ],
+    "tipsHeading": "Tips for Mixed Numbers",
+    "tips": [
+      "If the remainder is 0, the improper fraction equals a whole number, such as 8/4 = 2.",
+      "If the numerator is smaller than the denominator, the fraction is already proper and has no whole-number part.",
+      "Only positive whole numbers are accepted as inputs."
+    ],
+    "faqHeading": "Improper Fraction to Mixed Number FAQs",
+    "faqs": [
+      {
+        "question": "What is 7/3 as a mixed number?",
+        "answer": "7/3 = 2 1/3, because 7 divided by 3 is 2 with a remainder of 1."
+      },
+      {
+        "question": "How do you convert an improper fraction to a mixed number?",
+        "answer": "Divide the numerator by the denominator. The whole-number quotient becomes the whole part, the remainder becomes the new numerator, and the denominator stays the same."
+      },
+      {
+        "question": "What is 11/4 as a mixed number?",
+        "answer": "11/4 = 2 3/4, because 4 goes into 11 twice (8) with a remainder of 3."
+      },
+      {
+        "question": "How do you turn a mixed number back into an improper fraction?",
+        "answer": "Multiply the whole number by the denominator, add the numerator, and keep the denominator. For 2 1/3: 2 x 3 + 1 = 7, so 7/3."
+      },
+      {
+        "question": "What is the improper fraction to mixed number formula?",
+        "answer": "Divide the numerator (N) by the denominator (D): Whole Number = floor(N ÷ D), New Numerator = N mod D (the remainder), and Denominator stays D. Then simplify the fractional part if needed."
+      },
+      {
+        "question": "Can you convert a proper fraction to a mixed number?",
+        "answer": "No—a proper fraction has a numerator smaller than its denominator (value less than 1), so its whole-number part is 0. Mixed numbers only represent values greater than 1 (improper fractions)."
+      }
+    ],
+    "h1": "Improper Fraction to Mixed Number Calculator"
+  },
+  "/math/calculators/percent-to-fraction-calculator": {
+    "title": "Percent to Fraction Calculator with Steps",
+    "description": "Convert any percentage, including decimals, to a fraction in simplest form with step-by-step working and proportion visuals. Free online.",
+    "keywords": [
+      "percent to fraction calculator",
+      "convert percent to fraction with steps",
+      "12.5 percent as a fraction",
+      "percentage to fraction in simplest form"
+    ],
+    "summary": "To convert a percent to a fraction, write the percentage over 100 and simplify. This percent to fraction calculator does that for whole and decimal percentages and shows the simplified fraction with each step.",
+    "aboutHeading": "Percent to Fraction Calculator with Steps and Simplest Form",
+    "overview": [
+      "Percent means \"per hundred\", so any percentage can be written as a fraction with denominator 100. The percent to fraction calculator takes the percentage you enter, writes it over 100, clears any decimal places by multiplying the top and bottom by 10 for each decimal place, and then reduces the fraction by dividing by the greatest common divisor.",
+      "You can type the percentage or use the tactile number pad. Decimal percentages such as 12.5 are accepted, and so are negative percentages.",
+      "The conversion results show the input percentage, its decimal equivalent and the simplified fraction, and note whether the greatest common divisor is 1, meaning the fraction was already in simplest form. The live proportion visualisers show the proportion as a pie or bar, and a percentage dial shows the input."
+    ],
+    "howToHeading": "How to Convert a Percent to a Fraction",
+    "howTo": [
+      "Type the percentage in the Percent field, or use the number pad.",
+      "Press Convert to Fraction.",
+      "Read the simplified fraction and the decimal equivalent.",
+      "Follow the step-by-step mathematical resolution to see how the fraction was reduced.",
+      "Use Pie View or Bar View to see the proportion."
+    ],
+    "exampleHeading": "Worked Examples: 12.5% and 45% as Fractions",
+    "example": [
+      "12.5% as a fraction: write 12.5/100. Multiply top and bottom by 10 to remove the decimal: 125/1000. The greatest common divisor of 125 and 1000 is 125, so 125/1000 = 1/8.",
+      "45% as a fraction: 45/100. The greatest common divisor of 45 and 100 is 5, so 45/100 = 9/20.",
+      "60% as a fraction: 60/100 = 3/5."
+    ],
+    "featuresHeading": "Percent to Fraction Calculator Features",
+    "features": [
+      "Whole-number and decimal percentages converted to fractions.",
+      "Fractions reduced to simplest form using the greatest common divisor.",
+      "Decimal equivalent shown next to the fraction.",
+      "Step-by-step resolution, percentage dial and pie or bar visualisers."
+    ],
+    "tipsHeading": "Tips for Percent to Fraction Conversions",
+    "tips": [
+      "Always simplify at the end; 50/100 is correct but 1/2 is the simplest form.",
+      "Percentages over 100 give improper fractions, such as 150% = 3/2.",
+      "For a repeating decimal percentage, rounding the input will give a close but not exact fraction."
+    ],
+    "faqHeading": "Percent to Fraction Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is 12.5 percent as a fraction?",
+        "answer": "12.5% = 12.5/100 = 125/1000 = 1/8."
+      },
+      {
+        "question": "How do you convert a percentage to a fraction in simplest form?",
+        "answer": "Write the percentage over 100, remove any decimal point by multiplying numerator and denominator by a power of 10, then divide both by their greatest common divisor."
+      },
+      {
+        "question": "What is 33% as a fraction?",
+        "answer": "33% = 33/100, which is already in simplest form because 33 and 100 share no common factor."
+      },
+      {
+        "question": "Can I convert a percentage greater than 100 to a fraction?",
+        "answer": "Yes. For example, 125% = 125/100 = 5/4."
+      }
+    ]
+  },
+  "/math/calculators/sse-calculator": {
+    "title": "Sum of Squared Errors (SSE) Calculator with Steps",
+    "description": "Calculate the sum of squared errors (residual sum of squares) from actual and predicted values, with a table of each error and MSE and RMSE. Free.",
+    "keywords": [
+      "sum of squared errors calculator",
+      "sse calculator statistics",
+      "residual sum of squares calculator",
+      "how to calculate sse by hand"
+    ],
+    "summary": "The sum of squared errors (SSE), also called the residual sum of squares, adds up the squared differences between observed values and predicted values. This SSE calculator computes it from two lists of numbers and shows each residual in a table.",
+    "aboutHeading": "Sum of Squared Errors (SSE) Calculator with Residual Table",
+    "overview": [
+      "SSE measures how far a model's predictions are from the observed data: SSE = sum of (y - y-hat)^2. Squaring the residuals makes every error positive and gives more weight to large misses. This calculator takes the actual data points (y) and the predicted values (y-hat), which you can paste separated by commas, spaces or new lines, as long as both lists have the same length.",
+      "The results show the observation count, the sum of squared errors, the mean squared error (MSE = SSE / n) and the root mean squared error (RMSE, the square root of MSE). The tabular breakdown lists each point with its error (y - y-hat) and squared error (y - y-hat)^2, ending with the sum of squares, so you can check the calculation by hand.",
+      "The live residual error scatter plot draws the actual and predicted values and the residual for each point, which helps you see which observations contribute most to the total error."
+    ],
+    "howToHeading": "How to Calculate the Sum of Squared Errors",
+    "howTo": [
+      "Paste or type the actual data points (y), separated by commas, spaces or line breaks.",
+      "Paste or type the predicted values (y-hat) in the same order and with the same number of values.",
+      "Press Calculate SSE.",
+      "Read the SSE, MSE, RMSE and observation count.",
+      "Use the tabular breakdown to see each error and squared error, and the scatter plot to see the residuals."
+    ],
+    "exampleHeading": "Worked Example: SSE by Hand",
+    "example": [
+      "Actual values: 2, 4, 6, 8. Predicted values: 1.5, 3.5, 5.5, 7.5.",
+      "Errors (y - y-hat): 0.5, 0.5, 0.5, 0.5.",
+      "Squared errors: 0.25, 0.25, 0.25, 0.25.",
+      "SSE = 0.25 + 0.25 + 0.25 + 0.25 = 1. With 4 observations, MSE = 1 / 4 = 0.25 and RMSE = 0.5."
+    ],
+    "featuresHeading": "SSE Calculator Features",
+    "features": [
+      "Sum of squared errors for lists of any matching length.",
+      "Mean squared error and root mean squared error.",
+      "Table of each point, error and squared error.",
+      "Residual scatter plot of actual versus predicted values."
+    ],
+    "tipsHeading": "Tips for Calculating SSE",
+    "tips": [
+      "Keep the actual and predicted lists in the same order, because each actual value is compared with the predicted value in the same position.",
+      "Both lists must contain the same number of values.",
+      "A smaller SSE means predictions are closer to the observed values, but SSE grows with the number of observations, so use MSE or RMSE to compare data sets of different sizes."
+    ],
+    "faqHeading": "SSE Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the sum of squared errors?",
+        "answer": "SSE is the sum of the squared differences between observed values and predicted values: SSE = sum of (y - y-hat)^2. It is also called the residual sum of squares."
+      },
+      {
+        "question": "What is the difference between SSE, MSE and RMSE?",
+        "answer": "SSE is the total of the squared residuals. MSE is SSE divided by the number of observations. RMSE is the square root of MSE and is in the same units as the data."
+      },
+      {
+        "question": "How do I calculate SSE by hand?",
+        "answer": "For each observation, subtract the predicted value from the actual value, square the result, then add all the squared values together."
+      },
+      {
+        "question": "Can residuals be negative?",
+        "answer": "Yes, a residual is negative when the prediction is higher than the actual value, but squaring makes every term in the SSE positive."
+      }
+    ]
+  },
+  "/math/calculators/comparing-decimals-calculator": {
+    "title": "Compare Decimals Calculator: Which Decimal Is Greater?",
+    "description": "Compare up to four decimals side by side with place-value alignment and see which is greater, sorted ascending or descending, with steps. Free online.",
+    "keywords": [
+      "compare decimals calculator",
+      "comparing decimals with different lengths",
+      "which decimal is greater",
+      "order decimals calculator"
+    ],
+    "summary": "To compare decimals, line up the decimal points and compare digits from left to right. This compare decimals calculator does that for two, three or four decimals and sorts them from smallest to largest and largest to smallest.",
+    "aboutHeading": "Compare Decimals Calculator: Which Decimal Is Greater?",
+    "overview": [
+      "Decimals with different lengths can be confusing, because a longer decimal is not always larger: 0.45 is greater than 0.405 even though 405 looks bigger than 45. This compare decimals calculator lines the numbers up by place value and compares them digit by digit, starting at the largest place.",
+      "Choose the 2, 3 or 4 decimals tab and enter the values. Negative numbers are supported with the positive/negative toggle. The results show the comparison, the ascending and descending sort orders and the ranked positions from smallest to largest, followed by a step-by-step comparison walkthrough.",
+      "The decimal place alignment visualiser offers a column aligner table, relative bars and a digit-by-digit place value chart, so you can see exactly which place decides the order."
+    ],
+    "howToHeading": "How to Compare Decimals",
+    "howTo": [
+      "Choose the 2, 3 or 4 decimals tab.",
+      "Enter each decimal. Use the positive/negative toggle for negative values.",
+      "Press Compare Decimals.",
+      "Read the ascending and descending orders and the ranked positions.",
+      "Open the step-by-step walkthrough and use the column aligner, relative bars or place value chart to see the comparison."
+    ],
+    "exampleHeading": "Worked Example: Which Is Greater, 0.45 or 0.405?",
+    "example": [
+      "Enter 0.45 and 0.405 on the 2 decimals tab and press Compare Decimals.",
+      "Line up the decimal points. Both numbers have 0 ones and 4 tenths.",
+      "Compare the hundredths: 0.45 has 5 hundredths, while 0.405 has 0 hundredths.",
+      "Because 5 > 0, 0.45 is greater than 0.405. Adding zeros to the end of 0.45 gives 0.450, which makes the comparison clearer: 0.450 > 0.405."
+    ],
+    "featuresHeading": "Compare Decimals Calculator Features",
+    "features": [
+      "Compare two, three or four decimals, including negative decimals.",
+      "Ascending and descending sort orders with ranked positions.",
+      "Step-by-step comparison walkthrough.",
+      "Column aligner, relative bars and digit-by-digit place value chart."
+    ],
+    "tipsHeading": "Tips for Comparing Decimals",
+    "tips": [
+      "Compare place values, not the number of digits.",
+      "Adding trailing zeros does not change a decimal's value and can make alignment easier.",
+      "For negative decimals, the number closer to zero is greater, so -0.3 is greater than -0.7."
+    ],
+    "faqHeading": "Compare Decimals Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do you compare decimals with different lengths?",
+        "answer": "Line up the decimal points, add trailing zeros if needed, and compare digits from left to right until they differ. The number with the larger digit in that place is greater."
+      },
+      {
+        "question": "Which is greater, 0.7 or 0.65?",
+        "answer": "0.7 is greater. Writing it as 0.70, the tenths are 7 and 6, and 7 > 6."
+      },
+      {
+        "question": "How many decimals can I compare at once?",
+        "answer": "Up to four, using the 2, 3 or 4 decimals tabs."
+      },
+      {
+        "question": "How do you order decimals from least to greatest?",
+        "answer": "Compare them by place value and arrange them so each number is less than or equal to the next. The calculator shows this as the ascending sort order."
+      }
+    ]
+  },
+  "/math/calculators/decimal-calculator": {
+    "title": "Decimal Calculator: Add, Subtract, Multiply & Divide Decimals",
+    "description": "Add, subtract, multiply and divide decimals with step-by-step working and a decimal point alignment table. Free online decimal calculator.",
+    "keywords": [
+      "decimal calculator",
+      "add decimals calculator",
+      "multiply decimals calculator",
+      "divide decimals calculator with steps"
+    ],
+    "summary": "This decimal calculator adds, subtracts, multiplies and divides two decimal numbers and shows the working step by step, with the decimal points lined up in a column alignment table.",
+    "aboutHeading": "Decimal Calculator: Add, Subtract, Multiply and Divide Decimals",
+    "overview": [
+      "Decimal arithmetic depends on keeping the decimal points in the right place. When adding or subtracting, the decimal points must be lined up; when multiplying, you count the total decimal places in both numbers; when dividing, you move the decimal point so the divisor becomes a whole number. This decimal calculator performs all four operations on two values and explains the steps.",
+      "Enter Value 1 and Value 2, choose an operator and press Calculate Decimal. The results show the decimal answer and a step-by-step decimal resolution.",
+      "The decimal representation visualiser includes a column aligner and a decimal point column alignment table, with columns labelled from thousands down to ten-thousandths, so you can see how digits line up by place value."
+    ],
+    "howToHeading": "How to Use the Decimal Calculator",
+    "howTo": [
+      "Enter the first decimal in Value 1 and the second in Value 2.",
+      "Choose the operator: add, subtract, multiply or divide.",
+      "Press Calculate Decimal.",
+      "Read the decimal answer and the step-by-step resolution.",
+      "Use the column aligner or alignment table to see the place values."
+    ],
+    "exampleHeading": "Worked Examples: Adding and Multiplying Decimals",
+    "example": [
+      "Add 1.25 and 0.5: line up the decimal points so 1.25 is above 0.50, then add as whole numbers: 125 + 50 = 175. Put the decimal point in the same place to get 1.75.",
+      "Multiply 1.25 by 0.5: multiply 125 x 5 = 625. 1.25 has two decimal places and 0.5 has one, so the answer has three decimal places: 0.625.",
+      "Divide 1.25 by 0.5: multiply both numbers by 10 to make the divisor whole, giving 12.5 / 5 = 2.5."
+    ],
+    "featuresHeading": "Decimal Calculator Features",
+    "features": [
+      "Addition, subtraction, multiplication and division of decimals.",
+      "Step-by-step decimal resolution.",
+      "Column aligner and decimal point alignment table.",
+      "Place value columns from thousands to ten-thousandths."
+    ],
+    "tipsHeading": "Tips for Decimal Arithmetic",
+    "tips": [
+      "When adding or subtracting, line up decimal points, not the last digits.",
+      "When multiplying, the number of decimal places in the answer equals the total decimal places in the two numbers.",
+      "Division by zero is not allowed."
+    ],
+    "faqHeading": "Decimal Calculator FAQs",
+    "faqs": [
+      {
+        "question": "How do you add decimals?",
+        "answer": "Line up the decimal points, add as if the numbers were whole numbers, then place the decimal point in the answer directly below the others. For example, 1.25 + 0.5 = 1.75."
+      },
+      {
+        "question": "How do you multiply decimals?",
+        "answer": "Multiply the numbers without the decimal points, then count the total decimal places in both numbers and place the decimal point that many places from the right. For example, 1.25 x 0.5 = 0.625."
+      },
+      {
+        "question": "How do you divide decimals?",
+        "answer": "Move the decimal point in the divisor to the right until it is a whole number, move the decimal point in the dividend the same number of places, then divide. For example, 1.25 / 0.5 = 12.5 / 5 = 2.5."
+      },
+      {
+        "question": "Can I use negative decimals?",
+        "answer": "Yes, you can type a minus sign in front of a value."
+      }
+    ]
+  },
+  "/math/calculators/derivative-calculator": {
+    "title": "Derivative Calculator with Steps: Power & Product Rules",
+    "description": "Differentiate polynomials, powers, sin, cos, tan, ln and e^x with step-by-step rules, higher-order derivatives up to the 5th, and a tangent plot. Free.",
+    "keywords": [
+      "derivative calculator",
+      "derivative calculator with steps",
+      "derivative rules calculator",
+      "second derivative calculator"
+    ],
+    "summary": "A derivative measures how fast a function changes. This derivative calculator differentiates polynomials and common functions such as sin(x), cos(x), tan(x), ln(x) and e^x, shows the rule used at each step, and can find derivatives up to the 5th order.",
+    "aboutHeading": "Derivative Calculator with Steps: Power Rule, Product Rule and More",
+    "overview": [
+      "The derivative of a function gives its rate of change, and on a graph it is the slope of the tangent line. This derivative calculator takes a function typed with the keyboard or the math helper keypad, differentiates it with respect to the variable you choose (x, y, z or t), and lists the rules applied, such as the power rule, the constant rule, the linear rule and the product rule.",
+      "The Derivative Order menu lets you ask for the 1st through 5th derivative. Each order is differentiated in turn, and the detailed steps show the result of each pass. If you enter a point value, the calculator evaluates the derivative there, which gives the slope of the tangent at that point.",
+      "The derivative curve and tangent plot draws the original function and the tangent line, so you can see the slope visually. Results and steps can be copied with the Copy Details button.",
+      "The calculator recognises specific forms: polynomial terms such as 3x^2, the basic trigonometric functions sin(x), cos(x) and tan(x), ln(x), e^x, and products of two factors such as x*sin(x). Expressions outside these forms, such as composite functions like sin(2x) or quotients, may be returned unchanged, so check the steps when you enter more complex expressions."
+    ],
+    "howToHeading": "How to Use the Derivative Calculator with Steps",
+    "howTo": [
+      "Type the function, for example x^3 + 2*x^2 + x, or build it with the math helper keypad.",
+      "Choose the variable (x, y, z or t) and the derivative order from 1st to 5th.",
+      "Optionally enter a point value to evaluate the derivative at that point.",
+      "Keep \"Show step-by-step differentiation details\" on if you want the working.",
+      "Press Calculate Derivative, then read the result, the steps and the rules, and look at the curve and tangent plot."
+    ],
+    "exampleHeading": "Worked Example: Derivative of x^3 + 2x^2 + x",
+    "example": [
+      "Enter x^3 + 2*x^2 + x, keep the variable as x and the order as 1st Derivative, and press Calculate Derivative.",
+      "Power rule on x^3: bring down the exponent 3 and reduce the power by 1, giving 3x^2.",
+      "Power rule on 2x^2: 2 x 2 = 4, and the power becomes 1, giving 4x.",
+      "The derivative of x is 1. So the derivative is 3x^2 + 4x + 1.",
+      "At x = 2, the slope is 3(4) + 4(2) + 1 = 12 + 8 + 1 = 21."
+    ],
+    "featuresHeading": "Derivative Calculator Features",
+    "features": [
+      "Polynomials, powers, sin(x), cos(x), tan(x), ln(x), e^x and simple products.",
+      "Derivatives from the 1st to the 5th order.",
+      "Step-by-step details with the differentiation rules listed.",
+      "Curve and tangent line plot, math helper keypad and copy button."
+    ],
+    "tipsHeading": "Tips for Differentiation",
+    "tips": [
+      "Use ^ or ** for powers, for example x^3 or x**3, and * for multiplication.",
+      "Check the steps: if a term appears unchanged in the result, the calculator did not recognise its form.",
+      "For a second derivative, choose 2nd Derivative instead of differentiating the result again by hand."
+    ],
+    "faqHeading": "Derivative Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the power rule?",
+        "answer": "The derivative of x^n is n x^(n-1). For example, the derivative of x^3 is 3x^2, and the derivative of 2x^2 is 4x."
+      },
+      {
+        "question": "What is the product rule?",
+        "answer": "The derivative of f times g is f' g + f g'. For example, the derivative of x sin(x) is sin(x) + x cos(x)."
+      },
+      {
+        "question": "Can this calculator find second or higher derivatives?",
+        "answer": "Yes. Choose the derivative order from 1st to 5th, and the calculator differentiates the function that many times, showing each pass."
+      },
+      {
+        "question": "What is the derivative of sin(x), ln(x) and e^x?",
+        "answer": "The derivative of sin(x) is cos(x), the derivative of ln(x) is 1/x, and the derivative of e^x is e^x."
+      },
+      {
+        "question": "Does it handle partial derivatives?",
+        "answer": "You can choose x, y, z or t as the variable, but the calculator differentiates single-variable expressions term by term; it is not designed for multivariable partial derivatives."
+      }
+    ]
+  },
+  "/math/calculators/integral-calculator": {
+    "title": "Integral Calculator with Steps: Definite & Indefinite",
+    "description": "Evaluate definite and indefinite integrals of common functions such as powers of x, sin(x), cos(x), e^x and 1/x, with step-by-step working. Free online.",
+    "keywords": [
+      "integral calculator",
+      "integral calculator with steps",
+      "definite integral calculator",
+      "antiderivative calculator"
+    ],
+    "summary": "An integral finds the antiderivative of a function, and a definite integral gives the signed area under its curve between two limits. This integral calculator handles a set of common functions and shows the antiderivative, the steps and, for definite integrals, the numeric area.",
+    "aboutHeading": "Integral Calculator with Steps for Definite and Indefinite Integrals",
+    "overview": [
+      "Integration reverses differentiation: the antiderivative of a function is a function whose derivative gives back the original. This integral calculator works with a library of common integrals. It recognises powers such as x, x^2, x^3 and x^4, constants, 2x, 3x, 5x and 2x^2, the polynomials x^2 + 3x + 2, x^2 + x + 1 and x^3 + 2x^2 + x, and functions such as sin(x), cos(x), tan(x), sec(x), e^x, e^(2x), 1/x, ln(x), 1/x^2, 1/x^3, sqrt(x) and 1/(1 + x^2).",
+      "Choose Indefinite Integral to get the antiderivative with + C, or Definite Integral and enter the lower limit (a) and upper limit (b) to get the definite area value. The calculator finds the antiderivative, then substitutes the upper and lower limits and subtracts, following the fundamental theorem of calculus.",
+      "The detailed calculation steps show the rule used, such as the power rule, sum rule, constant multiple rule, trigonometric rules or integration by parts for ln(x). For definite integrals, the shaded area visualiser shows the area under the curve between the limits.",
+      "Because the calculator matches the input against its list of supported functions, an expression that is not on the list cannot be integrated and the page reports that it could not calculate the integral or leaves the expression unintegrated. It works with x as the variable in its stored rules."
+    ],
+    "howToHeading": "How to Use the Integral Calculator with Steps",
+    "howTo": [
+      "Type the function to integrate, for example x^2, sin(x) or x^2 + 3*x + 2, or use the math helper keypad.",
+      "Choose Indefinite Integral or Definite Integral.",
+      "For a definite integral, enter the lower boundary limit (a) and upper boundary limit (b).",
+      "Keep the step-by-step option on to see the working.",
+      "Press Calculate Integral and read the antiderivative, the definite area value if applicable, and the steps."
+    ],
+    "exampleHeading": "Worked Example: Definite Integral of x^2 from 0 to 2",
+    "example": [
+      "Enter x^2, choose Definite Integral, set the lower limit to 0 and the upper limit to 2, and press Calculate Integral.",
+      "Antiderivative: by the power rule, the integral of x^2 is x^3/3.",
+      "Substitute the limits: F(2) = 8/3 = 2.6667 and F(0) = 0.",
+      "F(2) - F(0) = 2.6667, so the definite integral is 8/3, about 2.6667.",
+      "For the indefinite integral of x^2, the result is x^3/3 + C."
+    ],
+    "featuresHeading": "Integral Calculator Features",
+    "features": [
+      "Indefinite integrals with + C and definite integrals with lower and upper limits.",
+      "Common powers, polynomials, trigonometric, exponential and logarithmic functions from its supported list.",
+      "Step-by-step working with the integration rule named.",
+      "Shaded area visualiser for definite integrals."
+    ],
+    "tipsHeading": "Tips for Using the Integral Calculator",
+    "tips": [
+      "Type functions in the forms the calculator recognises, such as x^2, 3*x or sin(x); spacing is accepted for some polynomials.",
+      "If the result repeats your input or an error appears, the function is outside the supported list.",
+      "Remember + C for indefinite integrals: antiderivatives differ by a constant."
+    ],
+    "faqHeading": "Integral Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the difference between a definite and an indefinite integral?",
+        "answer": "An indefinite integral is the antiderivative, written with + C. A definite integral evaluates the antiderivative at an upper and a lower limit and subtracts, giving a number that represents signed area."
+      },
+      {
+        "question": "What is the integral of x^2?",
+        "answer": "The indefinite integral of x^2 is x^3/3 + C. From 0 to 2, the definite integral is 8/3, about 2.6667."
+      },
+      {
+        "question": "What is the integral of sin(x) and cos(x)?",
+        "answer": "The integral of sin(x) is -cos(x) + C, and the integral of cos(x) is sin(x) + C."
+      },
+      {
+        "question": "Why does the calculator say it could not calculate the integral?",
+        "answer": "The calculator integrates a fixed list of common functions. If your expression is not one of them, it cannot find the antiderivative."
+      }
+    ]
+  },
+  "/math/calculators/sig-fig-calculator": {
+    "title": "Significant Figures Calculator: Count & Round Sig Figs",
+    "description": "Count the significant figures in any number with digit-by-digit rule explanations, or round a number to a target number of sig figs. Free online.",
+    "keywords": [
+      "significant figures calculator",
+      "sig fig calculator",
+      "round to significant figures calculator",
+      "counting significant figures rules"
+    ],
+    "summary": "Significant figures are the digits in a number that carry meaning about its precision. This significant figures calculator counts them with a digit-by-digit explanation of the rules, and can round a number to a chosen number of significant figures.",
+    "aboutHeading": "Significant Figures Calculator: Count and Round Sig Figs",
+    "overview": [
+      "Counting significant figures depends on where the zeros are. Non-zero digits always count, zeros between non-zero digits count, leading zeros never count, trailing zeros after a decimal point count, and trailing zeros in a whole number without a decimal point are ambiguous. This calculator applies those rules and marks each digit as significant or not significant, with the rule that applies to it.",
+      "Count Sig Figs mode shows the original number, how many significant figures it has, the digit-by-digit significance breakdown and the rules applied. Round to Sig Figs mode takes a number and a target from 1 to 15 significant figures and returns the rounded result with steps.",
+      "Quick presets such as 3.14159, 0.00450 and 100 let you see how the rules treat different kinds of zeros."
+    ],
+    "howToHeading": "How to Count or Round Significant Figures",
+    "howTo": [
+      "Choose Count Sig Figs or Round to Sig Figs.",
+      "Enter the number, or pick a quick preset.",
+      "For rounding, enter the target number of significant figures (1 to 15).",
+      "Read the result: the count of significant figures, or the rounded number.",
+      "Check the digit-by-digit breakdown and the rules applied to understand why each digit counts or does not."
+    ],
+    "exampleHeading": "Worked Examples: Counting and Rounding Sig Figs",
+    "example": [
+      "0.00450: the leading zeros are placeholders and do not count. The digits 4 and 5 count, and the trailing zero after the decimal point counts because it shows precision. So 0.00450 has 3 significant figures.",
+      "100: without a decimal point, the trailing zeros are ambiguous, and the calculator treats them as not significant by default, giving 1 significant figure. Writing 100. with a decimal point would make all three digits significant.",
+      "Round 3.14159 to 3 significant figures: the first three significant digits are 3, 1 and 4, and the next digit is 1, so it rounds to 3.14."
+    ],
+    "featuresHeading": "Significant Figures Calculator Features",
+    "features": [
+      "Count significant figures with each digit labelled significant or not significant.",
+      "Round to between 1 and 15 significant figures.",
+      "Rules applied listed step by step.",
+      "Quick presets for common examples."
+    ],
+    "tipsHeading": "Tips for Significant Figures",
+    "tips": [
+      "Leading zeros are never significant, even after a decimal point.",
+      "A trailing zero after a decimal point is significant, so 2.50 has 3 significant figures.",
+      "Use scientific notation to show significant trailing zeros in whole numbers, for example 1.00 x 10^2 for 100 with 3 significant figures."
+    ],
+    "faqHeading": "Significant Figures Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What are the rules for counting significant figures?",
+        "answer": "All non-zero digits are significant. Zeros between non-zero digits are significant. Leading zeros are not significant. Trailing zeros after a decimal point are significant. Trailing zeros in a whole number without a decimal point are ambiguous."
+      },
+      {
+        "question": "How many significant figures does 0.00450 have?",
+        "answer": "Three: 4, 5 and the trailing 0. The leading zeros only place the decimal point."
+      },
+      {
+        "question": "How do you round to a number of significant figures?",
+        "answer": "Count from the first non-zero digit to the required number of significant digits, then look at the next digit. Round up if it is 5 or more and leave the digit unchanged otherwise, replacing dropped digits with zeros where needed to keep place value."
+      },
+      {
+        "question": "How many significant figures does 100 have?",
+        "answer": "Without a decimal point it is ambiguous and could be 1, 2 or 3. This calculator treats trailing zeros in a whole number without a decimal point as not significant, so it reports 1."
+      }
+    ]
+  },
+  "/math/calculators/percent-error-calculator": {
+    "title": "Percent Error Calculator: Absolute & Percentage Error with Steps",
+    "description": "Calculate percent error and absolute error between experimental and theoretical values, with the formula worked step by step. Free online.",
+    "keywords": [
+      "percent error calculator",
+      "percent error formula calculator",
+      "absolute error and percent error calculator",
+      "percent difference vs percent error"
+    ],
+    "summary": "Percent error compares a measured (experimental) value with an accepted (theoretical) value: percent error = |experimental - theoretical| / |theoretical| x 100%. This calculator works it out and shows the absolute error and each step.",
+    "aboutHeading": "Percent Error Calculator: Absolute and Percentage Error with Steps",
+    "overview": [
+      "In science labs, percent error tells you how close an experimental result is to the accepted or theoretical value. This percent error calculator takes the experimental value (E) and the theoretical value (T) and returns the absolute error, which is the absolute difference |E - T|, and the percent error.",
+      "The step-by-step resolution writes the formula, substitutes your values, shows the absolute difference, divides by the absolute theoretical value and multiplies by 100. Using absolute values means the percent error is never negative, whether the measurement was too high or too low.",
+      "The theoretical value cannot be zero, because the formula divides by it."
+    ],
+    "howToHeading": "How to Calculate Percent Error",
+    "howTo": [
+      "Enter your measured result as the Experimental Value (E).",
+      "Enter the accepted or expected result as the Theoretical Value (T).",
+      "Press Calculate to get the absolute and percent error.",
+      "Read the absolute error and the percent error.",
+      "Follow the step-by-step resolution to see the formula with your numbers."
+    ],
+    "exampleHeading": "Worked Example: Experimental 85, Theoretical 100",
+    "example": [
+      "Enter 85 as the experimental value and 100 as the theoretical value, then press Calculate.",
+      "Absolute error = |85 - 100| = |-15| = 15.",
+      "Percent error = 15 / |100| x 100% = 0.15 x 100% = 15%.",
+      "So the measurement is 15% away from the accepted value."
+    ],
+    "featuresHeading": "Percent Error Calculator Features",
+    "features": [
+      "Absolute error between experimental and theoretical values.",
+      "Percent error using the standard absolute-value formula.",
+      "Step-by-step resolution with the formula and substitutions.",
+      "Error message when the theoretical value is zero."
+    ],
+    "tipsHeading": "Tips for Percent Error",
+    "tips": [
+      "Use the accepted or theoretical value as the denominator, not the experimental value.",
+      "Percent error is reported as a positive number; the direction of the error is shown by comparing the two values.",
+      "A smaller percent error means the measurement is closer to the accepted value."
+    ],
+    "faqHeading": "Percent Error Calculator FAQs",
+    "faqs": [
+      {
+        "question": "What is the percent error formula?",
+        "answer": "Percent error = |experimental value - theoretical value| / |theoretical value| x 100%."
+      },
+      {
+        "question": "What is absolute error?",
+        "answer": "Absolute error is the absolute difference between the experimental and theoretical values, |E - T|. For 85 and 100, it is 15."
+      },
+      {
+        "question": "What is the difference between percent error and percent difference?",
+        "answer": "Percent error compares a measurement with an accepted value and divides by the accepted value. Percent difference compares two measurements and usually divides by their average."
+      },
+      {
+        "question": "Can percent error be more than 100%?",
+        "answer": "Yes. If the difference is larger than the theoretical value, for example experimental 250 and theoretical 100, the percent error is 150%."
+      }
+    ]
+  }
 }

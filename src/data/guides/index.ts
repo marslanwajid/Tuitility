@@ -8,6 +8,7 @@ import related from './related.json';
 
 export interface ToolGuide {
   title: string;
+  h1?: string;
   description: string;
   keywords: string[];
   summary: string;

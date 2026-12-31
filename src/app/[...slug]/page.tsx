@@ -193,7 +193,7 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
               <span className="text-slate-600">{toolContent.name}</span>
             </div>
             <h1 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-none font-display flex items-center gap-3.5">
-              <span>{toolContent.name}</span>
+              <span>{guide?.h1 || toolContent.name}</span>
               <FavoriteButton toolUrl={path} />
             </h1>
             <p className="text-sm text-slate-500 font-medium leading-relaxed max-w-xl">

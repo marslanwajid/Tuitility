@@ -152,12 +152,12 @@
     "/finance/calculators/loan-calculator"
   ],
   "/finance/calculators/loan-calculator": [
+    "/finance/calculators/tax-calculator",
+    "/finance/calculators/credit-card-calculator",
     "/finance/calculators/mortgage-calculator",
     "/finance/calculators/amortization-calculator",
     "/finance/calculators/house-affordability-calculator",
-    "/finance/calculators/down-payment-calculator",
-    "/finance/calculators/debt-income-calculator",
-    "/finance/calculators/business-loan-calculator"
+    "/finance/calculators/down-payment-calculator"
   ],
   "/finance/calculators/currency-calculator": [
     "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
@@ -274,12 +274,12 @@
     "/finance/calculators/loan-calculator"
   ],
   "/finance/calculators/debt-income-calculator": [
+    "/finance/calculators/credit-card-calculator",
     "/finance/calculators/mortgage-calculator",
     "/finance/calculators/amortization-calculator",
     "/finance/calculators/house-affordability-calculator",
     "/finance/calculators/down-payment-calculator",
-    "/finance/calculators/rental-property-calculator",
-    "/finance/calculators/loan-calculator"
+    "/finance/calculators/rental-property-calculator"
   ],
   "/finance/calculators/down-payment-calculator": [
     "/finance/calculators/mortgage-calculator",
@@ -406,12 +406,12 @@
     "/health/calculators/calorie-calculator"
   ],
   "/health/calculators/calorie-calculator": [
+    "/health/calculators/water-intake-calculator",
     "/health/calculators/tdee-calculator",
     "/health/calculators/calorie-burn-calculator",
     "/health/calculators/weight-loss-calculator",
     "/health/calculators/weight-gain-calculator",
-    "/health/calculators/dri-calculator",
-    "/health/calculators/bmi-calculator"
+    "/health/calculators/dri-calculator"
   ],
   "/health/calculators/calorie-burn-calculator": [
     "/health/calculators/calorie-calculator",
@@ -502,12 +502,12 @@
     "/utility-tools/image-tools/gif-compressor"
   ],
   "/utility-tools/image-tools/image-converter": [
+    "/utility-tools/image-tools/gif-background-remover",
+    "/utility-tools/converter-tools/qr-code-scanner",
     "/utility-tools/image-tools/image-to-webp-converter",
     "/utility-tools/image-tools/aspect-ratio-converter",
     "/utility-tools/exif-data-remover",
-    "/utility-tools/image-tools/color-blindness-simulator",
-    "/utility-tools/converter-tools/pdf-to-image-converter",
-    "/utility-tools/image-tools/gif-background-remover"
+    "/utility-tools/image-tools/color-blindness-simulator"
   ],
   "/utility-tools/word-counter": [
     "/utility-tools/diff-checker",
@@ -519,14 +519,12 @@
     "/utility-tools/token-counter"
   ],
   "/utility-tools/diff-checker": [
+    "/utility-tools/converter-tools/code-to-svg-converter",
+    "/utility-tools/markdown-file-viewer",
     "/utility-tools/word-counter",
     "/utility-tools/converter-tools/text-case-converter",
     "/utility-tools/genz-translator",
-    "/utility-tools/english-to-ipa-translator",
-    "/utility-tools/morse-code-translator",
-    "/utility-tools/html-to-markdown-converter",
-    "/utility-tools/password-generator",
-    "/utility-tools/token-counter"
+    "/utility-tools/english-to-ipa-translator"
   ],
   "/utility-tools/password-generator": [
     "/utility-tools/qr-code-generator",
@@ -773,15 +771,15 @@
     "/utility-tools/image-tools/gif-compressor"
   ],
   "/knowledge/calculators/gpa-calculator": [
+    "/knowledge/calculators/fuel-calculator",
     "/knowledge/calculators/wpm-calculator",
     "/utility-tools/word-counter",
     "/knowledge/calculators/habit-formation-calculator",
     "/knowledge/calculators/language-level-calculator",
-    "/knowledge/calculators/average-time-calculator",
-    "/knowledge/calculators/age-calculator",
-    "/knowledge/calculators/zodiac-moon-phase"
+    "/knowledge/calculators/average-time-calculator"
   ],
   "/knowledge/calculators/age-calculator": [
+    "/knowledge/calculators/fuel-calculator",
     "/knowledge/calculators/chronological-age-calculator",
     "/knowledge/calculators/zodiac-moon-phase",
     "/knowledge/calculators/wpm-calculator",
