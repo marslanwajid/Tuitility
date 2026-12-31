@@ -90,6 +90,7 @@ Utility tools:
 - [Image to WebP Converter](https://tuitility.vercel.app/utility-tools/image-tools/image-to-webp-converter)
 - [Image Converter](https://tuitility.vercel.app/utility-tools/image-tools/image-converter)
 - [Word Counter](https://tuitility.vercel.app/utility-tools/word-counter)
+- [AI Token Counter](https://tuitility.vercel.app/utility-tools/token-counter)
 - [Password Generator](https://tuitility.vercel.app/utility-tools/password-generator)
 - [QR Code Generator](https://tuitility.vercel.app/utility-tools/qr-code-generator)
 - [OCR PDF Generator](https://tuitility.vercel.app/utility-tools/ocr-pdf-generator)
@@ -115,6 +116,7 @@ Utility tools:
 - [Color Blindness Simulator](https://tuitility.vercel.app/utility-tools/image-tools/color-blindness-simulator)
 - [RGB to Pantone Converter](https://tuitility.vercel.app/utility-tools/converter-tools/rgb-to-pantone-converter)
 - [Gold Weight Converter](https://tuitility.vercel.app/utility-tools/converter-tools/gold-precious-metal-weight-converter)
+- [Scrap Silver Calculator](https://tuitility.vercel.app/utility-tools/converter-tools/scrap-silver-calculator)
 - [SVG to Code Converter](https://tuitility.vercel.app/utility-tools/converter-tools/svg-to-code-converter)
 - [SVG Viewer & Code to SVG Converter](https://tuitility.vercel.app/utility-tools/converter-tools/code-to-svg-converter)
 

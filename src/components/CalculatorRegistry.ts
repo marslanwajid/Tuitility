@@ -321,6 +321,10 @@ export const CALCULATOR_REGISTRY: Record<string, React.ComponentType<any>> = {
     () => import('./utility/WordCounter'),
     { ssr: false }
   ),
+  '/utility-tools/token-counter': dynamic(
+    () => import('./utility/TokenCounter'),
+    { ssr: false }
+  ),
   '/utility-tools/diff-checker': dynamic(
     () => import('./utility/DiffChecker'),
     { ssr: false }
@@ -423,6 +427,10 @@ export const CALCULATOR_REGISTRY: Record<string, React.ComponentType<any>> = {
   ),
   '/utility-tools/converter-tools/gold-precious-metal-weight-converter': dynamic(
     () => import('./utility/GoldWeightConverter'),
+    { ssr: false }
+  ),
+  '/utility-tools/converter-tools/scrap-silver-calculator': dynamic(
+    () => import('./utility/ScrapSilverCalculator'),
     { ssr: false }
   ),
   '/utility-tools/converter-tools/svg-to-code-converter': dynamic(

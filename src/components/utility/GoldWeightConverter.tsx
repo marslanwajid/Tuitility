@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import React, { useState, useEffect, useCallback } from 'react';
 
 interface Toast {
@@ -218,7 +219,7 @@ export default function GoldWeightConverter() {
           <div className="bg-white/5 rounded-xl p-4 border border-white/10 flex items-center gap-3 mt-6">
             <i className="fas fa-external-link-alt text-slate-400 text-sm"></i>
             <p className="text-[11px] text-slate-300">
-              Need more financial tools? Try <a href="/finance/calculators/currency-calculator" className="text-white font-bold underline hover:text-slate-200">Currency Calculator</a>, check returns with <a href="/finance/calculators/roi-calculator" className="text-white font-bold underline hover:text-slate-200">ROI Calculator</a>, or factor in costs with <a href="/finance/calculators/sales-tax-calculator" className="text-white font-bold underline hover:text-slate-200">Sales Tax Calculator</a>.
+              Selling scrap silver? Estimate its melt value with the <Link href="/utility-tools/converter-tools/scrap-silver-calculator" className="text-white font-bold underline hover:text-slate-200">Scrap Silver Calculator</Link>. Need more financial tools? Try <a href="/finance/calculators/currency-calculator" className="text-white font-bold underline hover:text-slate-200">Currency Calculator</a>, check returns with <a href="/finance/calculators/roi-calculator" className="text-white font-bold underline hover:text-slate-200">ROI Calculator</a>, or factor in costs with <a href="/finance/calculators/sales-tax-calculator" className="text-white font-bold underline hover:text-slate-200">Sales Tax Calculator</a>.
             </p>
           </div>
         </div>

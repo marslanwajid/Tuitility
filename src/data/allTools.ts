@@ -415,7 +415,7 @@ export const allTools = [
     icon: "fas fa-chart-pie",
   },
   {
-    name: "DRICalculator",
+    name: "DRI Calculator",
     desc: "Calculate your dietary reference intake",
     url: "/health/calculators/dri-calculator",
     category: "Health",
@@ -456,6 +456,13 @@ export const allTools = [
     url: "/utility-tools/word-counter",
     category: "Utility",
     icon: "fas fa-font",
+  },
+  {
+    name: "AI Token Counter",
+    desc: "Count tokens and estimate LLM API costs",
+    url: "/utility-tools/token-counter",
+    category: "Utility",
+    icon: "fas fa-microchip",
   },
   {
     name: "Diff Checker",
@@ -647,6 +654,13 @@ export const allTools = [
     name: "Gold Weight Converter",
     desc: "Convert precious metal weights",
     url: "/utility-tools/converter-tools/gold-precious-metal-weight-converter",
+    category: "Utility",
+    icon: "fas fa-coins",
+  },
+  {
+    name: "Scrap Silver Calculator",
+    desc: "Calculate scrap silver melt value by weight and purity",
+    url: "/utility-tools/converter-tools/scrap-silver-calculator",
     category: "Utility",
     icon: "fas fa-coins",
   },
