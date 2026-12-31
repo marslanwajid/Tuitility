@@ -9,6 +9,9 @@ const fmtDet = (val: number) =>
   new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 2 }).format(val);
 
 type FilingStatus = 'single' | 'married-joint' | 'married-separate' | 'head-household';
+type TaxYear = 2026 | 2025;
+
+const TAX_YEARS: TaxYear[] = [2026, 2025];
 
 const FILING_LABELS: Record<FilingStatus, string> = {
   single: 'Single', 'married-joint': 'Married Joint', 'married-separate': 'Married Separate', 'head-household': 'Head of Household',
@@ -16,59 +19,130 @@ const FILING_LABELS: Record<FilingStatus, string> = {
 
 const STATUS_KEYS: FilingStatus[] = ['single', 'married-joint', 'married-separate', 'head-household'];
 
-// 2025 Federal Tax Brackets (Rev. Proc. 2024-40)
-const BRACKETS: Record<FilingStatus, { min: number; max: number; rate: number }[]> = {
-  single: [
-    { min: 0, max: 11925, rate: 0.10 },
-    { min: 11925, max: 48475, rate: 0.12 },
-    { min: 48475, max: 103350, rate: 0.22 },
-    { min: 103350, max: 197300, rate: 0.24 },
-    { min: 197300, max: 250525, rate: 0.32 },
-    { min: 250525, max: 626350, rate: 0.35 },
-    { min: 626350, max: Infinity, rate: 0.37 },
-  ],
-  'married-joint': [
-    { min: 0, max: 23850, rate: 0.10 },
-    { min: 23850, max: 96950, rate: 0.12 },
-    { min: 96950, max: 206700, rate: 0.22 },
-    { min: 206700, max: 394600, rate: 0.24 },
-    { min: 394600, max: 501050, rate: 0.32 },
-    { min: 501050, max: 751600, rate: 0.35 },
-    { min: 751600, max: Infinity, rate: 0.37 },
-  ],
-  'married-separate': [
-    { min: 0, max: 11925, rate: 0.10 },
-    { min: 11925, max: 48475, rate: 0.12 },
-    { min: 48475, max: 103350, rate: 0.22 },
-    { min: 103350, max: 197300, rate: 0.24 },
-    { min: 197300, max: 250525, rate: 0.32 },
-    { min: 250525, max: 375800, rate: 0.35 },
-    { min: 375800, max: Infinity, rate: 0.37 },
-  ],
-  'head-household': [
-    { min: 0, max: 17000, rate: 0.10 },
-    { min: 17000, max: 64850, rate: 0.12 },
-    { min: 64850, max: 103350, rate: 0.22 },
-    { min: 103350, max: 197300, rate: 0.24 },
-    { min: 197300, max: 250500, rate: 0.32 },
-    { min: 250500, max: 626350, rate: 0.35 },
-    { min: 626350, max: Infinity, rate: 0.37 },
-  ],
+/**
+ * Official Federal Income Tax Brackets by Tax Year:
+ * - Tax Year 2026 (returns filed in 2027): IRS Rev. Proc. 2025-32, Section 4.01 Tables 1–4
+ *   https://www.irs.gov/pub/irs-drop/rp-25-32.pdf (IR-2025-103, Oct. 9, 2025; https://www.irs.gov/node/151941)
+ * - Tax Year 2025: IRS Rev. Proc. 2024-40 & IRS Federal Income Tax Rates and Brackets
+ *   https://www.irs.gov/filing/federal-income-tax-rates-and-brackets (reviewed July 27, 2026)
+ */
+const BRACKETS_BY_YEAR: Record<TaxYear, Record<FilingStatus, { min: number; max: number; rate: number }[]>> = {
+  2026: {
+    single: [
+      { min: 0, max: 12400, rate: 0.10 },
+      { min: 12400, max: 50400, rate: 0.12 },
+      { min: 50400, max: 105700, rate: 0.22 },
+      { min: 105700, max: 201775, rate: 0.24 },
+      { min: 201775, max: 256225, rate: 0.32 },
+      { min: 256225, max: 640600, rate: 0.35 },
+      { min: 640600, max: Infinity, rate: 0.37 },
+    ],
+    'married-joint': [
+      { min: 0, max: 24800, rate: 0.10 },
+      { min: 24800, max: 100800, rate: 0.12 },
+      { min: 100800, max: 211400, rate: 0.22 },
+      { min: 211400, max: 403550, rate: 0.24 },
+      { min: 403550, max: 512450, rate: 0.32 },
+      { min: 512450, max: 768700, rate: 0.35 },
+      { min: 768700, max: Infinity, rate: 0.37 },
+    ],
+    'married-separate': [
+      { min: 0, max: 12400, rate: 0.10 },
+      { min: 12400, max: 50400, rate: 0.12 },
+      { min: 50400, max: 105700, rate: 0.22 },
+      { min: 105700, max: 201775, rate: 0.24 },
+      { min: 201775, max: 256225, rate: 0.32 },
+      { min: 256225, max: 384350, rate: 0.35 },
+      { min: 384350, max: Infinity, rate: 0.37 },
+    ],
+    'head-household': [
+      { min: 0, max: 17700, rate: 0.10 },
+      { min: 17700, max: 67450, rate: 0.12 },
+      { min: 67450, max: 105700, rate: 0.22 },
+      { min: 105700, max: 201750, rate: 0.24 },
+      { min: 201750, max: 256200, rate: 0.32 },
+      { min: 256200, max: 640600, rate: 0.35 },
+      { min: 640600, max: Infinity, rate: 0.37 },
+    ],
+  },
+  2025: {
+    single: [
+      { min: 0, max: 11925, rate: 0.10 },
+      { min: 11925, max: 48475, rate: 0.12 },
+      { min: 48475, max: 103350, rate: 0.22 },
+      { min: 103350, max: 197300, rate: 0.24 },
+      { min: 197300, max: 250525, rate: 0.32 },
+      { min: 250525, max: 626350, rate: 0.35 },
+      { min: 626350, max: Infinity, rate: 0.37 },
+    ],
+    'married-joint': [
+      { min: 0, max: 23850, rate: 0.10 },
+      { min: 23850, max: 96950, rate: 0.12 },
+      { min: 96950, max: 206700, rate: 0.22 },
+      { min: 206700, max: 394600, rate: 0.24 },
+      { min: 394600, max: 501050, rate: 0.32 },
+      { min: 501050, max: 751600, rate: 0.35 },
+      { min: 751600, max: Infinity, rate: 0.37 },
+    ],
+    'married-separate': [
+      { min: 0, max: 11925, rate: 0.10 },
+      { min: 11925, max: 48475, rate: 0.12 },
+      { min: 48475, max: 103350, rate: 0.22 },
+      { min: 103350, max: 197300, rate: 0.24 },
+      { min: 197300, max: 250525, rate: 0.32 },
+      { min: 250525, max: 375800, rate: 0.35 },
+      { min: 375800, max: Infinity, rate: 0.37 },
+    ],
+    'head-household': [
+      { min: 0, max: 17000, rate: 0.10 },
+      { min: 17000, max: 64850, rate: 0.12 },
+      { min: 64850, max: 103350, rate: 0.22 },
+      { min: 103350, max: 197300, rate: 0.24 },
+      { min: 197300, max: 250500, rate: 0.32 },
+      { min: 250500, max: 626350, rate: 0.35 },
+      { min: 626350, max: Infinity, rate: 0.37 },
+    ],
+  },
 };
 
-// 2025 Standard Deductions (One Big Beautiful Bill)
-const STD_DED: Record<FilingStatus, number> = {
-  single: 15750,
-  'married-joint': 31500,
-  'married-separate': 15750,
-  'head-household': 23625,
+/**
+ * Official Standard Deductions (including One, Big, Beautiful Bill amendments):
+ * - TY 2026: IRS Rev. Proc. 2025-32, Section 4.14 & IR-2025-103 (Oct. 9, 2025)
+ *   https://www.irs.gov/pub/irs-drop/rp-25-32.pdf | https://www.irs.gov/node/151941
+ * - TY 2025: IR-2025-103 (Oct. 9, 2025) OBBB updated 2025 amounts
+ */
+const STD_DED_BY_YEAR: Record<TaxYear, Record<FilingStatus, number>> = {
+  2026: {
+    single: 16100,
+    'married-joint': 32200,
+    'married-separate': 16100,
+    'head-household': 24150,
+  },
+  2025: {
+    single: 15750,
+    'married-joint': 31500,
+    'married-separate': 15750,
+    'head-household': 23625,
+  },
 };
 
-// State tax rates (simplified effective rate for planning)
-const STATE_DATA: Record<string, { name: string; rate: number }> = {
+/**
+ * State income tax rates (simplified single effective planning rate per state; progressive states
+ * use an illustrative effective planning rate rather than full state bracket schedules).
+ * Officially verified 2026 statutory flat rates updated from state Departments of Revenue (checked Dec. 31, 2026):
+ * - GA: 4.99% (2026) — https://dor.georgia.gov/taxes/important-tax-updates
+ * - IA: 3.8% (2025–2026 flat) — https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates (Oct. 21, 2025)
+ * - IN: 2.95% (2026 flat) — https://www.in.gov/dor/about-our-team/indiana-tax-descriptions
+ * - LA: 3.0% (2025–2026 flat) — https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/what-are-the-individual-income-tax-rates-and-brackets
+ * - NC: 3.99% (2026; 4.25% for 2025) — https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules
+ * - UT: 4.5% (2025–2026 flat) — https://incometax.utah.gov/file-pay/tax-rates/
+ * No-income-tax states (0%): AK, FL, NV, NH, SD, TN, TX, WA, WY.
+ * Other states retain simplified planning estimates (2025 baseline).
+ */
+const STATE_DATA: Record<string, { name: string; rate: number; rate2025?: number; note?: string }> = {
   AL: { name: 'Alabama', rate: 3.5 },
   AK: { name: 'Alaska', rate: 0 },
-  AZ: { name: 'Arizona', rate: 3.0 },
+  AZ: { name: 'Arizona', rate: 2.5 },
   AR: { name: 'Arkansas', rate: 4.0 },
   CA: { name: 'California', rate: 6.0 },
   CO: { name: 'Colorado', rate: 4.4 },
@@ -76,12 +150,12 @@ const STATE_DATA: Record<string, { name: string; rate: number }> = {
   DE: { name: 'Delaware', rate: 4.0 },
   DC: { name: 'District of Columbia', rate: 6.0 },
   FL: { name: 'Florida', rate: 0 },
-  GA: { name: 'Georgia', rate: 5.0 },
+  GA: { name: 'Georgia', rate: 4.99, rate2025: 5.19 },
   HI: { name: 'Hawaii', rate: 6.0 },
   ID: { name: 'Idaho', rate: 5.0 },
   IL: { name: 'Illinois', rate: 4.95 },
-  IN: { name: 'Indiana', rate: 3.05 },
-  IA: { name: 'Iowa', rate: 5.0 },
+  IN: { name: 'Indiana', rate: 2.95, rate2025: 3.0 },
+  IA: { name: 'Iowa', rate: 3.8 },
   KS: { name: 'Kansas', rate: 5.0 },
   KY: { name: 'Kentucky', rate: 4.0 },
   LA: { name: 'Louisiana', rate: 3.0 },
@@ -99,9 +173,9 @@ const STATE_DATA: Record<string, { name: string; rate: number }> = {
   NJ: { name: 'New Jersey', rate: 5.0 },
   NM: { name: 'New Mexico', rate: 4.0 },
   NY: { name: 'New York', rate: 6.0 },
-  NC: { name: 'North Carolina', rate: 4.5 },
+  NC: { name: 'North Carolina', rate: 3.99, rate2025: 4.25 },
   ND: { name: 'North Dakota', rate: 2.5 },
-  OH: { name: 'Ohio', rate: 4.0 },
+  OH: { name: 'Ohio', rate: 3.125 },
   OK: { name: 'Oklahoma', rate: 4.0 },
   OR: { name: 'Oregon', rate: 7.0 },
   PA: { name: 'Pennsylvania', rate: 3.07 },
@@ -110,7 +184,7 @@ const STATE_DATA: Record<string, { name: string; rate: number }> = {
   SD: { name: 'South Dakota', rate: 0 },
   TN: { name: 'Tennessee', rate: 0 },
   TX: { name: 'Texas', rate: 0 },
-  UT: { name: 'Utah', rate: 4.55 },
+  UT: { name: 'Utah', rate: 4.5 },
   VT: { name: 'Vermont', rate: 5.0 },
   VA: { name: 'Virginia', rate: 5.0 },
   WA: { name: 'Washington', rate: 0 },
@@ -121,9 +195,26 @@ const STATE_DATA: Record<string, { name: string; rate: number }> = {
 
 const STATE_ABBREVS = Object.keys(STATE_DATA);
 
-// FICA constants (2025)
+function getStateRate(state: string, year: TaxYear): number {
+  const info = STATE_DATA[state];
+  if (!info) return 0;
+  return year === 2025 && info.rate2025 !== undefined ? info.rate2025 : info.rate;
+}
+
+/**
+ * Official FICA Payroll Tax Constants:
+ * - Social Security OASDI (6.2%) wage base: 2026 = $184,500; 2025 = $176,100
+ *   Source: Social Security Administration, Contribution and Benefit Base
+ *   https://www.ssa.gov/oact/cola/cbb.html (verified Dec. 31, 2026)
+ * - Medicare HI (1.45%, no cap) & Additional Medicare Tax (0.9% above statutory filing-status thresholds)
+ *   Source: IRS Topic No. 560, Additional Medicare Tax
+ *   https://www.irs.gov/taxtopics/tc560 (verified Dec. 31, 2026)
+ */
 const SS_RATE = 0.062;
-const SS_WAGE_BASE = 176100;
+const SS_WAGE_BASE_BY_YEAR: Record<TaxYear, number> = {
+  2026: 184500,
+  2025: 176100,
+};
 const MEDICARE_RATE = 0.0145;
 const ADD_MEDICARE_RATE = 0.009;
 const ADD_MED_THRESHOLD: Record<FilingStatus, number> = {
@@ -141,6 +232,7 @@ interface BracketRow {
 
 interface ScenarioResult {
   label: string;
+  taxYear: TaxYear;
   grossIncome: number;
   stdDed: number;
   itemizedDed: number;
@@ -163,8 +255,8 @@ interface ScenarioResult {
   stateRate: number;
 }
 
-function computeFederalTax(taxableIncome: number, status: FilingStatus): { tax: number; marginal: number; rows: BracketRow[] } {
-  const brackets = BRACKETS[status];
+function computeFederalTax(taxableIncome: number, status: FilingStatus, year: TaxYear): { tax: number; marginal: number; rows: BracketRow[] } {
+  const brackets = BRACKETS_BY_YEAR[year][status];
   let tax = 0;
   let marginal = 0;
   const rows: BracketRow[] = [];
@@ -182,10 +274,10 @@ function computeFederalTax(taxableIncome: number, status: FilingStatus): { tax: 
   return { tax, marginal, rows };
 }
 
-function computeStateTax(taxableIncome: number, state: string): number {
-  const info = STATE_DATA[state];
-  if (!info || info.rate === 0) return 0;
-  return taxableIncome * (info.rate / 100);
+function computeStateTax(taxableIncome: number, state: string, year: TaxYear): number {
+  const rate = getStateRate(state, year);
+  if (rate === 0) return 0;
+  return taxableIncome * (rate / 100);
 }
 
 function computeScenario(
@@ -198,20 +290,23 @@ function computeScenario(
   itemizedDed: number,
   credits: number,
   includeFICA: boolean,
+  taxYear: TaxYear,
 ): ScenarioResult {
   const grossIncome = baseIncome + extraIncomeAmt;
-  const stdDed = STD_DED[status];
+  const stdDed = STD_DED_BY_YEAR[taxYear][status];
   const totalItemized = itemizedDed + extraDedAmt;
   const useItemized = deductionMode === 'itemized' || (deductionMode === 'compare' && totalItemized > stdDed);
   const totalDed = useItemized ? totalItemized : stdDed;
   const taxableIncome = Math.max(0, grossIncome - totalDed);
-  const fed = computeFederalTax(taxableIncome, status);
-  const stateTax = computeStateTax(taxableIncome, state);
+  const fed = computeFederalTax(taxableIncome, status, taxYear);
+  const stateRate = getStateRate(state, taxYear);
+  const stateTax = computeStateTax(taxableIncome, state, taxYear);
+  const ssWageBase = SS_WAGE_BASE_BY_YEAR[taxYear];
   let ssTax = 0;
   let medicareTax = 0;
   let addMedicareTax = 0;
   if (includeFICA) {
-    ssTax = Math.min(grossIncome, SS_WAGE_BASE) * SS_RATE;
+    ssTax = Math.min(grossIncome, ssWageBase) * SS_RATE;
     medicareTax = grossIncome * MEDICARE_RATE;
     const addMedThreshold = ADD_MED_THRESHOLD[status];
     if (grossIncome > addMedThreshold) {
@@ -226,6 +321,7 @@ function computeScenario(
 
   return {
     label: '',
+    taxYear,
     grossIncome: Math.round(grossIncome),
     stdDed,
     itemizedDed: totalItemized,
@@ -245,11 +341,12 @@ function computeScenario(
     effectiveRate,
     marginalRate: fed.marginal,
     bracketRows: fed.rows,
-    stateRate: STATE_DATA[state]?.rate ?? 0,
+    stateRate,
   };
 }
 
 export default function TaxCalculator() {
+  const [taxYear, setTaxYear] = useState<TaxYear>(2026);
   const [status, setStatus] = useState<FilingStatus>('single');
   const [income, setIncome] = useState(75000);
   const [state, setState] = useState('NY');
@@ -262,19 +359,20 @@ export default function TaxCalculator() {
   const [activeScenario, setActiveScenario] = useState(0);
 
   const scenarios = useMemo(() => {
-    const current = computeScenario(income, 0, 0, status, state, deductionMode, itemizedDed, credits, includeFICA);
-    const extraInc = computeScenario(income, extraIncome, 0, status, state, deductionMode, itemizedDed, credits, includeFICA);
-    const extraDed = computeScenario(income, 0, extraDeductions, status, state, deductionMode, itemizedDed, credits, includeFICA);
+    const current = computeScenario(income, 0, 0, status, state, deductionMode, itemizedDed, credits, includeFICA, taxYear);
+    const extraInc = computeScenario(income, extraIncome, 0, status, state, deductionMode, itemizedDed, credits, includeFICA, taxYear);
+    const extraDed = computeScenario(income, 0, extraDeductions, status, state, deductionMode, itemizedDed, credits, includeFICA, taxYear);
     return [
       { ...current, label: 'Current' },
       { ...extraInc, label: `+ $${extraIncome.toLocaleString()} Income` },
       { ...extraDed, label: `+ $${extraDeductions.toLocaleString()} Deductions` },
     ];
-  }, [income, status, state, deductionMode, itemizedDed, credits, extraIncome, extraDeductions, includeFICA]);
+  }, [income, status, state, deductionMode, itemizedDed, credits, extraIncome, extraDeductions, includeFICA, taxYear]);
 
   const result = scenarios[activeScenario];
 
   const handleReset = () => {
+    setTaxYear(2026);
     setStatus('single');
     setIncome(75000);
     setState('NY');
@@ -295,12 +393,20 @@ export default function TaxCalculator() {
 
   return (
     <div className="w-full max-w-none bg-white border border-slate-100 rounded-3xl p-6 md:p-8 shadow-sm space-y-8 text-slate-800">
-      {/* Filing Status Toggle */}
-      <div className="flex justify-center">
-        <div className="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200/40">
+      {/* Tax Year & Filing Status Toggles */}
+      <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
+        <div className="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200/40" role="group" aria-label="Tax Year">
+          {TAX_YEARS.map((yr) => (
+            <button key={yr} type="button" onClick={() => setTaxYear(yr)}
+              className={`px-3 py-2 rounded-lg text-xs md:text-sm font-extrabold transition-all whitespace-nowrap ${taxYear === yr ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-500 hover:text-slate-800'}`}>
+              {yr === 2026 ? '2026 (File 2027)' : '2025'}
+            </button>
+          ))}
+        </div>
+        <div className="inline-flex flex-wrap justify-center bg-slate-100 p-1 rounded-xl border border-slate-200/40 max-w-full" role="group" aria-label="Filing Status">
           {STATUS_KEYS.map((k) => (
             <button key={k} type="button" onClick={() => setStatus(k)}
-              className={`px-2 md:px-3 py-2 rounded-lg text-xs md:text-sm font-extrabold transition-all whitespace-nowrap ${status === k ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-500 hover:text-slate-800'}`}>
+              className={`px-2.5 md:px-3 py-2 rounded-lg text-xs md:text-sm font-extrabold transition-all whitespace-nowrap ${status === k ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-500 hover:text-slate-800'}`}>
               {FILING_LABELS[k]}
             </button>
           ))}
@@ -344,10 +450,13 @@ export default function TaxCalculator() {
               className="w-full bg-slate-50 border border-slate-200/80 px-3 py-2 rounded-xl font-mono text-sm font-black text-slate-700 focus:outline-none focus:border-slate-400 focus:bg-white appearance-none cursor-pointer">
               {STATE_ABBREVS.map((abbr) => (
                 <option key={abbr} value={abbr}>
-                  {abbr} — {STATE_DATA[abbr].name}{STATE_DATA[abbr].rate > 0 ? ` (${STATE_DATA[abbr].rate}% est.)` : ' (No income tax)'}
+                  {abbr} — {STATE_DATA[abbr].name}{getStateRate(abbr, taxYear) > 0 ? ` (${getStateRate(abbr, taxYear)}% est.)` : ' (No income tax)'}
                 </option>
               ))}
             </select>
+            <p className="text-[11px] text-slate-400 leading-snug">
+              Federal brackets, standard deductions (IRS Rev. Proc. 2025-32), and Social Security wage cap ({fmt(SS_WAGE_BASE_BY_YEAR[taxYear])}) reflect official {taxYear} figures. State rates use verified {taxYear} flat rates where applicable (GA, IA, IN, LA, NC, UT) and simplified effective planning estimates for progressive states.
+            </p>
           </div>
 
           {/* Deduction Mode */}
@@ -570,7 +679,7 @@ export default function TaxCalculator() {
         <div className="flex items-center justify-between border-b border-slate-100 pb-3">
           <h3 className="text-lg font-extrabold text-slate-900 font-display flex items-center">
             <i className="fas fa-table mr-2 text-slate-400 text-sm"></i>
-            Marginal Bracket Breakdown
+            {taxYear} Federal Marginal Bracket Breakdown
           </h3>
           <span className="text-[10px] text-slate-400 font-mono">{FILING_LABELS[status]}</span>
         </div>

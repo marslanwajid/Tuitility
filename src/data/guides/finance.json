@@ -663,85 +663,84 @@
     ]
   },
   "/finance/calculators/tax-calculator": {
-    "title": "Tax Calculator with Deductions (2025 US Federal & State)",
-    "description": "Free US income tax calculator with standard and itemized deductions, tax credits, state tax, and FICA. Estimate 2025 federal brackets and take-home pay.",
+    "title": "2026 Tax Calculator with Deductions (US Federal & State)",
+    "h1": "2026 Income Tax & Deductions Calculator",
+    "description": "Free 2026 US income tax calculator with 2026 federal brackets, standard and itemized deductions, credits, state tax, and FICA—plus 2025 mode. No signup.",
     "keywords": [
+      "2026 tax calculator",
       "tax calculator",
       "tax deductions calculator",
       "tax calculator with deductions",
+      "2026 federal tax brackets",
+      "2026 standard deduction",
+      "2025 tax calculator",
       "calculate tax",
-      "tax percentage calculator",
-      "how to calculate tax",
       "income tax calculator",
-      "federal income tax calculator",
-      "tax bracket calculator",
       "take home pay calculator"
     ],
-    "summary": "Estimate your US federal income tax, state tax, FICA, and take-home pay using 2025 brackets, standard or itemized tax deductions, and tax credits—free online with no signup.",
-    "aboutHeading": "How to Calculate Income Tax with Standard or Itemized Deductions",
+    "summary": "Estimate your 2026 US federal income tax (for returns filed in early 2027), state tax, FICA payroll tax, and take-home pay using official IRS Rev. Proc. 2025-32 brackets and standard deductions—plus a 2025 toggle. Free online with no signup.",
+    "aboutHeading": "How to Calculate 2026 Income Tax with Standard or Itemized Deductions",
     "overview": [
-      "US federal income tax is progressive: income is taxed in brackets, and each bracket's rate applies only to the income within that bracket. This tax calculator uses the 2025 federal brackets for single, married filing jointly, married filing separately and head of household, and the 2025 standard deductions, such as $15,750 for single filers.",
-      "Enter gross annual income, filing status and state of residence. Choose the deduction method: standard, itemized, or auto compare. You can add tax credits and choose whether to include payroll tax (FICA), which is Social Security at 6.2% plus Medicare at 1.45%, with the additional Medicare tax where it applies.",
-      "The tax summary shows total tax, effective rate, marginal rate, after-tax income and taxable income. The breakdown lists federal income tax, state income tax, Social Security, Medicare, credits applied and the deduction used, and the marginal bracket breakdown shows how much income is taxed at each rate. What-if scenarios let you compare extra income or extra deductions.",
-      "You can switch between standard deduction, itemized deductions, or automatic compare mode so the calculator picks whichever deduction lowers your taxable income more. Need to calculate sales tax on purchases instead? Try our [Sales Tax Calculator](/finance/calculators/sales-tax-calculator) or [Paycheck Calculator](/finance/calculators/paycheck-calculator)."
+      "US federal income tax is progressive: income is taxed in layers (brackets), and each rate applies only to the portion of taxable income inside that bracket. This calculator defaults to Tax Year 2026 (for returns filed in early 2027) using official IRS Rev. Proc. 2025-32 brackets and standard deductions—$16,100 for single and married filing separately, $32,200 for married filing jointly, and $24,150 for head of household—and includes a one-click Tax Year 2025 toggle for prior-year comparisons.",
+      "Enter your gross annual income, filing status, and state of residence. Choose Standard, Itemized, or Compare deduction mode, add any tax credits, and toggle FICA payroll tax—Social Security at 6.2% up to the official 2026 SSA wage base of $184,500 ($176,100 for 2025), Medicare at 1.45% with no cap, and the 0.9% Additional Medicare Tax above $200,000 (single/head of household), $250,000 (married filing jointly), or $125,000 (married filing separately).",
+      "State income tax uses verified 2026 flat rates where published (including Georgia 4.99%, Iowa 3.8%, Indiana 2.95%, Louisiana 3.0%, North Carolina 3.99%, and Utah 4.5%), 0% for no-income-tax states, and simplified effective planning rates for progressive states. Need to calculate sales tax on purchases or per-paycheck withholding? Try our [Sales Tax Calculator](/finance/calculators/sales-tax-calculator) or [Paycheck Calculator](/finance/calculators/paycheck-calculator)."
     ],
-    "howToHeading": "How to Use This Tax Calculator with Deductions",
+    "howToHeading": "How to Use This 2026 Tax Calculator with Deductions",
     "howTo": [
-      "Enter your gross annual income and choose your filing status.",
+      "Select Tax Year 2026 (for returns filed in 2027) or switch to 2025 for prior-year figures.",
+      "Choose your filing status (Single, Married Filing Jointly, Married Filing Separately, or Head of Household) and enter gross annual income.",
       "Select your state of residence.",
-      "Choose standard, itemized or auto compare deductions, and enter itemized deductions or credits if applicable.",
-      "Choose whether to include FICA payroll tax.",
-      "Read total tax, effective and marginal rates and after-tax income, and review the bracket breakdown."
+      "Choose Standard, Itemized, or Compare deductions, and enter itemized deductions or tax credits if applicable.",
+      "Toggle FICA payroll tax on or off, then review total tax, effective vs. marginal rate, after-tax income, and the federal bracket breakdown."
     ],
-    "exampleHeading": "Worked Example: $60,000 Income, Single Filer, 2025 Brackets",
+    "exampleHeading": "Worked Example: $60,000 Income, Single Filer, 2026 Brackets",
     "example": [
-      "Gross income $60,000, single, standard deduction $15,750. Taxable income = 60,000 - 15,750 = $44,250.",
-      "10% on the first $11,925 = $1,192.50.",
-      "12% on the remaining 44,250 - 11,925 = $32,325, which is $3,879.",
-      "Federal income tax = about $5,071.50. The marginal rate is 12%, while the effective rate on gross income is about 8.5%.",
-      "State tax and FICA are added if selected, which reduces after-tax income further."
+      "Gross income $60,000, Single filer, 2026 standard deduction $16,100 (IRS Rev. Proc. 2025-32). Taxable income = $60,000 − $16,100 = $43,900.",
+      "10% on the first $12,400 = $1,240.00.",
+      "12% on the remaining $43,900 − $12,400 = $31,500, which equals $3,780.00.",
+      "Total 2026 federal income tax = $5,020.00. The marginal bracket is 12%, while the effective federal tax rate on gross income is 8.37%.",
+      "With FICA enabled ($60,000 × 7.65% = $4,590) and any applicable state income tax, the calculator shows your combined tax total and net take-home pay."
     ],
-    "featuresHeading": "Income Tax Calculator Features",
+    "featuresHeading": "2026 Income Tax Calculator Features",
     "features": [
-      "2025 federal brackets and standard deductions for four filing statuses.",
-      "State income tax estimates by state.",
-      "Optional FICA payroll tax.",
-      "Effective and marginal rates, bracket breakdown and what-if scenarios."
+      "Official 2026 federal brackets and standard deductions (IRS Rev. Proc. 2025-32) plus a Tax Year 2025 toggle.",
+      "Official 2026 SSA Social Security wage base ($184,500) and Medicare / Additional Medicare Tax thresholds.",
+      "Standard vs. itemized deduction comparison mode, tax credits, and state income tax estimates.",
+      "Marginal bracket breakdown table and instant what-if scenarios for extra income or extra deductions."
     ],
-    "tipsHeading": "Tips for Estimating Income Tax",
+    "tipsHeading": "Tips for Estimating 2026 Income Tax",
     "tips": [
-      "Your marginal rate applies only to income in your top bracket, so it is higher than your effective rate.",
-      "The calculator uses 2025 federal figures; tax law can change for later years.",
-      "This is an estimate for planning, not a substitute for tax software or a tax professional."
+      "Returns filed in early 2027 cover Tax Year 2026 income (Jan. 1–Dec. 31, 2026); use the 2025 toggle if you are checking a prior-year return.",
+      "Your marginal tax rate applies only to taxable income inside your highest bracket, so your effective tax rate is always lower.",
+      "State tax figures for progressive states are simplified effective planning estimates; consult your state tax form or a tax professional before filing."
     ],
-    "faqHeading": "Income Tax Calculator FAQs",
+    "faqHeading": "2026 Income Tax Calculator FAQs",
     "faqs": [
       {
         "question": "Which tax year does this calculator use?",
-        "answer": "It uses the 2025 federal tax brackets and 2025 standard deductions, such as $15,750 for single filers and $31,500 for married filing jointly."
+        "answer": "It defaults to Tax Year 2026 (for US returns filed in early 2027) using official IRS Rev. Proc. 2025-32 brackets and standard deductions ($16,100 single/MFS, $32,200 married filing jointly, $24,150 head of household), and includes a 2025 toggle for prior-year calculations."
       },
       {
-        "question": "What is the difference between marginal and effective tax rate?",
-        "answer": "The marginal rate is the rate on your last dollar of taxable income. The effective rate is total tax divided by income, which is lower because lower brackets are taxed at lower rates."
+        "question": "What is the 2026 standard deduction?",
+        "answer": "Under IRS Rev. Proc. 2025-32 (including One, Big, Beautiful Bill updates), the 2026 standard deduction is $16,100 for single and married filing separately filers, $32,200 for married filing jointly, and $24,150 for head of household."
       },
       {
-        "question": "Does the calculator include state tax?",
-        "answer": "Yes. Choose your state of residence and the calculator estimates state income tax using its state data."
-      },
-      {
-        "question": "What is FICA?",
-        "answer": "FICA is US payroll tax: Social Security at 6.2% and Medicare at 1.45% for employees, with an additional 0.9% Medicare tax on higher earnings."
+        "question": "What is the 2026 Social Security wage base for FICA?",
+        "answer": "Per the Social Security Administration, the 2026 Social Security (OASDI) taxable maximum is $184,500 at 6.2% (max employee tax $11,439), up from $176,100 in 2025. Medicare is 1.45% on all wages, plus 0.9% Additional Medicare Tax above $200,000 ($250,000 MFJ, $125,000 MFS)."
       },
       {
         "question": "How does this tax calculator handle standard vs. itemized deductions?",
-        "answer": "Choose Standard, Itemized, or Compare mode. In Compare mode, the calculator compares your entered itemized deductions against the 2025 standard deduction for your filing status and automatically applies the larger deduction to lower your taxable income."
+        "answer": "Choose Standard, Itemized, or Compare mode. In Compare mode, the calculator compares your itemized deductions against the selected year's standard deduction for your filing status and automatically applies whichever lowers your taxable income more."
       },
       {
-        "question": "How do you calculate your effective tax rate percentage?",
-        "answer": "Divide your total tax owed (after deductions and credits) by your gross annual income and multiply by 100. This calculator displays both your marginal bracket rate and your effective tax percentage automatically."
+        "question": "Does the calculator include state income tax?",
+        "answer": "Yes. Select your state of residence to include state tax. Verified 2026 flat rates are used where published (such as GA 4.99%, IA 3.8%, IN 2.95%, LA 3.0%, NC 3.99%, and UT 4.5%), 0% for no-income-tax states, and simplified effective planning rates for progressive states."
+      },
+      {
+        "question": "What is the difference between marginal and effective tax rate?",
+        "answer": "Your marginal rate is the federal bracket rate on your last dollar of taxable income. Your effective tax rate is total tax divided by gross income, which is lower because earlier portions of your income are taxed at lower bracket rates and reduced by deductions."
       }
-    ],
-    "h1": "Income Tax & Deductions Calculator"
+    ]
   },
   "/finance/calculators/retirement-calculator": {
     "title": "Retirement Calculator: Savings Needed & Projected Balance",
