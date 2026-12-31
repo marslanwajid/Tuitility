@@ -59,34 +59,6 @@ export default function CategoryView({ categoryData }: CategoryViewProps) {
 
 
 
-  const getToolRating = (name: string) => {
-    const hash = name.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
-    return (4.5 + (hash % 5) / 10).toFixed(1);
-  };
-
-  const getToolUsage = (name: string) => {
-    const hash = name.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
-    return (10 + (hash % 85)) + 'K+';
-  };
-
-  const renderStars = (ratingStr: string) => {
-    const rating = parseFloat(ratingStr);
-    const stars = [];
-    const fullStars = Math.floor(rating);
-    const hasHalfStar = rating % 1 !== 0;
-
-    for (let i = 0; i < fullStars; i++) {
-      stars.push(<i key={`full-${i}`} className="fas fa-star text-slate-800"></i>);
-    }
-    if (hasHalfStar) {
-      stars.push(<i key="half" className="fas fa-star-half-alt text-slate-800"></i>);
-    }
-    const emptyStars = 5 - Math.ceil(rating);
-    for (let i = 0; i < emptyStars; i++) {
-      stars.push(<i key={`empty-${i}`} className="fas fa-star text-slate-200"></i>);
-    }
-    return stars;
-  };
 
   return (
     <div className="flex flex-col gap-16 text-left" ref={containerRef}>
@@ -197,8 +169,6 @@ export default function CategoryView({ categoryData }: CategoryViewProps) {
         {filteredTools.length > 0 ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {filteredTools.map((tool, index) => {
-              const rating = getToolRating(tool.name);
-              const usage = getToolUsage(tool.name);
               return (
                 <Link
                   key={tool.url}
@@ -220,15 +190,9 @@ export default function CategoryView({ categoryData }: CategoryViewProps) {
                     {tool.desc}
                   </p>
 
-                  <div className="flex items-center space-x-1.5 mt-4">
-                    <div className="flex items-center space-x-0.5 text-[9px] shrink-0">
-                      {renderStars(rating)}
-                    </div>
-                    <span className="text-[10px] font-bold text-slate-400">{rating}</span>
-                  </div>
 
                   <div className="flex items-center justify-between mt-5 pt-3.5 border-t border-slate-50 text-[9px] font-extrabold text-slate-400 uppercase tracking-wider">
-                    <span>{usage} users</span>
+                    <span>{tool.category}</span>
                     <span className="text-slate-800 font-black flex items-center opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300">
                       Run <i className="fas fa-chevron-right ml-0.5 text-[8px]"></i>
                     </span>
@@ -297,17 +261,17 @@ export default function CategoryView({ categoryData }: CategoryViewProps) {
         {categoryData.priorityTools.length > 0 && (
           <div className="pt-8 border-t border-slate-200/60 space-y-4">
             <h3 className="text-base font-extrabold text-slate-900 uppercase tracking-wider">
-              High Priority Opportunities
+              Popular in This Category
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {categoryData.priorityTools.map(({ tool, priority }) => (
+              {categoryData.priorityTools.map(({ tool }) => (
                 <Link
                   key={tool.url}
                   href={tool.url}
                   className="p-4 bg-white border border-slate-100/80 rounded-2xl flex flex-col justify-between hover:border-slate-250 transition-colors shadow-sm"
                 >
                   <span className="text-xs font-bold text-slate-900">{tool.name}</span>
-                  <span className="text-[10px] text-slate-400 font-medium mt-1">{priority.outlook}</span>
+                  <span className="text-[10px] text-slate-400 font-medium mt-1 line-clamp-2">{tool.desc}</span>
                 </Link>
               ))}
             </div>

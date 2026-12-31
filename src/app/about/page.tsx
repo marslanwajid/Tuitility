@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Metadata } from 'next';
 import { SITE_NAME } from '../../data/siteConfig';
+import { socialMetadata } from '../../lib/seo';
 
 export const metadata: Metadata = {
   title: `About Us | ${SITE_NAME}`,
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/about',
   },
+  ...socialMetadata(`About Us | ${SITE_NAME}`, `Learn about ${SITE_NAME}, our privacy-first local utility platform, and our mission to deliver fast, precise, and beautifully designed web calculators.`, '/about'),
 };
 
 export default function AboutPage() {

@@ -5,6 +5,7 @@ import Script from 'next/script';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { SITE_NAME, SITE_URL } from '../data/siteConfig';
+import { organizationSchema, websiteSchema } from '../lib/seo';
 import './globals.css';
 
 import FaviconAnimator from '../components/FaviconAnimator';
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: `${SITE_NAME} - Free Online Calculators, PDF Tools & Utility Tools`,
-    template: `%s | ${SITE_NAME}`,
+    template: '%s',
   },
   description:
     'Explore Tuitility for free online calculators, converters, finance tools, health calculators, PDF tools, science tools, and productivity utilities.',
@@ -46,10 +47,13 @@ export const metadata: Metadata = {
   ],
   icons: {
     icon: [
-      { url: '/images/favicon.png', type: 'image/png' },
-      { url: '/tuitility-gif.gif', type: 'image/gif' },
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/images/favicon-32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/images/favicon.png', sizes: '500x500', type: 'image/png' },
     ],
+    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
   },
+  manifest: '/site.webmanifest',
   alternates: {
     canonical: '/',
   },
@@ -149,6 +153,12 @@ export default function RootLayout({
         </Script>
       </head>
       <body className="min-h-full flex flex-col pt-24 relative">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': [organizationSchema, websiteSchema] }),
+          }}
+        />
         <FaviconAnimator />
         <ScrollToTop />
         <Header />

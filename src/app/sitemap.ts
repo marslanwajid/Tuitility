@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { allIndexablePaths, SITE_URL } from '../data/siteConfig';
+import { SITE_LAST_MODIFIED } from '../lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return allIndexablePaths.map((path) => {
@@ -36,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     return {
       url: `${SITE_URL}${path}`,
-      lastModified: new Date(),
+      lastModified: SITE_LAST_MODIFIED,
       changeFrequency,
       priority,
     };

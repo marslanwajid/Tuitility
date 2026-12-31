@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import { SITE_NAME } from '../../data/siteConfig';
+import { socialMetadata } from '../../lib/seo';
 
 export const metadata: Metadata = {
   title: `Privacy Policy | ${SITE_NAME}`,
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/privacy-policy',
   },
+  ...socialMetadata(`Privacy Policy | ${SITE_NAME}`, `Read the ${SITE_NAME} privacy policy. Learn how our calculators and converters process data locally in your browser without transmitting it to external servers.`, '/privacy-policy'),
 };
 
 export default function PrivacyPolicyPage() {

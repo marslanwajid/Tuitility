@@ -8,9 +8,23 @@ import ToolContentEnhancer from '../../components/ToolContentEnhancer';
 import CalculatorWidget from '../../components/CalculatorWidget';
 import FavoriteButton from '../../components/FavoriteButton';
 import { SITE_URL } from '../../data/siteConfig';
+import { socialMetadata, breadcrumbSchema } from '../../lib/seo';
+import { allTools } from '../../data/allTools';
+import { toolCategories } from '../../data/toolCategories';
 
 interface RouteParams {
   slug: string[];
+}
+
+// Pre-render every category and tool page at build time; unknown paths return 404.
+export const dynamicParams = false;
+
+export function generateStaticParams(): RouteParams[] {
+  const paths = [
+    ...toolCategories.map((category) => category.url),
+    ...allTools.map((tool) => tool.url),
+  ];
+  return paths.map((path) => ({ slug: path.split('/').filter(Boolean) }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<RouteParams> }): Promise<Metadata> {
@@ -26,6 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<RouteParams
       alternates: {
         canonical: path,
       },
+      ...socialMetadata(toolContent.seoTitle, toolContent.seoDescription, path),
     };
   }
 
@@ -37,6 +52,11 @@ export async function generateMetadata({ params }: { params: Promise<RouteParams
       alternates: {
         canonical: path,
       },
+      ...socialMetadata(
+        `${categoryContent.name} Tools - Free Online Calculators | Tuitility`,
+        categoryContent.description,
+        path
+      ),
     };
   }
 
@@ -52,7 +72,19 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
   // 1. Check if it's a category page (e.g. /math, /finance)
   const categoryContent = getCategoryContentByPath(path);
   if (categoryContent) {
-    return <CategoryView categoryData={categoryContent as any} />;
+    const breadcrumb = breadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: `${categoryContent.name} Tools`, path },
+    ]);
+    return (
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+        />
+        <CategoryView categoryData={categoryContent as any} />
+      </>
+    );
   }
 
   // 2. Check if it's a calculator tool (e.g. /math/calculators/fraction-calculator)
@@ -101,8 +133,19 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
       })),
     } : null;
 
+    const guide = toolContent.guide;
+    const breadcrumb = breadcrumbSchema([
+      { name: 'Home', path: '/' },
+      { name: `${toolContent.category} Tools`, path: categoryLink },
+      { name: toolContent.name, path },
+    ]);
+
     return (
       <div className="flex flex-col gap-12 text-left">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }}
+        />
         {/* Schema markup tags */}
         <script
           type="application/ld+json"
@@ -147,7 +190,7 @@ export default async function Page({ params }: { params: Promise<RouteParams> })
               <FavoriteButton toolUrl={path} />
             </h1>
             <p className="text-sm text-slate-500 font-medium leading-relaxed max-w-xl">
-              {toolContent.desc}
+              {guide ? guide.summary : toolContent.desc}
             </p>
           </div>
 

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import { SITE_NAME } from '../../data/siteConfig';
+import { socialMetadata } from '../../lib/seo';
 
 export const metadata: Metadata = {
   title: `Terms & Conditions | ${SITE_NAME}`,
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/terms-and-conditions',
   },
+  ...socialMetadata(`Terms & Conditions | ${SITE_NAME}`, `Review the ${SITE_NAME} terms of use. Understand guidelines for using our free local utilities, liability limits, and general site conditions.`, '/terms-and-conditions'),
 };
 
 export default function TermsPage() {

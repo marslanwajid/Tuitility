@@ -9,23 +9,6 @@ import { featuredToolPaths, popularToolOverrides } from '../data/siteConfig';
 
 const InteractivePlayground = dynamic(() => import('../components/InteractivePlayground'));
 
-function renderStars(rating: number) {
-  const stars = [];
-  const fullStars = Math.floor(rating);
-  const hasHalfStar = rating % 1 !== 0;
-
-  for (let i = 0; i < fullStars; i++) {
-    stars.push(<i key={`full-${i}`} className="fas fa-star text-slate-800"></i>);
-  }
-  if (hasHalfStar) {
-    stars.push(<i key="half" className="fas fa-star-half-alt text-slate-800"></i>);
-  }
-  const emptyStars = 5 - Math.ceil(rating);
-  for (let i = 0; i < emptyStars; i++) {
-    stars.push(<i key={`empty-${i}`} className="fas fa-star text-slate-200"></i>);
-  }
-  return stars;
-}
 
 export default function Home() {
   const popularTools = Object.entries(popularToolOverrides)
@@ -203,15 +186,9 @@ export default function Home() {
                 {tool.desc}
               </p>
 
-              <div className="flex items-center space-x-2 mt-5">
-                <div className="flex items-center space-x-0.5 text-[10px]">
-                  {renderStars(tool.rating)}
-                </div>
-                <span className="text-xs font-bold text-slate-500 pt-0.5">{tool.rating}</span>
-              </div>
 
               <div className="flex items-center justify-between mt-5 pt-3.5 border-t border-slate-50 text-[9px] font-extrabold text-slate-400 uppercase tracking-wider">
-                <span>{tool.usage} users</span>
+                <span>{tool.category}</span>
                 <span className="text-slate-800 flex items-center font-black">
                   <i className="fas fa-fire mr-1 text-[10px]"></i>
                   Popular

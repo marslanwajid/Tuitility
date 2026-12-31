@@ -107,7 +107,7 @@ const computeResult = (
   const whr = waist / hip;
 
   const waistM = waist / 100;
-  const ratio = waistM / (2 * Math.PI * hM);
+  const ratio = waistM / (Math.PI * hM); // (waist / 2pi) / (height / 2)
   const eccentricity = Math.sqrt(1 - Math.pow(ratio, 2));
   const bri = Math.max(0, Math.round((364.2 - 365.5 * eccentricity) * 100) / 100);
 
@@ -662,7 +662,7 @@ export default function BRICalculator() {
               <div className="bg-slate-50 border border-slate-150 rounded-2xl p-5 space-y-2">
                 <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500">Core Formulas</span>
                 <ul className="space-y-1.5 text-[10px] text-slate-600 font-medium">
-                  <li><span className="font-bold">BRI:</span> 364.2 - 365.5 × sqrt(1 - (Waist/(2π×Height))²)</li>
+                  <li><span className="font-bold">BRI:</span> 364.2 - 365.5 × sqrt(1 - (Waist/(π×Height))²)</li>
                   <li><span className="font-bold">BMI:</span> Weight (kg) / Height (m)²</li>
                   <li><span className="font-bold">WHtR:</span> Waist / Height</li>
                   <li><span className="font-bold">WHR:</span> Waist / Hip</li>
