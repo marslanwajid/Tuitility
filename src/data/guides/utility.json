@@ -1,0 +1,2505 @@
+{
+ "/utility-tools/image-tools/image-to-webp-converter": {
+  "title": "Image to WebP Converter: PNG & JPG to WebP",
+  "description": "Convert PNG, JPG, GIF, BMP and SVG images to WebP with adjustable quality and batch download as ZIP, processed locally in your browser. Free online.",
+  "keywords": [
+   "image to webp converter",
+   "png to webp converter",
+   "jpg to webp converter",
+   "convert to webp online"
+  ],
+  "summary": "WebP is a modern image format that often produces smaller files than PNG or JPG. This image to WebP converter converts images to WebP in your browser, with a quality slider and batch download.",
+  "aboutHeading": "Image to WebP Converter for PNG, JPG, GIF, BMP and SVG",
+  "overview": [
+   "WebP supports both lossy and lossless compression and is widely supported by modern browsers, which makes it popular for faster websites. This converter accepts JPG, PNG, WEBP, GIF, BMP and SVG files up to 50 MB, and can process several images at once.",
+   "Drag and drop images or use Select Files. The Compression Quality slider ranges from Max Compress to Best Quality, and the page recommends 80% for good size savings with little visible quality loss. Advanced optimization uses Web Workers so large images do not freeze the browser.",
+   "Each item in the queue shows the original size, new size and savings, and can be downloaded individually as WebP. Download All (.zip) packages all converted images. Processing happens locally in the browser, so images are not uploaded."
+  ],
+  "howToHeading": "How to Convert Images to WebP",
+  "howTo": [
+   "Drag and drop images into the upload area, or click Select Files.",
+   "Set the Compression Quality slider.",
+   "Wait for the queue to finish converting.",
+   "Check the original size, new size and savings for each image.",
+   "Download individual WebP files or use Download All (.zip)."
+  ],
+  "exampleHeading": "Example: Converting Product Photos to WebP",
+  "example": [
+   "Suppose you have five PNG product photos for an online store. Drop them into the converter and set quality to 80%.",
+   "The queue converts each image and shows the original and new file sizes. If a 1.2 MB PNG becomes a 300 KB WebP, the savings shown is about 75%.",
+   "Download the WebP files individually or as a ZIP, then use them on your website. Actual savings depend on the image content and original format."
+  ],
+  "featuresHeading": "Image to WebP Converter Features",
+  "features": [
+   "JPG, PNG, WEBP, GIF, BMP and SVG input up to 50 MB.",
+   "Adjustable compression quality.",
+   "Batch conversion with ZIP download.",
+   "Local browser processing with Web Workers."
+  ],
+  "tipsHeading": "Tips for WebP Conversion",
+  "tips": [
+   "Start around 80% quality and lower it if you need smaller files.",
+   "Animated GIFs converted through canvas may lose animation; check the output.",
+   "Keep original files in case you need to reconvert at a different quality."
+  ],
+  "faqHeading": "Image to WebP Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert PNG to WebP?",
+    "answer": "Drop the PNG files into the converter, choose a quality level, and download the WebP output individually or as a ZIP."
+   },
+   {
+    "question": "What quality should I use for WebP?",
+    "answer": "The page recommends 80% for good size savings with negligible quality loss. Lower values make smaller files with more visible compression."
+   },
+   {
+    "question": "Are my images uploaded to a server?",
+    "answer": "No. The converter processes images locally in your browser."
+   },
+   {
+    "question": "Can I convert multiple images at once?",
+    "answer": "Yes. Add several images to the queue and use Download All (.zip) when conversion finishes."
+   }
+  ]
+ },
+ "/utility-tools/image-tools/image-converter": {
+  "title": "Image Converter: PNG, JPG, WebP, HEIC & RAW Formats",
+  "description": "Convert images between 30+ formats including PNG, JPG, WebP, AVIF, TIFF, HEIC, PSD and RAW files, in batches, locally in your browser. Free online.",
+  "keywords": [
+   "image converter",
+   "convert image to jpg",
+   "png to jpg converter",
+   "heic to jpg converter"
+  ],
+  "summary": "An image converter changes pictures from one file format to another. This image converter supports more than 30 formats, including HEIC, PSD and camera RAW files, and converts batches locally in your browser.",
+  "aboutHeading": "Image Converter for PNG, JPG, WebP, HEIC, PSD and RAW Files",
+  "overview": [
+   "Different platforms and apps prefer different image formats. This image converter accepts more than 30 formats, including PNG, JPG, WEBP, GIF, BMP, SVG, TIFF, HEIC, PSD and RAW formats such as Canon CR2, Nikon NEF, Sony ARW and Adobe DNG.",
+   "Drag and drop images or use Select Files, then choose the output format and quality. The quality setting applies to JPEG, WebP and AVIF; PNG and BMP are always lossless. RAW files are decoded using the utif library for TIFF-based files or browser codecs where available.",
+   "Each file shows original size, new size and savings, with options to download, compress further or remove it. Convert All processes the batch, and Download All (.zip) downloads everything together. Processing happens locally, so files are not uploaded."
+  ],
+  "howToHeading": "How to Convert Image Formats",
+  "howTo": [
+   "Drag and drop images of any supported format into the upload area, or click Select Files.",
+   "Choose the output format.",
+   "Set quality if the output is JPEG, WebP or AVIF.",
+   "Click Convert All.",
+   "Download individual files or use Download All (.zip)."
+  ],
+  "exampleHeading": "Example: Converting iPhone HEIC Photos to JPG",
+  "example": [
+   "Add HEIC photos from an iPhone to the converter.",
+   "Choose JPG as the output format and set the quality, for example around the middle to high end for a balance of size and quality.",
+   "Click Convert All, then download the JPG files. JPG is widely supported by websites, editors and older software that may not open HEIC."
+  ],
+  "featuresHeading": "Image Converter Features",
+  "features": [
+   "More than 30 input formats, including HEIC, PSD, TIFF and RAW.",
+   "Output format selection and quality control for lossy formats.",
+   "Batch image conversion with ZIP download.",
+   "Images converted locally in the browser."
+  ],
+  "tipsHeading": "Tips for Image Conversion",
+  "tips": [
+   "Use PNG for lossless graphics with transparency, and JPG or WebP for photos.",
+   "Converting a lossy image to another lossy format can reduce quality slightly.",
+   "Some RAW or design files may not decode if the browser lacks support."
+  ],
+  "faqHeading": "Image Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert HEIC to JPG?",
+    "answer": "Add the HEIC files, choose JPG as the output format, set quality, click Convert All and download the results."
+   },
+   {
+    "question": "Can this converter open camera RAW files?",
+    "answer": "It supports RAW formats such as CR2, NEF, ARW and DNG, decoded with utif or browser codecs where available."
+   },
+   {
+    "question": "Does the quality setting affect PNG?",
+    "answer": "No. Quality applies to JPEG, WebP and AVIF. PNG and BMP are always lossless."
+   },
+   {
+    "question": "Are images uploaded during conversion?",
+    "answer": "No. Image conversion happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/word-counter": {
+  "title": "Word Counter: Words, Characters, Sentences & Reading Time",
+  "description": "Count words, characters with and without spaces, sentences and paragraphs, and see reading time, speaking time and word frequency as you type. Free online.",
+  "keywords": [
+   "word counter",
+   "character counter",
+   "word and character count online",
+   "reading time calculator"
+  ],
+  "summary": "A word counter counts the words and characters in a text. This word counter updates in real time and also shows sentences, paragraphs, reading time, speaking time and the most frequent words.",
+  "aboutHeading": "Word Counter and Character Counter with Reading Time",
+  "overview": [
+   "Writers, students and marketers often need to meet word or character limits. This word counter counts words, characters, characters without spaces, sentences and paragraphs as you type or paste text.",
+   "It also estimates reading time and speaking time, and shows average word length, the longest word and the shortest word. The word frequency distribution lists the top 10 most used words with occurrence counts and a proportional bar chart, along with unique and total word counts.",
+   "Use Copy Stats to copy the statistics, or Clear to start over. Text is processed locally in the browser."
+  ],
+  "howToHeading": "How to Count Words and Characters",
+  "howTo": [
+   "Type or paste your text into the text box.",
+   "Read the word and character counts, which update in real time.",
+   "Check sentences, paragraphs, reading time and speaking time.",
+   "Review the top words by frequency.",
+   "Use Copy Stats to copy the results."
+  ],
+  "exampleHeading": "Example: Checking an Essay Length",
+  "example": [
+   "Paste an essay into the word counter.",
+   "Suppose it shows 1,480 words, 8,900 characters and 8,050 characters without spaces.",
+   "If the assignment limit is 1,500 words, you have about 20 words left.",
+   "The reading time estimate helps you judge how long a reader will need, and the frequency chart shows whether certain words are overused."
+  ],
+  "featuresHeading": "Word Counter Features",
+  "features": [
+   "Words, characters and characters without spaces.",
+   "Sentences and paragraphs.",
+   "Reading time, speaking time and word length statistics.",
+   "Top 10 words by frequency and copy stats."
+  ],
+  "tipsHeading": "Tips for Counting Words",
+  "tips": [
+   "Different tools may count hyphenated words or numbers differently, so check requirements.",
+   "Use characters without spaces for limits that exclude spaces, such as some social posts.",
+   "Check the frequency chart to spot repeated words in drafts."
+  ],
+  "faqHeading": "Word Counter FAQs",
+  "faqs": [
+   {
+    "question": "How does the word counter count words?",
+    "answer": "It splits the text into words separated by spaces and line breaks and counts them in real time."
+   },
+   {
+    "question": "Does it count characters without spaces?",
+    "answer": "Yes. It shows total characters and characters excluding spaces."
+   },
+   {
+    "question": "How is reading time estimated?",
+    "answer": "Reading time is the word count divided by 200 words per minute, rounded up, with a minimum of 1 minute. Speaking time uses 130 words per minute."
+   },
+   {
+    "question": "Is my text uploaded to the word counter?",
+    "answer": "No. All text is processed locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/diff-checker": {
+  "title": "Diff Checker: Compare Two Texts Online",
+  "description": "Compare two texts or uploaded files side by side or in a unified view, and highlight added, removed and changed lines. Runs locally in your browser. Free.",
+  "keywords": [
+   "diff checker",
+   "text compare online",
+   "compare two texts for differences",
+   "diff checker online"
+  ],
+  "summary": "A diff checker compares two versions of a text and highlights what changed. This diff checker compares pasted text or uploaded files in side-by-side or unified view, locally in your browser.",
+  "aboutHeading": "Diff Checker: Compare Two Texts or Files Online",
+  "overview": [
+   "When editing documents, code or configuration, it helps to see exactly what changed between two versions. This diff checker has two panels, Original and Modified, where you can paste text or upload files.",
+   "The diff output highlights added and removed lines. Switch between Side by Side and Unified views. Swap exchanges the two texts, Copy Diff copies the result, and Clear resets the panels.",
+   "All processing happens locally in your browser, so text is not uploaded."
+  ],
+  "howToHeading": "How to Compare Two Texts",
+  "howTo": [
+   "Paste the original text into the Original panel, or upload a file.",
+   "Paste the modified text into the Modified panel, or upload a file.",
+   "Choose Side by Side or Unified view.",
+   "Review the highlighted additions and removals.",
+   "Use Copy Diff to copy the output, or Swap to reverse the comparison."
+  ],
+  "exampleHeading": "Example: Comparing Two Versions of a Paragraph",
+  "example": [
+   "Original: \"The meeting is on Monday at 10 AM in Room 2.\"",
+   "Modified: \"The meeting is on Tuesday at 11 AM in Room 2.\"",
+   "The diff highlights Monday and 10 as removed and Tuesday and 11 as added, while the rest of the sentence is unchanged.",
+   "This makes it easy to spot small edits in long documents."
+  ],
+  "featuresHeading": "Diff Checker Features",
+  "features": [
+   "Compare pasted text or uploaded files.",
+   "Side-by-side and unified views.",
+   "Swap, copy diff and clear.",
+   "Text comparison processed locally in the browser."
+  ],
+  "tipsHeading": "Tips for Comparing Text",
+  "tips": [
+   "Differences in spacing or line endings can show up as changes.",
+   "Use side-by-side view for longer texts and unified view for a compact list of changes.",
+   "Swap the panels if you pasted the versions in the wrong order."
+  ],
+  "faqHeading": "Diff Checker FAQs",
+  "faqs": [
+   {
+    "question": "How do I compare two texts for differences?",
+    "answer": "Paste one text into Original and the other into Modified. The diff output highlights added and removed lines."
+   },
+   {
+    "question": "Can I compare files?",
+    "answer": "Yes. Use Upload File in each panel to load text files."
+   },
+   {
+    "question": "What is the difference between side-by-side and unified view?",
+    "answer": "Side by side shows the two texts next to each other, while unified view shows changes in a single combined list."
+   },
+   {
+    "question": "Is my text uploaded when comparing diffs?",
+    "answer": "No. Diff processing happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/password-generator": {
+  "title": "Password Generator: Strong Random Passwords",
+  "description": "Generate strong random passwords from 4 to 32 characters with uppercase, lowercase, numbers and symbols, plus entropy-based strength estimates. Free.",
+  "keywords": [
+   "password generator",
+   "strong password generator",
+   "random password generator with symbols",
+   "secure password generator"
+  ],
+  "summary": "A password generator creates random passwords that are hard to guess. This one generates passwords of 4 to 32 characters from chosen character sets and shows entropy, strength and an estimated crack time.",
+  "aboutHeading": "Password Generator for Strong Random Passwords",
+  "overview": [
+   "Strong passwords are long and use a mix of character types. This password generator lets you set the length from 4 to 32 characters and choose uppercase letters (A-Z), lowercase letters (a-z), numbers (0-9) and symbols. You can exclude ambiguous characters such as i, l, 1, L, o, 0 and O to make passwords easier to read and type.",
+   "Passwords are generated in the browser using the browser's cryptographic random number generator. The strength meter estimates entropy in bits, calculated as length x log2(pool size), where pool size is the number of characters available. It labels entropy as weak (0-36), fair (36-60), strong (60-80) or very strong (80+).",
+   "The crack time estimate assumes 10 billion guesses per second. Copy the password to use it, and store it in a password manager."
+  ],
+  "howToHeading": "How to Generate a Strong Password",
+  "howTo": [
+   "Set the password length with the slider.",
+   "Choose which character types to include: uppercase, lowercase, numbers and symbols.",
+   "Optionally exclude ambiguous characters.",
+   "Check the strength meter, entropy and crack time estimate.",
+   "Copy the generated password."
+  ],
+  "exampleHeading": "Example: Entropy of a 16-Character Password",
+  "example": [
+   "With uppercase, lowercase, numbers and all 33 symbols, the pool has 26 + 26 + 10 + 33 = 95 characters.",
+   "Entropy = 16 x log2(95) = 16 x 6.57 = about 105.1 bits, which the meter labels very strong.",
+   "A 16-character password using only lowercase letters has entropy = 16 x log2(26) = about 75.2 bits, labelled strong.",
+   "Longer passwords and larger character sets both increase entropy."
+  ],
+  "featuresHeading": "Password Generator Features",
+  "features": [
+   "Length from 4 to 32 characters.",
+   "Uppercase, lowercase, numbers and symbols.",
+   "Option to exclude ambiguous characters.",
+   "Entropy-based strength meter and crack time estimate."
+  ],
+  "tipsHeading": "Tips for Strong Passwords",
+  "tips": [
+   "Use at least 12 to 16 characters where the site allows.",
+   "Use a different password for every account.",
+   "Store passwords in a password manager rather than reusing them."
+  ],
+  "faqHeading": "Password Generator FAQs",
+  "faqs": [
+   {
+    "question": "What makes a password strong?",
+    "answer": "Length and randomness matter most. Using uppercase, lowercase, numbers and symbols increases the number of possible passwords."
+   },
+   {
+    "question": "How is password entropy calculated?",
+    "answer": "Entropy = length x log2(pool size). A larger pool or longer password gives higher entropy."
+   },
+   {
+    "question": "Are generated passwords sent to a server?",
+    "answer": "No. Passwords are generated locally in your browser."
+   },
+   {
+    "question": "Can I avoid confusing characters?",
+    "answer": "Yes. Enable Exclude Ambiguous to remove characters such as i, l, 1, L, o, 0 and O."
+   }
+  ]
+ },
+ "/utility-tools/qr-code-generator": {
+  "title": "QR Code Generator with Logo, Colors & WiFi QR Codes",
+  "description": "Create custom QR codes for links, text, email, phone, SMS, WiFi and vCards, with logo, colors, gradients, dot styles and error correction. Free, no signup.",
+  "keywords": [
+   "qr code generator",
+   "qr code generator with logo",
+   "wifi qr code generator",
+   "free qr code generator no signup"
+  ],
+  "summary": "A QR code generator turns links or text into a scannable code. This one creates QR codes for URLs, text, email, phone, SMS, WiFi and contact cards, with custom colors, logos and styles.",
+  "aboutHeading": "QR Code Generator with Logo, Colors, WiFi and vCard Options",
+  "overview": [
+   "QR codes can store different types of data. This generator supports several input types, including website links, plain text, email (with optional subject and body), phone numbers, SMS messages, WiFi network details (SSID, password and security type such as WPA/WPA2) and vCard contact details such as name, phone, email, organization, job title, address, website and notes.",
+   "Customize the appearance with size, margin, dot style, foreground and background colors, transparent background, corner style, corner dot and gradients (linear or radial). You can upload a logo, set its size, and add a tagline or badge with styles such as \"Scan me!\".",
+   "Error correction can be set to L (7%), M (15%), Q (25%) or H (30%). Higher error correction helps the code remain readable when a logo covers part of it. QR codes are generated locally in the browser."
+  ],
+  "howToHeading": "How to Create a QR Code",
+  "howTo": [
+   "Choose the content type, such as URL, text, WiFi or vCard, and enter the details.",
+   "Adjust size, margin and error correction.",
+   "Customize dot style, colors, corners and gradient.",
+   "Optionally upload a logo and add a tagline or badge.",
+   "Download the QR code and test it with a phone camera."
+  ],
+  "exampleHeading": "Example: Creating a WiFi QR Code with a Logo",
+  "example": [
+   "Choose the WiFi content type, enter the network name (SSID), password and security type.",
+   "Set error correction to H (30%) so the code stays readable with a logo.",
+   "Upload your logo and adjust its size, then choose colors that keep strong contrast between the dots and background.",
+   "Download the QR code. When guests scan it, their phone can offer to join the network."
+  ],
+  "featuresHeading": "QR Code Generator Features",
+  "features": [
+   "Links, text, email, phone, SMS, WiFi and vCard QR codes.",
+   "Custom colors, gradients, dot and corner styles.",
+   "Logo upload, taglines and badges.",
+   "Error correction levels from L to H."
+  ],
+  "tipsHeading": "Tips for Reliable QR Codes",
+  "tips": [
+   "Keep strong contrast between the foreground and background.",
+   "Use higher error correction when adding a logo.",
+   "Test the QR code with more than one phone before printing."
+  ],
+  "faqHeading": "QR Code Generator FAQs",
+  "faqs": [
+   {
+    "question": "Can I add a logo to a QR code?",
+    "answer": "Yes. Upload a logo and adjust its size. Use higher error correction, such as Q or H, so the code remains scannable."
+   },
+   {
+    "question": "How do I make a WiFi QR code?",
+    "answer": "Choose the WiFi type, enter the network name, password and security type, then download the QR code."
+   },
+   {
+    "question": "What do the error correction levels mean?",
+    "answer": "They indicate how much of the code can be damaged or covered while remaining readable: L 7%, M 15%, Q 25% and H 30%."
+   },
+   {
+    "question": "Are QR codes generated on a server?",
+    "answer": "No. QR codes are generated locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/ocr-pdf-generator": {
+  "title": "OCR PDF: Extract Text from Scanned PDF Online",
+  "description": "Extract text from scanned or text-based PDFs with OCR in several languages, then copy it or download it as DOCX or a new PDF. Runs locally in your browser.",
+  "keywords": [
+   "ocr pdf",
+   "pdf to text ocr",
+   "extract text from scanned pdf",
+   "ocr pdf online free"
+  ],
+  "summary": "OCR (optical character recognition) turns images of text into editable text. This OCR PDF tool extracts text from scanned or text-based PDFs in your browser and lets you copy it or download it as DOCX or a new PDF.",
+  "aboutHeading": "OCR PDF Tool to Extract Text from Scanned PDFs",
+  "overview": [
+   "Scanned PDFs contain images of pages, so the text cannot be selected or copied. This OCR PDF generator processes any PDF, scanned or text-based, and extracts the text so you can edit or reuse it.",
+   "Drop a PDF or click to browse, choose the OCR language, and click Extract Text. Languages include English, Spanish, Chinese (Simplified), Japanese, Russian, Portuguese and Italian. The extraction summary shows pages, characters, words, lines, confidence and characters per page.",
+   "The extracted text can be copied, downloaded as a DOCX file, or saved as a new PDF. Processing happens locally in the browser, so files are not uploaded to a server."
+  ],
+  "howToHeading": "How to Extract Text from a Scanned PDF",
+  "howTo": [
+   "Drop a scanned or text-based PDF into the upload area or click to browse.",
+   "Choose the OCR language that matches the document.",
+   "Click Extract Text and wait for processing to finish.",
+   "Review the extracted text and the confidence score.",
+   "Copy the text, or download it as DOCX or a new PDF."
+  ],
+  "exampleHeading": "Example: Turning a Scanned Letter into Editable Text",
+  "example": [
+   "Upload a scanned PDF of a letter and select English as the OCR language.",
+   "Click Extract Text. The tool recognizes the text on each page and shows the result with a confidence score.",
+   "If the confidence is high, download the text as DOCX and edit it in a word processor. If some words are wrong, check the scan quality; blurry or skewed scans reduce accuracy."
+  ],
+  "featuresHeading": "OCR PDF Features",
+  "features": [
+   "OCR for scanned and text-based PDFs.",
+   "Several OCR languages.",
+   "Extraction summary with confidence and characters per page.",
+   "Copy text or download as DOCX or PDF."
+  ],
+  "tipsHeading": "Tips for Better OCR Results",
+  "tips": [
+   "Use clear, high-resolution scans for better accuracy.",
+   "Choose the correct OCR language.",
+   "Proofread extracted text, especially names, numbers and unusual fonts."
+  ],
+  "faqHeading": "OCR PDF FAQs",
+  "faqs": [
+   {
+    "question": "How do I extract text from a scanned PDF?",
+    "answer": "Upload the PDF, choose the OCR language and click Extract Text. Then copy the text or download it as DOCX or PDF."
+   },
+   {
+    "question": "Which languages does the OCR support?",
+    "answer": "Languages include English, Spanish, Chinese (Simplified), Japanese, Russian, Portuguese and Italian."
+   },
+   {
+    "question": "Can I download the extracted text as Word?",
+    "answer": "Yes. Use the DOCX download to save the extracted text as a Word document."
+   },
+   {
+    "question": "Is my PDF uploaded to a server?",
+    "answer": "No. PDF processing and OCR happen locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/genz-translator": {
+  "title": "Gen Z Translator: English to Gen Z Slang & Back",
+  "description": "Translate standard English into Gen Z slang, or decode Gen Z slang into plain English, with an AI translation model and a mini slang dictionary. Free online.",
+  "keywords": [
+   "gen z translator",
+   "gen z slang translator",
+   "english to gen z translator",
+   "gen z slang dictionary"
+  ],
+  "summary": "A Gen Z translator converts standard English into Gen Z slang, or explains Gen Z slang in plain English. This one uses an AI translation model and includes a mini dictionary of common slang.",
+  "aboutHeading": "Gen Z Translator: English to Gen Z Slang and Gen Z to Standard English",
+  "overview": [
+   "Gen Z slang changes quickly and can be confusing for people who are not familiar with it. This Gen Z translator works in two directions: Standard to Gen Z rewrites plain English using slang, and Gen Z to Standard decodes slang into plain English.",
+   "Enter text, choose the direction, and click Translate Vibes. The translation is produced by Google's Gemini AI model, so results can vary between requests. If the AI service is unavailable, the page shows a message that translation is offline.",
+   "A mini Gen Z slang dictionary explains common expressions such as cap / no cap, ghosting and rizz. You can swap direction, copy the translation, or reset the fields."
+  ],
+  "howToHeading": "How to Translate to or from Gen Z Slang",
+  "howTo": [
+   "Choose Standard to Gen Z or Gen Z to Standard.",
+   "Type or paste your text.",
+   "Click Translate Vibes.",
+   "Read the translation and copy it if needed.",
+   "Use the mini slang dictionary to learn common expressions."
+  ],
+  "exampleHeading": "Example: Translating a Sentence into Gen Z Slang",
+  "example": [
+   "Input: \"Hello! How are you doing today? I am very excited for our meeting.\"",
+   "With Standard to Gen Z selected, the AI might rewrite it with casual slang and expressions such as \"fr\" or \"no cap\".",
+   "Because the output is generated by AI, the exact wording can differ each time. Switch to Gen Z to Standard to decode slang back into plain English."
+  ],
+  "featuresHeading": "Gen Z Translator Features",
+  "features": [
+   "Two-way translation between standard English and Gen Z slang.",
+   "AI translation model.",
+   "Mini Gen Z slang dictionary.",
+   "Swap direction, copy and reset."
+  ],
+  "tipsHeading": "Tips for Using the Gen Z Translator",
+  "tips": [
+   "Slang meanings depend on context, so review AI output before sharing.",
+   "Use the dictionary to understand individual expressions.",
+   "Avoid entering private or sensitive text into AI translation."
+  ],
+  "faqHeading": "Gen Z Translator FAQs",
+  "faqs": [
+   {
+    "question": "Can this translator decode Gen Z slang into plain English?",
+    "answer": "Yes. Choose Gen Z to Standard to translate slang into standard English."
+   },
+   {
+    "question": "What does no cap mean?",
+    "answer": "\"No cap\" means \"no lie\" or \"for real\", used to emphasize that something is true."
+   },
+   {
+    "question": "Why is the translation different each time?",
+    "answer": "The translation is generated by an AI model, which can produce different wording for the same input."
+   },
+   {
+    "question": "What happens if the AI service is offline?",
+    "answer": "The page shows a message that the translation service is offline. Try again later."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/rgb-to-hex-converter": {
+  "title": "RGB to HEX Converter & Color Picker from Image",
+  "description": "Convert RGB values to HEX and HEX to RGB, pick colors from an uploaded image, and see complementary and analogous color harmonies. Free online.",
+  "keywords": [
+   "rgb to hex converter",
+   "hex to rgb converter",
+   "color picker from image",
+   "rgb to hex"
+  ],
+  "summary": "RGB and HEX are two ways to write the same color. This RGB to HEX converter converts between them, lets you pick colors from an uploaded image, and shows complementary and analogous colors.",
+  "aboutHeading": "RGB to HEX Converter, HEX to RGB and Color Picker from Image",
+  "overview": [
+   "RGB describes a color with red, green and blue values from 0 to 255. HEX writes the same color as a hash followed by six hexadecimal digits, two for each channel. This converter updates the HEX value when you change RGB values, and updates RGB when you enter a HEX value or use the color picker.",
+   "You can upload a photo or design and pick colors directly from it. Saved colors appear in the color history. The hue spectrum helps you explore colors, and the color harmony section shows the complement and analogous colors of the current color.",
+   "All conversion and processing happens locally in your browser."
+  ],
+  "howToHeading": "How to Convert RGB to HEX",
+  "howTo": [
+   "Enter red, green and blue values between 0 and 255.",
+   "Read the HEX value, which updates automatically.",
+   "To convert HEX to RGB, enter a HEX value or use the color picker.",
+   "Upload an image to pick colors directly from it.",
+   "Save colors to history and review the color harmonies."
+  ],
+  "exampleHeading": "Example: Converting RGB(255, 87, 51) to HEX",
+  "example": [
+   "Red 255 in hexadecimal is FF.",
+   "Green 87 in hexadecimal: 87 / 16 = 5 remainder 7, so 57.",
+   "Blue 51 in hexadecimal: 51 / 16 = 3 remainder 3, so 33.",
+   "The HEX color is #FF5733, a bright orange-red."
+  ],
+  "featuresHeading": "RGB to HEX Converter Features",
+  "features": [
+   "Two-way conversion between RGB and HEX.",
+   "Color picker and pick color from image.",
+   "Color history.",
+   "Complementary and analogous color harmonies."
+  ],
+  "tipsHeading": "Tips for Color Codes",
+  "tips": [
+   "HEX codes are not case-sensitive; #ff5733 and #FF5733 are the same color.",
+   "Use the image picker to match brand colors from a logo.",
+   "Check contrast when choosing text and background colors."
+  ],
+  "faqHeading": "RGB to HEX Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert RGB to HEX?",
+    "answer": "Convert each RGB value to a two-digit hexadecimal number and combine them. For example, RGB(255, 87, 51) is #FF5733."
+   },
+   {
+    "question": "Can I pick a color from an image?",
+    "answer": "Yes. Upload an image and use Pick Color to sample colors directly from it."
+   },
+   {
+    "question": "What is a complementary color?",
+    "answer": "A complementary color is opposite the current color on the color wheel, often used for contrast."
+   },
+   {
+    "question": "Is my image uploaded when picking colors?",
+    "answer": "No. Color conversion and image processing happen locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/text-case-converter": {
+  "title": "Text Case Converter: Upper, Lower, Title & camelCase",
+  "description": "Convert text to UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, kebab-case and more, or trim spaces and reverse text. Free.",
+  "keywords": [
+   "text case converter",
+   "uppercase to lowercase converter",
+   "title case converter",
+   "camelcase converter"
+  ],
+  "summary": "A text case converter changes the capitalization or format of text. This one converts text to uppercase, lowercase, title case, sentence case and programming cases such as camelCase, snake_case and kebab-case.",
+  "aboutHeading": "Text Case Converter for Uppercase, Lowercase, Title Case and Code Cases",
+  "overview": [
+   "Text case matters for headings, titles, code identifiers and URLs. This text case converter offers UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, CONSTANT_CASE, snake_case, kebab-case, dot.case, spaced text, toggle case, sPoNgEbOb case, Trim Spaces and Reverse.",
+   "Type or paste text, choose a case, and the converted text appears immediately. The text comparison shows characters, words and lines for the original and result. Copy Result copies the output, and Clear resets the input.",
+   "All text processing happens locally in your browser."
+  ],
+  "howToHeading": "How to Convert Text Case",
+  "howTo": [
+   "Type or paste your text into Input Text.",
+   "Click the case you want, such as Title Case or snake_case.",
+   "Read the converted text.",
+   "Compare characters, words and lines.",
+   "Click Copy Result to copy the output."
+  ],
+  "exampleHeading": "Example: Converting \"hello world example\" to Different Cases",
+  "example": [
+   "UPPERCASE: HELLO WORLD EXAMPLE",
+   "Title Case: Hello World Example",
+   "camelCase: helloWorldExample",
+   "snake_case: hello_world_example",
+   "kebab-case: hello-world-example"
+  ],
+  "featuresHeading": "Text Case Converter Features",
+  "features": [
+   "Uppercase, lowercase, title case and sentence case.",
+   "Programming cases: camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE and dot.case.",
+   "Trim spaces, reverse, toggle case and spaced text.",
+   "Character, word and line comparison."
+  ],
+  "tipsHeading": "Tips for Text Case",
+  "tips": [
+   "Use kebab-case for URL slugs and snake_case or camelCase for code variables.",
+   "Title case rules vary by style guide for short words such as \"of\" and \"the\".",
+   "Use Trim Spaces to remove extra spaces from pasted text."
+  ],
+  "faqHeading": "Text Case Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert uppercase to lowercase?",
+    "answer": "Paste the text and click lowercase. The converted text appears in the output area."
+   },
+   {
+    "question": "What is the difference between camelCase and PascalCase?",
+    "answer": "camelCase starts with a lowercase letter, as in helloWorld, while PascalCase starts with an uppercase letter, as in HelloWorld."
+   },
+   {
+    "question": "Can I convert text to kebab-case for URLs?",
+    "answer": "Yes. kebab-case joins words with hyphens, which is common in URL slugs."
+   },
+   {
+    "question": "Is my text uploaded when converting case?",
+    "answer": "No. Text processing happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/pdf-to-image-converter": {
+  "title": "PDF to Image Converter: PDF to PNG, JPG or WebP",
+  "description": "Convert PDF pages to PNG, JPG or WebP images, choose pages, adjust resolution, remove white backgrounds or invert colors, locally in your browser. Free online.",
+  "keywords": [
+   "pdf to image converter",
+   "pdf to png converter",
+   "pdf to jpg converter",
+   "convert pdf pages to images"
+  ],
+  "summary": "A PDF to image converter turns PDF pages into image files. This one converts PDF pages to PNG, JPG or WebP, lets you choose pages, and can remove white backgrounds or invert colors, all in your browser.",
+  "aboutHeading": "PDF to Image Converter: PDF to PNG, JPG and WebP",
+  "overview": [
+   "Images of PDF pages are useful for presentations, social posts, thumbnails and websites. This PDF to image converter renders each page and exports it as PNG (high quality), JPG (smaller size) or WebP (modern web).",
+   "Drop a PDF or click to browse, then select pages and choose the export format. Background removal options include None (original), Simple (remove white) and AI Removal (slower). Invert Colors flips light and dark areas, which can help with dark-themed documents.",
+   "Each rendered page can be downloaded as an image. Processing happens locally in the browser, so PDFs are not uploaded."
+  ],
+  "howToHeading": "How to Convert PDF Pages to Images",
+  "howTo": [
+   "Drop the PDF you want to turn into images into the upload area or click to browse.",
+   "Select the pages you want to convert.",
+   "Choose PNG, JPG or WebP as the export format.",
+   "Optionally choose background removal or invert colors.",
+   "Download each page as an image."
+  ],
+  "exampleHeading": "Example: Converting a PDF Slide Deck to PNG",
+  "example": [
+   "Upload a 10-page PDF presentation.",
+   "Choose PNG for high-quality images, and keep background removal set to None.",
+   "Render and download each page as a PNG image to use in slides, documents or social posts.",
+   "If you need smaller files for a website, choose JPG or WebP instead."
+  ],
+  "featuresHeading": "PDF to Image Converter Features",
+  "features": [
+   "Export pages as PNG, JPG or WebP.",
+   "Page selection.",
+   "Background removal options, including AI removal.",
+   "Invert colors and local browser processing."
+  ],
+  "tipsHeading": "Tips for PDF to Image Conversion",
+  "tips": [
+   "Use PNG for text and diagrams, and JPG or WebP for photo-heavy pages.",
+   "AI background removal is slower and may not suit every page.",
+   "Password-protected or damaged PDFs may fail to load."
+  ],
+  "faqHeading": "PDF to Image Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert a PDF to PNG?",
+    "answer": "Upload the PDF, choose PNG as the export format, select pages, and download each rendered page."
+   },
+   {
+    "question": "Can I convert only some pages?",
+    "answer": "Yes. Use page selection to choose which pages to convert."
+   },
+   {
+    "question": "Can I remove the white background from PDF pages?",
+    "answer": "Yes. Choose Simple to remove white, or AI Removal for slower AI-based removal."
+   },
+   {
+    "question": "Is my PDF uploaded when converting pages to images?",
+    "answer": "No. Rendering and conversion happen locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/merge-pdf": {
+  "title": "Merge PDF: Combine PDF Files Online",
+  "description": "Merge multiple PDF files into one document, reorder files, add page numbers and compress the output, processed locally in your browser. Free online PDF merger.",
+  "keywords": [
+   "merge pdf",
+   "combine pdf files",
+   "pdf merger online",
+   "join pdf files"
+  ],
+  "summary": "Merging PDFs combines several PDF files into one document. This merge PDF tool joins multiple PDFs in your browser, with page numbers and compression options.",
+  "aboutHeading": "Merge PDF: Combine Multiple PDF Files into One",
+  "overview": [
+   "Combining invoices, reports or scanned pages into one PDF makes sharing easier. This merge PDF tool accepts multiple PDF files and joins them in the order they appear in the list.",
+   "Drop PDF files or click to browse, and add more files with Add Files. The tool shows pages per file, total pages and total size. Files are limited to 25 MB each and 100 MB in total. Files that cannot be analyzed are skipped during merge.",
+   "Merge options include an output filename, page numbers and compression (on for a smaller file, off for faster merging). At least two valid PDF files are needed. Processing happens locally in the browser."
+  ],
+  "howToHeading": "How to Merge PDF Files",
+  "howTo": [
+   "Drop PDF files into the upload area or click to browse.",
+   "Add more files if needed and check the order.",
+   "Set the output filename.",
+   "Optionally enable page numbers or compression.",
+   "Click Merge PDFs and download the merged PDF."
+  ],
+  "exampleHeading": "Example: Combining Three Reports",
+  "example": [
+   "Add three PDF reports: a 4-page summary, a 10-page analysis and a 2-page appendix.",
+   "The tool shows 16 total pages.",
+   "Enable page numbers and compression, then click Merge PDFs.",
+   "The merged PDF contains all 16 pages in the order of the files, with page numbers added."
+  ],
+  "featuresHeading": "Merge PDF Features",
+  "features": [
+   "Combine multiple PDF files into one.",
+   "Pages per file, total pages and total size.",
+   "Optional page numbers and compression.",
+   "PDF merging processed locally in the browser."
+  ],
+  "tipsHeading": "Tips for Merging PDFs",
+  "tips": [
+   "Check the file order before merging.",
+   "Use compression if the merged file will be emailed.",
+   "Encrypted or damaged PDFs may be skipped."
+  ],
+  "faqHeading": "Merge PDF FAQs",
+  "faqs": [
+   {
+    "question": "How do I combine PDF files into one?",
+    "answer": "Add at least two PDF files, arrange them in order, set options and click Merge PDFs, then download the merged file."
+   },
+   {
+    "question": "Is there a file size limit?",
+    "answer": "Yes. Each file can be up to 25 MB, and the total size up to 100 MB."
+   },
+   {
+    "question": "Can I add page numbers to the merged PDF?",
+    "answer": "Yes. Enable the page numbers option before merging."
+   },
+   {
+    "question": "Are my PDFs uploaded?",
+    "answer": "No. Merging happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/split-pdf": {
+  "title": "Split PDF: Extract Pages or Split by Range",
+  "description": "Split a PDF by page range, extract selected pages, or split every N pages, with page previews and ZIP download, processed locally in your browser. Free online.",
+  "keywords": [
+   "split pdf",
+   "extract pages from pdf",
+   "split pdf by pages",
+   "pdf splitter online"
+  ],
+  "summary": "Splitting a PDF separates it into smaller files or extracts chosen pages. This split PDF tool splits by range, extracts pages such as 1, 3-5, 8, or splits every N pages, and downloads the result as a ZIP.",
+  "aboutHeading": "Split PDF: Extract Pages, Split by Range or Every N Pages",
+  "overview": [
+   "Large PDFs are often easier to share when divided into sections. This split PDF tool offers three modes: split by range using From Page and To Page, extract specific pages using commas and hyphens (for example 1, 3-5, 8), and split every N pages.",
+   "Drop a PDF or click to browse. Files up to 50 MB are supported. Page previews help you check which pages you are selecting. Compression can be enabled to reduce output size.",
+   "After splitting, download the output as a ZIP file. Processing happens locally in the browser."
+  ],
+  "howToHeading": "How to Split a PDF",
+  "howTo": [
+   "Drop the PDF you want to split into the upload area or click to browse.",
+   "Choose a mode: range, extract, or every N pages.",
+   "Enter the page range, page numbers or pages per file.",
+   "Check the page previews.",
+   "Click Split PDF and download the ZIP."
+  ],
+  "exampleHeading": "Example: Extracting Pages 1, 3-5 and 8",
+  "example": [
+   "Upload a 12-page PDF and choose extract mode.",
+   "Enter 1, 3-5, 8 in the page numbers field.",
+   "The selected pages are 1, 3, 4, 5 and 8, five pages in total.",
+   "Click Split PDF and download the extracted pages."
+  ],
+  "featuresHeading": "Split PDF Features",
+  "features": [
+   "Split by page range.",
+   "Extract specific pages with commas and hyphens.",
+   "Split every N pages.",
+   "Page previews, compression and ZIP download."
+  ],
+  "tipsHeading": "Tips for Splitting PDFs",
+  "tips": [
+   "Use extract mode when you need a custom set of pages.",
+   "Use every N pages to divide a long document into equal parts.",
+   "Check previews to confirm page numbers before splitting."
+  ],
+  "faqHeading": "Split PDF FAQs",
+  "faqs": [
+   {
+    "question": "How do I extract specific pages from a PDF?",
+    "answer": "Choose extract mode and enter page numbers separated by commas, using hyphens for ranges, such as 1, 3-5, 8."
+   },
+   {
+    "question": "Can I split a PDF into equal parts?",
+    "answer": "Yes. Use the every N pages mode and set how many pages each file should contain."
+   },
+   {
+    "question": "What is the file size limit for splitting a PDF?",
+    "answer": "PDF files up to 50 MB are supported."
+   },
+   {
+    "question": "Is my PDF uploaded when splitting?",
+    "answer": "No. Splitting happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/delete-pdf-pages": {
+  "title": "Delete Pages from PDF Online",
+  "description": "Delete unwanted pages from a PDF by clicking previews or entering page numbers such as 1, 3-5, 8, then download the cleaned PDF. Runs locally in your browser.",
+  "keywords": [
+   "delete pages from pdf",
+   "remove pages from pdf",
+   "delete pdf pages online",
+   "pdf page remover"
+  ],
+  "summary": "Deleting PDF pages removes unwanted pages while keeping the rest. This tool lets you select pages to delete from previews or by entering page numbers, then downloads the cleaned PDF.",
+  "aboutHeading": "Delete Pages from PDF with Previews and Page Numbers",
+  "overview": [
+   "Scanned documents often include blank pages, duplicates or pages you do not want to share. This tool removes selected pages from a PDF and keeps the remaining pages in order.",
+   "Drop a PDF or click to browse. Files up to 25 MB are supported. Select pages from the previews, or enter pages to delete using commas and hyphens, such as 1, 3-5, 8. The kept vs deleted summary shows how many pages will remain.",
+   "Set the output filename and choose compression on or off. At least one page must remain. Processing happens locally in the browser."
+  ],
+  "howToHeading": "How to Delete Pages from a PDF",
+  "howTo": [
+   "Drop the PDF you want to clean up into the upload area or click to browse.",
+   "Click page previews to select pages, or enter page numbers such as 1, 3-5, 8.",
+   "Check the kept vs deleted summary.",
+   "Set the cleaned PDF filename and compression option.",
+   "Click Delete Selected Pages and download the result."
+  ],
+  "exampleHeading": "Example: Removing Blank Pages from a Scan",
+  "example": [
+   "Upload a 10-page scanned document where pages 2, 6 and 7 are blank.",
+   "Enter 2, 6-7 in the pages to delete field.",
+   "The summary shows 3 pages deleted and 7 pages kept.",
+   "Click Delete Selected Pages and download the cleaned PDF with 7 pages."
+  ],
+  "featuresHeading": "Delete PDF Pages Features",
+  "features": [
+   "Select pages from previews or by page numbers.",
+   "Kept vs deleted summary.",
+   "Custom filename and compression option for the cleaned PDF.",
+   "PDF page deletion processed locally in the browser."
+  ],
+  "tipsHeading": "Tips for Deleting PDF Pages",
+  "tips": [
+   "Check previews to make sure you selected the correct pages.",
+   "Keep a copy of the original PDF in case you need a deleted page later.",
+   "You cannot delete every page; at least one page must remain."
+  ],
+  "faqHeading": "Delete PDF Pages FAQs",
+  "faqs": [
+   {
+    "question": "How do I remove pages from a PDF?",
+    "answer": "Upload the PDF, select the pages to delete from the previews or enter page numbers, then click Delete Selected Pages and download the result."
+   },
+   {
+    "question": "Can I delete a range of pages at once?",
+    "answer": "Yes. Enter ranges with hyphens and separate entries with commas, such as 1, 3-5, 8."
+   },
+   {
+    "question": "Can I delete all pages?",
+    "answer": "No. At least one page must remain in the PDF."
+   },
+   {
+    "question": "Is my PDF uploaded when deleting pages?",
+    "answer": "No. Page deletion happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/organize-pdf-pages": {
+  "title": "Organize PDF Pages: Reorder, Reverse & Rearrange",
+  "description": "Reorder PDF pages by dragging or using move buttons, reverse or shuffle the order, and download the reorganized PDF, processed locally in your browser. Free.",
+  "keywords": [
+   "organize pdf pages",
+   "reorder pdf pages",
+   "rearrange pdf pages online",
+   "reverse pdf page order"
+  ],
+  "summary": "Organizing PDF pages means changing their order. This tool lets you drag pages to reorder them, move pages to the front or back, and reverse, shuffle or reset the order before downloading.",
+  "aboutHeading": "Organize PDF Pages: Reorder and Rearrange Pages Online",
+  "overview": [
+   "Pages can end up out of order after scanning or combining documents. This tool lets you rearrange the pages of a PDF and download a new file in the chosen order.",
+   "Drop a PDF or click to browse. Files up to 25 MB are supported. Tap and hold a page to reorder it, or use the move buttons. Move to front and move to back send a page to either end. Reverse flips the order, Shuffle randomizes it, and Reset restores the original order.",
+   "Set the output filename and compression option, then download the organized PDF. Processing happens locally in the browser."
+  ],
+  "howToHeading": "How to Reorder PDF Pages",
+  "howTo": [
+   "Drop the PDF whose pages you want to reorder into the upload area or click to browse.",
+   "Drag pages to the desired position, or use the move buttons.",
+   "Use Reverse, Shuffle or Reset if helpful.",
+   "Set the reorganized PDF filename and compression option.",
+   "Download the organized PDF."
+  ],
+  "exampleHeading": "Example: Fixing a PDF Scanned in Reverse Order",
+  "example": [
+   "Upload a 6-page PDF that was scanned from the last page to the first.",
+   "Click Reverse. The page order becomes 6, 5, 4, 3, 2, 1 of the current order, which restores 1 to 6.",
+   "Check the previews, then download the organized PDF."
+  ],
+  "featuresHeading": "Organize PDF Pages Features",
+  "features": [
+   "Drag and drop page reordering.",
+   "Move to front and move to back.",
+   "Reverse, shuffle and reset.",
+   "Custom filename and compression option for the reorganized PDF."
+  ],
+  "tipsHeading": "Tips for Organizing PDF Pages",
+  "tips": [
+   "Check the page order in the previews before downloading.",
+   "Use Reset to return to the original order.",
+   "Keep the original file until you confirm the new order."
+  ],
+  "faqHeading": "Organize PDF Pages FAQs",
+  "faqs": [
+   {
+    "question": "How do I rearrange pages in a PDF?",
+    "answer": "Upload the PDF, drag pages into the desired order or use the move buttons, then download the organized PDF."
+   },
+   {
+    "question": "Can I reverse the page order?",
+    "answer": "Yes. Click Reverse to flip the current page order."
+   },
+   {
+    "question": "Can I undo changes to the order?",
+    "answer": "Reset restores the original page order."
+   },
+   {
+    "question": "Is my PDF uploaded when reordering pages?",
+    "answer": "No. Page reordering happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/morse-code-translator": {
+  "title": "Morse Code Translator: Text to Morse & Morse to Text",
+  "description": "Translate text to Morse code and Morse code to text, play the Morse audio at adjustable speed, flash the signal, and view a reference chart. Free online.",
+  "keywords": [
+   "morse code translator",
+   "text to morse code",
+   "morse code to text",
+   "morse code translator with sound"
+  ],
+  "summary": "Morse code represents letters and numbers as dots and dashes. This Morse code translator converts text to Morse and Morse to text, and can play the code as audio or flash it as light.",
+  "aboutHeading": "Morse Code Translator: Text to Morse Code and Morse Code to Text",
+  "overview": [
+   "Morse code uses short signals (dots) and long signals (dashes) to represent letters, numbers and some punctuation. This translator has two modes: Text to Morse and Morse to Text.",
+   "Type text to see the Morse output, or enter Morse using dots (.) and dashes (-), with spaces between letters, to decode it into text. Adjust the playback speed in WPM and the flash color, then use Play Audio or Flash Light.",
+   "A Morse code reference chart lists the codes for letters and numbers. Copy the output or clear the fields. Translation happens locally in the browser."
+  ],
+  "howToHeading": "How to Translate Morse Code",
+  "howTo": [
+   "Choose Text to Morse or Morse to Text.",
+   "Type text, or enter Morse code using . and - with spaces between letters.",
+   "Read the translation.",
+   "Adjust speed and flash color, then play audio or flash the light.",
+   "Copy the output if needed."
+  ],
+  "exampleHeading": "Example: Translating SOS to Morse Code",
+  "example": [
+   "S is three dots: ...",
+   "O is three dashes: ---",
+   "SOS is written ... --- ...",
+   "Switch to Morse to Text and enter ... --- ... to decode it back to SOS."
+  ],
+  "featuresHeading": "Morse Code Translator Features",
+  "features": [
+   "Text to Morse and Morse to text.",
+   "Audio playback with adjustable speed.",
+   "Flashing light with color choice.",
+   "Morse code reference chart."
+  ],
+  "tipsHeading": "Tips for Morse Code",
+  "tips": [
+   "Separate letters with spaces and words with a slash or wider gap when decoding.",
+   "Use slower speeds when learning to recognize letters by sound.",
+   "Check the reference chart for punctuation codes."
+  ],
+  "faqHeading": "Morse Code Translator FAQs",
+  "faqs": [
+   {
+    "question": "What is SOS in Morse code?",
+    "answer": "SOS is ... --- ..., three dots, three dashes and three dots."
+   },
+   {
+    "question": "Can I convert Morse code back to text?",
+    "answer": "Yes. Choose Morse to Text and enter dots and dashes, with spaces between letters."
+   },
+   {
+    "question": "Can I hear the Morse code?",
+    "answer": "Yes. Use Play Audio and adjust the speed in WPM, or use Flash Light to see the signal."
+   },
+   {
+    "question": "Is my text uploaded when translating Morse code?",
+    "answer": "No. Translation happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/html-to-markdown-converter": {
+  "title": "HTML to Markdown Converter & Markdown to HTML",
+  "description": "Convert HTML to Markdown and Markdown to HTML, with live preview, character, word and line counts, copy and download. Runs locally in your browser. Free online.",
+  "keywords": [
+   "html to markdown converter",
+   "markdown to html converter",
+   "convert html to markdown online",
+   "html to md"
+  ],
+  "summary": "Markdown is a lightweight way to format text that is popular in documentation and README files. This converter turns HTML into Markdown and Markdown into HTML, with a live preview.",
+  "aboutHeading": "HTML to Markdown Converter and Markdown to HTML Converter",
+  "overview": [
+   "Moving content between websites, editors and documentation often requires switching between HTML and Markdown. This converter has two modes: HTML to Markdown and Markdown to HTML.",
+   "In HTML to Markdown mode, headings become # headings, bold and italic tags become ** and * markers, links become [text](url), images become ![alt](url), and lists, blockquotes, code blocks, inline code, strikethrough, horizontal rules and tables are converted to Markdown. Comments are removed, and container tags such as div and span are stripped while keeping their content.",
+   "The page shows character, word and line counts for input and output, a live preview, and copy and download buttons. Conversion happens locally in the browser."
+  ],
+  "howToHeading": "How to Convert HTML to Markdown",
+  "howTo": [
+   "Choose HTML to Markdown or Markdown to HTML.",
+   "Paste your HTML or Markdown into the input area.",
+   "Review the converted output and live preview.",
+   "Check the character, word and line counts.",
+   "Copy or download the result."
+  ],
+  "exampleHeading": "Example: Converting HTML Headings, Bold Text and Links",
+  "example": [
+   "HTML input: <h2>Welcome</h2><p>Read the <strong>guide</strong> at <a href=\"https://example.com\">our site</a>.</p>",
+   "Markdown output:",
+   "## Welcome",
+   "Read the **guide** at [our site](https://example.com).",
+   "Switch to Markdown to HTML to convert Markdown back into HTML."
+  ],
+  "featuresHeading": "HTML to Markdown Converter Features",
+  "features": [
+   "Two-way conversion between HTML and Markdown.",
+   "Headings, emphasis, links, images, lists, tables, quotes and code.",
+   "Live preview and input/output statistics.",
+   "Copy and download."
+  ],
+  "tipsHeading": "Tips for HTML to Markdown Conversion",
+  "tips": [
+   "Review complex HTML such as nested layouts, which may lose styling.",
+   "Check tables and nested lists after conversion.",
+   "Use the live preview to confirm the result looks right."
+  ],
+  "faqHeading": "HTML to Markdown Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert HTML to Markdown?",
+    "answer": "Choose HTML to Markdown, paste the HTML, and copy or download the Markdown output."
+   },
+   {
+    "question": "Can I convert Markdown to HTML with this tool?",
+    "answer": "Yes. Switch to Markdown to HTML mode and paste your Markdown."
+   },
+   {
+    "question": "Does it convert HTML tables to Markdown tables?",
+    "answer": "Yes. Tables are converted to Markdown pipe tables, with the first row treated as the header."
+   },
+   {
+    "question": "Is my content uploaded?",
+    "answer": "No. HTML and Markdown conversion happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/english-to-ipa-translator": {
+  "title": "English to IPA Translator: Phonetic Transcription",
+  "description": "Convert English text to IPA phonetic transcription in British or American accent, or convert IPA back to English, with a symbol reference. Free online.",
+  "keywords": [
+   "english to ipa translator",
+   "ipa transcription generator",
+   "phonetic transcription english",
+   "ipa to english"
+  ],
+  "summary": "The International Phonetic Alphabet (IPA) shows how words are pronounced. This English to IPA translator converts English text into IPA in British or American accent, and can convert IPA back to English.",
+  "aboutHeading": "English to IPA Translator for Phonetic Transcription",
+  "overview": [
+   "IPA symbols represent speech sounds consistently, which helps language learners, teachers and writers show pronunciation. This translator converts English text to IPA and IPA text back to English.",
+   "Choose English to IPA or IPA to English, and select British or American accent. The tool looks up common words in an accent-specific dictionary and applies pronunciation rules to other words, so unusual words or names may be transcribed approximately.",
+   "An IPA symbol reference lists short vowels, long vowels, diphthongs and consonants with examples. You can listen to the input, copy the output or download it. Conversion happens locally in the browser."
+  ],
+  "howToHeading": "How to Convert English to IPA",
+  "howTo": [
+   "Choose English to IPA.",
+   "Select British or American accent.",
+   "Type or paste English text.",
+   "Click Convert and read the IPA transcription.",
+   "Use Speak to listen, or copy or download the output."
+  ],
+  "exampleHeading": "Example: Transcribing \"hello\" in IPA",
+  "example": [
+   "Enter \"hello\" and choose English to IPA.",
+   "In this tool's dictionary, the British transcription is hɛˈləʊ and the American transcription is həˈloʊ.",
+   "The stress mark ˈ shows which syllable is stressed.",
+   "Switch accent to compare British and American pronunciations."
+  ],
+  "featuresHeading": "English to IPA Translator Features",
+  "features": [
+   "English to IPA and IPA to English.",
+   "British and American accents.",
+   "IPA symbol reference chart.",
+   "Speech playback, copy and download."
+  ],
+  "tipsHeading": "Tips for IPA Transcription",
+  "tips": [
+   "Choose the accent that matches your learning goals.",
+   "Check names and rare words, which may be transcribed by rules rather than dictionary entries.",
+   "Use the symbol reference to learn unfamiliar IPA symbols."
+  ],
+  "faqHeading": "English to IPA Translator FAQs",
+  "faqs": [
+   {
+    "question": "What is IPA?",
+    "answer": "IPA is the International Phonetic Alphabet, a system of symbols that represents the sounds of spoken language."
+   },
+   {
+    "question": "Does the translator support British and American pronunciation?",
+    "answer": "Yes. Choose British or American accent before converting."
+   },
+   {
+    "question": "Can I convert IPA back to English?",
+    "answer": "Yes. Choose IPA to English and enter IPA symbols."
+   },
+   {
+    "question": "Is the transcription always exact?",
+    "answer": "Common words use a dictionary, while other words use pronunciation rules, so some words may be approximate."
+   }
+  ]
+ },
+ "/utility-tools/audio-bitrate-converter": {
+  "title": "Audio Bitrate Converter: bps, kbps & Mbps",
+  "description": "Convert audio bitrates between bps, kbps and Mbps, and compare common audio bitrates such as 128, 192 and 320 kbps. Free online bitrate calculator.",
+  "keywords": [
+   "audio bitrate converter",
+   "kbps to mbps converter",
+   "bitrate calculator",
+   "mbps to kbps"
+  ],
+  "summary": "Bitrate measures how much data is used per second of audio or video. This audio bitrate converter converts a bitrate between bps, kbps and Mbps and lists common bitrates for reference.",
+  "aboutHeading": "Audio Bitrate Converter for bps, kbps and Mbps",
+  "overview": [
+   "Bitrate is usually written in bits per second (bps), kilobits per second (kbps) or megabits per second (Mbps). Higher bitrates generally mean better audio quality and larger files.",
+   "Enter the input bitrate, choose the input unit (kbps or Mbps), choose the output unit (bps, kbps or Mbps), and click Calculate. The converter uses decimal units: 1 kbps = 1,000 bps and 1 Mbps = 1,000,000 bps.",
+   "A reference list shows common bitrates. This tool converts bitrate units only; it does not change audio files. To convert audio formats, use the Audio Format Converter, or extract audio from videos with the Video to Audio Extractor. Calculation happens locally in the browser."
+  ],
+  "howToHeading": "How to Convert Audio Bitrate Units",
+  "howTo": [
+   "Enter the bitrate value.",
+   "Choose the input unit, kbps or Mbps.",
+   "Choose the output unit: bps, kbps or Mbps.",
+   "Click Calculate to convert the bitrate.",
+   "Copy the result if needed."
+  ],
+  "exampleHeading": "Example: Converting 320 kbps to Mbps and bps",
+  "example": [
+   "320 kbps = 320 x 1,000 = 320,000 bps.",
+   "320 kbps = 320 / 1,000 = 0.32 Mbps.",
+   "A 1.5 Mbps audio stream = 1,500 kbps = 1,500,000 bps."
+  ],
+  "featuresHeading": "Audio Bitrate Converter Features",
+  "features": [
+   "Convert between bps, kbps and Mbps.",
+   "Decimal unit conversion.",
+   "Reference list of common bitrates.",
+   "Copy result and local calculation."
+  ],
+  "tipsHeading": "Tips for Audio Bitrates",
+  "tips": [
+   "Bitrate units use bits, while file sizes often use bytes; 8 bits = 1 byte.",
+   "Streaming services list bitrates in kbps for audio and Mbps for video.",
+   "Higher bitrate usually improves quality but increases file size."
+  ],
+  "faqHeading": "Audio Bitrate Converter FAQs",
+  "faqs": [
+   {
+    "question": "How many kbps are in 1 Mbps?",
+    "answer": "1 Mbps = 1,000 kbps using decimal units."
+   },
+   {
+    "question": "How do I convert kbps to bps?",
+    "answer": "Multiply kbps by 1,000. For example, 128 kbps = 128,000 bps."
+   },
+   {
+    "question": "Does this tool change the bitrate of an audio file?",
+    "answer": "No. It converts bitrate units only. Use the Audio Format Converter to convert audio files."
+   },
+   {
+    "question": "What is a good audio bitrate?",
+    "answer": "Common MP3 bitrates include 128 kbps, 192 kbps and 320 kbps; higher bitrates generally sound better."
+   }
+  ]
+ },
+ "/utility-tools/markdown-file-viewer": {
+  "title": "Markdown Viewer: Preview .md Files Online",
+  "description": "Open and preview Markdown (.md) files in your browser, edit the source, switch light or GitHub dark themes, and export HTML. Free online viewer.",
+  "keywords": [
+   "markdown viewer",
+   "md file viewer",
+   "markdown preview online",
+   "open md file online"
+  ],
+  "summary": "A Markdown viewer displays Markdown files as formatted pages. This Markdown file viewer opens .md and .markdown files, shows the source and rendered preview side by side, and can export HTML.",
+  "aboutHeading": "Markdown Viewer and .md File Viewer Online",
+  "overview": [
+   "Markdown files are plain text with simple formatting symbols, so opening them in a text editor shows the raw symbols. This viewer renders Markdown as formatted headings, lists, links, code and tables.",
+   "Drop a .md or .markdown file (up to 500 KB) or paste Markdown into the source editor. The rendered preview updates as you edit. Choose Light or GitHub Dark theme, and open the preview fullscreen.",
+   "Copy the generated HTML, or download it as HTML or download the Markdown as .md. File processing happens locally in the browser."
+  ],
+  "howToHeading": "How to View a Markdown File",
+  "howTo": [
+   "Drop a .md or .markdown file into the upload area, or paste Markdown into the source editor.",
+   "Read the rendered preview.",
+   "Choose Light or GitHub Dark theme.",
+   "Use fullscreen for a larger preview.",
+   "Copy HTML or download HTML or MD."
+  ],
+  "exampleHeading": "Example: Previewing a README File",
+  "example": [
+   "Drop a README.md file into the viewer.",
+   "The source shows lines such as # Project Title and - item, while the preview shows a formatted heading and bullet list.",
+   "Switch to GitHub Dark to see how the README might look in a dark theme, then download the HTML if you want to share a formatted version."
+  ],
+  "featuresHeading": "Markdown Viewer Features",
+  "features": [
+   "Open .md and .markdown files up to 500 KB.",
+   "Source editor and rendered preview.",
+   "Light and GitHub Dark themes, fullscreen preview.",
+   "Copy HTML, download HTML and download MD."
+  ],
+  "tipsHeading": "Tips for Viewing Markdown",
+  "tips": [
+   "Markdown rendering can differ slightly between apps.",
+   "Use the source editor to test changes before saving.",
+   "Large files over 500 KB need to be split or opened elsewhere."
+  ],
+  "faqHeading": "Markdown Viewer FAQs",
+  "faqs": [
+   {
+    "question": "How do I open an .md file online?",
+    "answer": "Drop the .md file into the viewer or paste its contents. The rendered preview appears next to the source."
+   },
+   {
+    "question": "Can the Markdown viewer export HTML?",
+    "answer": "Yes. Use Copy HTML or Download HTML to get the rendered HTML."
+   },
+   {
+    "question": "What is the file size limit for Markdown files?",
+    "answer": "Markdown files up to 500 KB are supported."
+   },
+   {
+    "question": "Is my file uploaded?",
+    "answer": "No. File processing happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/audio-format-converter": {
+  "title": "Audio Converter: Convert Audio to MP3 or WAV",
+  "description": "Convert MP3, WAV, AAC, OGG and FLAC audio to MP3 or WAV in your browser, with MP3 quality from 128 to 320 kbps. Free online audio format converter.",
+  "keywords": [
+   "audio converter",
+   "convert audio to mp3",
+   "wav to mp3 converter",
+   "mp3 to wav converter"
+  ],
+  "summary": "An audio converter changes an audio file from one format to another. This audio format converter converts MP3, WAV, AAC, OGG and FLAC files to MP3 or WAV locally in your browser.",
+  "aboutHeading": "Audio Format Converter: Convert Audio to MP3 or WAV",
+  "overview": [
+   "Audio files come in many formats, and some devices or apps only accept certain ones. This converter accepts MP3, WAV, AAC, OGG and FLAC files and converts them to MP3 (compressed) or WAV (lossless).",
+   "Upload an audio file, choose the output format, and for MP3 choose a quality: Low (128 kbps), Standard (192 kbps), High (256 kbps) or Very High (320 kbps). Higher bitrates give better quality and larger files. The tool can estimate the MP3 output size from the bitrate and duration.",
+   "Click Convert, then download the converted file. Conversion happens locally in the browser, so files are not uploaded."
+  ],
+  "howToHeading": "How to Convert an Audio File",
+  "howTo": [
+   "Upload an audio file (MP3, WAV, AAC, OGG or FLAC).",
+   "Choose MP3 (compressed) or WAV (lossless) as the output format.",
+   "For MP3 output, choose a quality from 128 to 320 kbps.",
+   "Click Convert and wait for processing.",
+   "Download the converted file."
+  ],
+  "exampleHeading": "Example: Converting a FLAC File to MP3",
+  "example": [
+   "Upload a FLAC file that is 4 minutes long.",
+   "Choose MP3 and Standard quality (192 kbps).",
+   "Estimated size = 192,000 bits/s x 240 s / 8 = about 5.76 MB.",
+   "Click Convert and download the MP3, which is usually much smaller than the original FLAC."
+  ],
+  "featuresHeading": "Audio Format Converter Features",
+  "features": [
+   "Input formats: MP3, WAV, AAC, OGG and FLAC.",
+   "Output formats: MP3 and WAV.",
+   "MP3 quality presets from 128 to 320 kbps.",
+   "Local browser conversion."
+  ],
+  "tipsHeading": "Tips for Audio Conversion",
+  "tips": [
+   "Use WAV when you need lossless audio for editing.",
+   "Use 256 or 320 kbps MP3 for better quality.",
+   "Converting a low-bitrate MP3 to a higher bitrate does not improve quality."
+  ],
+  "faqHeading": "Audio Format Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert WAV to MP3?",
+    "answer": "Upload the WAV file, choose MP3 as the output format, select a quality, click Convert and download the MP3."
+   },
+   {
+    "question": "Which audio formats can I upload?",
+    "answer": "The converter supports MP3, WAV, AAC, OGG and FLAC files, depending on browser support."
+   },
+   {
+    "question": "What MP3 quality options are available?",
+    "answer": "Low (128 kbps), Standard (192 kbps), High (256 kbps) and Very High (320 kbps)."
+   },
+   {
+    "question": "Are audio files uploaded to a server?",
+    "answer": "No. Audio conversion happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/video-to-audio-extractor": {
+  "title": "Video to Audio Extractor: Extract MP3 or WAV from Video",
+  "description": "Extract audio from MP4, MOV, AVI, MKV and WebM videos and save it as MP3 or WAV, with MP3 quality options, processed locally in your browser. Free online.",
+  "keywords": [
+   "video to audio extractor",
+   "extract audio from video",
+   "mp4 to mp3 converter",
+   "video to mp3"
+  ],
+  "summary": "A video to audio extractor saves the sound from a video as an audio file. This tool extracts audio from MP4, MOV, AVI, MKV and WebM videos and saves it as MP3 or WAV in your browser.",
+  "aboutHeading": "Video to Audio Extractor: MP4 to MP3 and Video to WAV",
+  "overview": [
+   "You may want the audio from a video for listening, podcasts, music practice or transcription. This extractor accepts MP4, MOV, AVI, MKV and WebM videos and saves the audio track as MP3 (compressed) or WAV (lossless).",
+   "Upload a video, choose the output format, and for MP3 choose a quality: Low (128 kbps), Standard (192 kbps), High (256 kbps) or Very High (320 kbps). Click Extract Audio, then download the result.",
+   "Processing happens locally in the browser, so videos are not uploaded."
+  ],
+  "howToHeading": "How to Extract Audio from a Video",
+  "howTo": [
+   "Upload a video file (MP4, MOV, AVI, MKV or WebM).",
+   "Choose MP3 or WAV as the extracted audio format.",
+   "For MP3 extraction, choose the quality bitrate.",
+   "Click Extract Audio.",
+   "Download the extracted audio."
+  ],
+  "exampleHeading": "Example: Extracting MP3 Audio from an MP4 Lecture",
+  "example": [
+   "Upload an MP4 recording of a lecture.",
+   "Choose MP3 and Standard quality (192 kbps), which is fine for speech.",
+   "Click Extract Audio and download the MP3.",
+   "The audio file is much smaller than the video and can be played on audio apps."
+  ],
+  "featuresHeading": "Video to Audio Extractor Features",
+  "features": [
+   "Input videos: MP4, MOV, AVI, MKV and WebM.",
+   "Output audio: MP3 or WAV.",
+   "Extracted MP3 quality from 128 to 320 kbps.",
+   "Local browser processing."
+  ],
+  "tipsHeading": "Tips for Extracting Audio",
+  "tips": [
+   "Use 128 or 192 kbps for speech and higher bitrates for music.",
+   "Use WAV if you plan to edit the audio further.",
+   "Some video codecs may not be supported by every browser."
+  ],
+  "faqHeading": "Video to Audio Extractor FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert MP4 to MP3?",
+    "answer": "Upload the MP4 video, choose MP3 as the output format and a quality, click Extract Audio, and download the MP3."
+   },
+   {
+    "question": "Which video formats are supported?",
+    "answer": "The tool supports MP4, MOV, AVI, MKV and WebM, depending on browser support."
+   },
+   {
+    "question": "Can I extract audio as WAV?",
+    "answer": "Yes. Choose WAV (Lossless) as the output format."
+   },
+   {
+    "question": "Is my video uploaded when extracting audio?",
+    "answer": "No. Audio extraction happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/reels-downloader": {
+  "title": "Instagram Reels Downloader: Save Reels as Video",
+  "description": "Download public Instagram Reels by pasting the Reel link, preview the video and save it to your device. Free online Instagram Reels downloader.",
+  "keywords": [
+   "instagram reels downloader",
+   "download instagram reels",
+   "reels download online",
+   "save instagram reels video"
+  ],
+  "summary": "An Instagram Reels downloader saves a public Reel as a video file. This tool takes an Instagram Reel link, fetches the video and lets you preview and save it.",
+  "aboutHeading": "Instagram Reels Downloader to Save Reels Videos",
+  "overview": [
+   "Instagram does not offer a download button for most Reels. This downloader lets you paste a Reel link to fetch the video for personal use.",
+   "Open Instagram, find the Reel, and copy its link. Paste the link into the input, or use Paste from clipboard, then click Download. When the video is ready, preview it and click Save Video. If the download does not start, right-click the video and choose Save Video As.",
+   "Only public Reels can be fetched; private or unavailable Reels will show an error. The link is sent to the site's download service to fetch the video. Respect creators' rights and Instagram's terms, and only download content you have permission to use."
+  ],
+  "howToHeading": "How to Download an Instagram Reel",
+  "howTo": [
+   "Open Instagram, find the Reel and copy its link.",
+   "Paste the Reel link into the input field.",
+   "Click Download.",
+   "Preview the Reel when it is ready.",
+   "Click Save Video, or right-click and choose Save Video As."
+  ],
+  "exampleHeading": "Example: Saving a Public Reel",
+  "example": [
+   "Copy a link such as https://www.instagram.com/reel/ABC123/ from a public Reel.",
+   "Paste the Reel link into the downloader and click Download.",
+   "When the video is ready, preview it and save it to your device.",
+   "If the Reel is private, the tool cannot fetch it."
+  ],
+  "featuresHeading": "Instagram Reels Downloader Features",
+  "features": [
+   "Paste a Reel link or use the clipboard.",
+   "Reel preview before saving.",
+   "Save Video button for the Reel.",
+   "Clear and copy Reel URL options."
+  ],
+  "tipsHeading": "Tips for Downloading Reels",
+  "tips": [
+   "Make sure the link is a Reel URL from a public account.",
+   "Only download videos you have the right to use.",
+   "If saving fails, try right-clicking the preview and choosing Save Video As."
+  ],
+  "faqHeading": "Instagram Reels Downloader FAQs",
+  "faqs": [
+   {
+    "question": "How do I download an Instagram Reel?",
+    "answer": "Copy the Reel link from Instagram, paste it into the downloader, click Download, then preview and save the video."
+   },
+   {
+    "question": "Can I download private Reels?",
+    "answer": "No. Only public Reels can be fetched."
+   },
+   {
+    "question": "Why did the download not start?",
+    "answer": "Right-click the video preview and choose Save Video As, or check your connection and try again."
+   },
+   {
+    "question": "Is it legal to download Reels?",
+    "answer": "Download only content you own or have permission to use, and follow copyright law and Instagram's terms."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/tiktok-downloader": {
+  "title": "TikTok Downloader: Save TikTok Videos Online",
+  "description": "Download public TikTok videos by pasting the video link, preview the video and save it to your device. Free online TikTok video downloader.",
+  "keywords": [
+   "tiktok downloader",
+   "download tiktok video",
+   "tiktok video download online",
+   "save tiktok video"
+  ],
+  "summary": "A TikTok downloader saves a public TikTok video to your device. This tool takes a TikTok video link, fetches the video and lets you preview and save it.",
+  "aboutHeading": "TikTok Downloader to Save TikTok Videos",
+  "overview": [
+   "Sometimes you want to keep a copy of a TikTok video you created or have permission to use. This downloader lets you paste a TikTok link to fetch the video.",
+   "Open TikTok and find the video, tap Share and select Copy Link. Paste the link into the input, or use Paste from clipboard, and click Download. When the video is ready, preview it and click Save Video. If the download does not start, right-click the video and choose Save Video As.",
+   "Only public videos can be fetched; private or unavailable videos show an error. The link is sent to the site's download service to fetch the video. Respect creators' rights and TikTok's terms."
+  ],
+  "howToHeading": "How to Download a TikTok Video",
+  "howTo": [
+   "Open TikTok and find the video.",
+   "Tap Share and select Copy Link.",
+   "Paste the link into the input and click Download.",
+   "Preview the TikTok video when it is ready.",
+   "Click Save Video to save it to your device."
+  ],
+  "exampleHeading": "Example: Saving a Public TikTok Video",
+  "example": [
+   "Copy a link such as https://www.tiktok.com/@username/video/1234567890 from a public video.",
+   "Paste the TikTok link into the downloader and click Download.",
+   "Preview the video and save it to your device.",
+   "If the video is private or removed, the tool cannot fetch it."
+  ],
+  "featuresHeading": "TikTok Downloader Features",
+  "features": [
+   "Paste a TikTok link or use the clipboard.",
+   "TikTok video preview before saving.",
+   "Save Video button for the TikTok video.",
+   "Clear and copy TikTok URL options."
+  ],
+  "tipsHeading": "Tips for Downloading TikTok Videos",
+  "tips": [
+   "Use the full video link copied from the Share menu.",
+   "Only download videos you own or have permission to use.",
+   "If saving fails, right-click the preview and choose Save Video As."
+  ],
+  "faqHeading": "TikTok Downloader FAQs",
+  "faqs": [
+   {
+    "question": "How do I download a TikTok video?",
+    "answer": "Copy the video link from TikTok's Share menu, paste it into the downloader, click Download, then preview and save the video."
+   },
+   {
+    "question": "Can I download private TikTok videos?",
+    "answer": "No. Only public videos can be fetched."
+   },
+   {
+    "question": "Why could the video not be fetched?",
+    "answer": "The video may be private, removed or unavailable, or there may be a network error. Check the link and try again."
+   },
+   {
+    "question": "Is downloading TikTok videos allowed?",
+    "answer": "Download only content you own or have permission to use, and follow copyright law and TikTok's terms."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/qr-code-scanner": {
+  "title": "QR Code Scanner: Scan QR Codes with Camera or Image",
+  "description": "Scan QR codes using your camera or by uploading an image, then copy the result or open decoded links. Scanning runs locally in your browser. Free online.",
+  "keywords": [
+   "qr code scanner",
+   "scan qr code online",
+   "qr code scanner from image",
+   "online qr code reader"
+  ],
+  "summary": "A QR code scanner reads the information stored in a QR code. This scanner uses your camera or an uploaded image to decode QR codes in your browser, then lets you copy the result or open a link.",
+  "aboutHeading": "QR Code Scanner with Camera and Image Upload",
+  "overview": [
+   "QR codes can contain links, text, WiFi details and contact information. This QR code scanner decodes them without installing an app.",
+   "Click Start Camera to scan a QR code live, or upload an image containing a QR code. When a code is found, the scan result shows the decoded content. You can copy the result, or open it if it is a link.",
+   "Scanning happens locally in your browser. Camera access requires your permission, and some browsers may not support camera access."
+  ],
+  "howToHeading": "How to Scan a QR Code",
+  "howTo": [
+   "Click Start Camera and allow camera access, or upload an image of a QR code.",
+   "Point the camera at the QR code, or wait for the image to be processed.",
+   "Read the scan result.",
+   "Copy the result or open the link.",
+   "Click Clear or Stop Camera when finished."
+  ],
+  "exampleHeading": "Example: Scanning a QR Code from a Screenshot",
+  "example": [
+   "Save a screenshot of a QR code you received.",
+   "Upload the image to the scanner.",
+   "The scanner decodes the QR code and shows the content, for example https://example.com.",
+   "Click Open Link to visit the page, but check the address first to avoid suspicious links."
+  ],
+  "featuresHeading": "QR Code Scanner Features",
+  "features": [
+   "Scan with the camera.",
+   "Scan from an uploaded image.",
+   "Copy result or open decoded links.",
+   "Local browser scanning."
+  ],
+  "tipsHeading": "Tips for Scanning QR Codes",
+  "tips": [
+   "Use a clear, well-lit image for reliable scanning.",
+   "Check links before opening them.",
+   "Allow camera permission if you want to scan live."
+  ],
+  "faqHeading": "QR Code Scanner FAQs",
+  "faqs": [
+   {
+    "question": "Can I scan a QR code from an image?",
+    "answer": "Yes. Upload an image containing a QR code, and the scanner decodes it."
+   },
+   {
+    "question": "Can I scan QR codes with my webcam?",
+    "answer": "Yes. Click Start Camera and allow camera access, then point the camera at the QR code."
+   },
+   {
+    "question": "Why was no QR code found?",
+    "answer": "The image may be blurry, too small or not contain a QR code. Try a clearer image."
+   },
+   {
+    "question": "Are scanned images uploaded?",
+    "answer": "No. Scanning happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/image-tools/aspect-ratio-converter": {
+  "title": "Aspect Ratio Calculator & Image Aspect Ratio Converter",
+  "description": "Calculate aspect ratios and resize or crop images to ratios such as 16:9, 1:1, 4:5 and 9:16, with fit or crop modes and social media presets. Free online.",
+  "keywords": [
+   "aspect ratio calculator",
+   "aspect ratio converter",
+   "image aspect ratio",
+   "change image aspect ratio"
+  ],
+  "summary": "Aspect ratio is the proportional relationship between an image's width and height. This tool calculates aspect ratios and converts images to a chosen ratio by fitting or cropping.",
+  "aboutHeading": "Aspect Ratio Calculator and Image Converter for Social Media Ratios",
+  "overview": [
+   "Different platforms display images in different shapes: 16:9 for widescreen video, 1:1 for square posts, 4:5 for portrait posts and 9:16 for stories and reels. This tool helps you calculate dimensions and convert images to the ratio you need.",
+   "The ratio calculator lets you enter width and height in pixels or a ratio, and choose standard or social media presets. Upload an image to resize it to a target width and height, choose quick ratios or enter a custom ratio, and choose fit or crop mode. In crop mode you can drag to reposition the crop area and choose an anchor; in fit mode the image is placed within the target with a background color.",
+   "Download the converted image. Processing happens in your browser, and images are not uploaded."
+  ],
+  "howToHeading": "How to Calculate or Change an Aspect Ratio",
+  "howTo": [
+   "Use the ratio calculator to find dimensions for a ratio, or upload an image.",
+   "Choose a quick ratio or enter a custom ratio.",
+   "Set the output width and height.",
+   "Choose fit or crop, and adjust the crop position if cropping.",
+   "Download the converted image."
+  ],
+  "exampleHeading": "Example: Finding the Height for a 16:9 Image",
+  "example": [
+   "For a width of 1920 pixels at 16:9, height = 1920 x 9 / 16 = 1080 pixels.",
+   "For a square 1:1 post at 1080 pixels wide, height = 1080 pixels.",
+   "For a 9:16 story at 1080 pixels wide, height = 1080 x 16 / 9 = 1920 pixels.",
+   "Upload a photo and crop it to 9:16 to prepare it for a story."
+  ],
+  "featuresHeading": "Aspect Ratio Converter Features",
+  "features": [
+   "Ratio calculator with width, height and ratio inputs.",
+   "Standard and social media presets.",
+   "Fit and crop modes with background color and anchor.",
+   "Download converted image."
+  ],
+  "tipsHeading": "Tips for Aspect Ratios",
+  "tips": [
+   "Use crop when you can lose edges, and fit when the whole image must stay visible.",
+   "Check platform recommendations before exporting.",
+   "Avoid stretching images, which distorts them."
+  ],
+  "faqHeading": "Aspect Ratio Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I calculate the height for an aspect ratio?",
+    "answer": "Height = width x ratio height / ratio width. For 1920 pixels at 16:9, the height is 1080 pixels."
+   },
+   {
+    "question": "What is the difference between fit and crop?",
+    "answer": "Crop removes parts of the image to fill the target ratio, while fit keeps the whole image and fills extra space with a background color."
+   },
+   {
+    "question": "Which aspect ratio is best for Instagram stories?",
+    "answer": "Stories and reels usually use 9:16, such as 1080 x 1920 pixels."
+   },
+   {
+    "question": "Are images uploaded?",
+    "answer": "No. Processing happens in your browser."
+   }
+  ]
+ },
+ "/utility-tools/image-tools/color-blindness-simulator": {
+  "title": "Color Blindness Simulator: Test Images for Color Vision",
+  "description": "Simulate how an image looks with protanopia, deuteranopia, tritanopia, achromatopsia, protanomaly and deuteranomaly to check color accessibility. Free online.",
+  "keywords": [
+   "color blindness simulator",
+   "color blind test image",
+   "deuteranopia simulator",
+   "color accessibility checker"
+  ],
+  "summary": "A color blindness simulator shows how an image may appear to people with color vision deficiencies. This tool generates simulations for six types of color vision deficiency from an uploaded image.",
+  "aboutHeading": "Color Blindness Simulator for Accessible Design",
+  "overview": [
+   "Designers use color blindness simulators to check whether charts, maps, interfaces and images remain understandable for people with color vision deficiencies.",
+   "Upload an image and click Simulate Vision. The tool generates simulations for protanopia (red-blind), deuteranopia (green-blind), tritanopia (blue-blind), achromatopsia (total color blindness, greyscale), protanomaly (red-weak) and deuteranomaly (green-weak, which affects about 5% of males).",
+   "Download the simulated images. Processing is done locally in your browser."
+  ],
+  "howToHeading": "How to Simulate Color Blindness on an Image",
+  "howTo": [
+   "Drag and drop an image or click to upload.",
+   "Click Simulate Vision.",
+   "Compare the original with each simulation.",
+   "Check whether important information is still distinguishable.",
+   "Download the simulated images if needed."
+  ],
+  "exampleHeading": "Example: Checking a Chart with Red and Green Lines",
+  "example": [
+   "Upload a chart that uses red and green lines to show two data series.",
+   "Click Simulate Vision and look at the deuteranopia and protanopia results.",
+   "If the red and green lines look similar, add labels, patterns or different line styles so the series can be told apart without relying on color."
+  ],
+  "featuresHeading": "Color Blindness Simulator Features",
+  "features": [
+   "Six simulations: protanopia, deuteranopia, tritanopia, achromatopsia, protanomaly and deuteranomaly.",
+   "Side-by-side comparison with the original.",
+   "Download simulated images.",
+   "Local processing."
+  ],
+  "tipsHeading": "Tips for Accessible Colors",
+  "tips": [
+   "Do not rely on color alone to convey information.",
+   "Use labels, icons, patterns or textures alongside colors.",
+   "Check contrast between text and background."
+  ],
+  "faqHeading": "Color Blindness Simulator FAQs",
+  "faqs": [
+   {
+    "question": "What types of color blindness can this tool simulate?",
+    "answer": "It simulates protanopia, deuteranopia, tritanopia, achromatopsia, protanomaly and deuteranomaly."
+   },
+   {
+    "question": "What is the most common color vision deficiency?",
+    "answer": "Red-green deficiencies are the most common. Deuteranomaly, reduced green sensitivity, affects about 5% of males."
+   },
+   {
+    "question": "How can I make designs more accessible?",
+    "answer": "Avoid relying on color alone, and use labels, patterns, shapes and sufficient contrast."
+   },
+   {
+    "question": "Is my image uploaded to the color blindness simulator?",
+    "answer": "No. Image processing is done locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/rgb-to-pantone-converter": {
+  "title": "RGB to Pantone Converter: Find Closest Pantone Color",
+  "description": "Convert RGB or HEX colors to the closest Pantone (PMS) match, with a match accuracy score and alternative Pantone colors. Free online converter.",
+  "keywords": [
+   "rgb to pantone converter",
+   "hex to pantone",
+   "pantone color matcher",
+   "closest pantone color"
+  ],
+  "summary": "Pantone colors are standardized spot colors used in printing and branding. This RGB to Pantone converter finds the closest Pantone match for an RGB or HEX color and lists alternative matches.",
+  "aboutHeading": "RGB to Pantone Converter and Pantone Color Matcher",
+  "overview": [
+   "Screens use RGB colors, while print projects often specify Pantone colors. This converter helps you find the Pantone color closest to a screen color.",
+   "Enter RGB values or a HEX code. The tool compares the color with a built-in list of 243 Pantone colors using the straight-line distance between RGB values, and shows the closest match, a match accuracy score and six alternative matches.",
+   "Screen colors and printed Pantone inks can look different depending on the display, paper and printing process, so treat the result as an approximate guide and confirm with a physical Pantone guide for critical work. Matching is done locally in your browser."
+  ],
+  "howToHeading": "How to Convert RGB to Pantone",
+  "howTo": [
+   "Enter RGB values or a HEX code.",
+   "View the closest Pantone match.",
+   "Check the match accuracy score.",
+   "Review the alternative matches.",
+   "Copy the Pantone code if needed."
+  ],
+  "exampleHeading": "Example: Finding the Pantone Match for a Brand Color",
+  "example": [
+   "Enter a brand color, for example HEX #FF7F00.",
+   "The tool compares it with each Pantone color in its list and selects the one with the smallest RGB distance.",
+   "If the closest match is very close, the accuracy score is high. Check the alternative matches if you need a slightly different shade.",
+   "Confirm the final choice with printed samples before production."
+  ],
+  "featuresHeading": "RGB to Pantone Converter Features",
+  "features": [
+   "RGB and HEX input.",
+   "Closest Pantone match from 243 colors.",
+   "Match accuracy score.",
+   "Six alternative matches."
+  ],
+  "tipsHeading": "Tips for Pantone Matching",
+  "tips": [
+   "Use a calibrated display when judging colors.",
+   "Printed colors depend on paper and ink, so compare with a physical guide.",
+   "Check alternative matches when the closest match is not ideal."
+  ],
+  "faqHeading": "RGB to Pantone Converter FAQs",
+  "faqs": [
+   {
+    "question": "How does the RGB to Pantone converter find a match?",
+    "answer": "It calculates the distance between your color and each Pantone color in RGB space and returns the closest one, plus six alternatives."
+   },
+   {
+    "question": "Can I enter a HEX code?",
+    "answer": "Yes. You can enter RGB values or a HEX code."
+   },
+   {
+    "question": "Is the Pantone match exact?",
+    "answer": "Not always. The match is approximate, and printed colors can differ from screen colors."
+   },
+   {
+    "question": "How many Pantone colors are included?",
+    "answer": "The tool compares against 243 Pantone colors."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/gold-precious-metal-weight-converter": {
+  "title": "Gold Weight Converter: Grams, Tola, Troy Ounces & Carats",
+  "description": "Convert gold and precious metal weights between grams, kilograms, troy ounces, tola, carats, pennyweight, grains and troy pounds. Free online.",
+  "keywords": [
+   "gold weight converter",
+   "tola to gram converter",
+   "grams to tola",
+   "troy ounce to grams"
+  ],
+  "summary": "Gold and precious metals are measured in several units, including grams, tola and troy ounces. This gold weight converter converts a weight into all of these units at once.",
+  "aboutHeading": "Gold Weight Converter: Grams, Tola, Troy Ounces, Carats and More",
+  "overview": [
+   "Gold is sold by weight, but the units vary by country and trade. This converter supports grams (g), kilograms (kg), troy ounces (oz t), tola, carats (ct), pennyweight (dwt), grains (gn) and troy pounds (lb t).",
+   "Enter a weight and choose the From unit. The result shows the converted value in the selected unit, and the All Units section shows the same weight in every supported unit. Swap units to reverse the conversion.",
+   "Conversion factors used: 1 troy ounce = 31.1035 g, 1 tola = 11.6638 g, 1 carat = 0.2 g, 1 pennyweight = 1.55517 g, 1 grain = 0.0648 g and 1 troy pound = 373.242 g. Calculations happen locally in your browser."
+  ],
+  "howToHeading": "How to Convert Gold Weight Units",
+  "howTo": [
+   "Enter the weight.",
+   "Choose the From unit.",
+   "Choose the unit for the result, or use Swap units.",
+   "Read the result and the All Units table.",
+   "Copy the value you need."
+  ],
+  "exampleHeading": "Example: Converting 1 Tola of Gold to Grams",
+  "example": [
+   "1 tola = 11.6638 grams.",
+   "5 tola = 5 x 11.6638 = 58.319 grams.",
+   "1 troy ounce = 31.1035 grams, which is about 2.666 tola.",
+   "10 grams = 10 / 11.6638 = about 0.857 tola, or 50 carats."
+  ],
+  "featuresHeading": "Gold Weight Converter Features",
+  "features": [
+   "Grams, kilograms, troy ounces, tola, carats, pennyweight, grains and troy pounds.",
+   "All units shown at once.",
+   "Swap units.",
+   "Copy results."
+  ],
+  "tipsHeading": "Tips for Precious Metal Weights",
+  "tips": [
+   "Troy ounces differ from regular (avoirdupois) ounces.",
+   "Carats for weight (0.2 g) are different from karat, which measures gold purity.",
+   "Check local tola definitions, which can vary slightly."
+  ],
+  "faqHeading": "Gold Weight Converter FAQs",
+  "faqs": [
+   {
+    "question": "How many grams are in 1 tola?",
+    "answer": "1 tola = 11.6638 grams."
+   },
+   {
+    "question": "How many grams are in a troy ounce?",
+    "answer": "1 troy ounce = 31.1035 grams."
+   },
+   {
+    "question": "How many grams are in a carat?",
+    "answer": "1 carat = 0.2 grams, so 5 carats = 1 gram."
+   },
+   {
+    "question": "Which units does the converter support?",
+    "answer": "Grams, kilograms, troy ounces, tola, carats, pennyweight, grains and troy pounds."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/svg-to-code-converter": {
+  "title": "SVG to Code Converter: SVG to React, JSX, Vue & CSS",
+  "description": "Convert SVG files or markup into React JSX, React Native SVG, Vue, Angular, HTML, CSS data URI or CSS mask code, with cleanup options. Free online.",
+  "keywords": [
+   "svg to code converter",
+   "svg to jsx converter",
+   "svg to react component",
+   "svg to css"
+  ],
+  "summary": "An SVG to code converter turns an SVG graphic into code you can paste into a project. This tool converts SVG into formats such as React JSX, React Native SVG, Vue, Angular, HTML and CSS, with options to clean and restyle the SVG.",
+  "aboutHeading": "SVG to Code Converter for React JSX, Vue, Angular and CSS",
+  "overview": [
+   "Developers often need SVG icons as components or inline code. This tool accepts an uploaded SVG file, pasted SVG markup, or an SVG fetched from a URL.",
+   "Output formats include React JSX Component, React Native SVG, Vue SFC, Angular Component, HTML Embed, CSS Data URI and CSS Mask. Options include setting a component name, removing width and height, cleaning attributes and pretty printing.",
+   "You can change fill and stroke colors, adjust size with a lock option, and set stroke width. The SVG preview shows the result, and you can copy or download the code or export a transparent PNG. Processing happens in your browser."
+  ],
+  "howToHeading": "How to Convert SVG to Code",
+  "howTo": [
+   "Upload an SVG file, paste SVG markup, or fetch an SVG from a URL.",
+   "Choose the output format, such as React JSX Component.",
+   "Set the component name and cleanup options.",
+   "Adjust colors, size or stroke width if needed.",
+   "Copy or download the generated code."
+  ],
+  "exampleHeading": "Example: Turning an SVG Icon into a React Component",
+  "example": [
+   "Paste an SVG icon into the input.",
+   "Choose React JSX Component and set the component name to Icon.",
+   "Enable removing width and height if you want to size the icon with CSS or props.",
+   "Copy the JSX code and paste it into your React project."
+  ],
+  "featuresHeading": "SVG to Code Converter Features",
+  "features": [
+   "Upload, paste or fetch SVG from a URL.",
+   "React JSX, React Native SVG, Vue, Angular, HTML and CSS outputs.",
+   "Cleanup options, color and size editing.",
+   "Preview, copy, download and PNG export."
+  ],
+  "tipsHeading": "Tips for SVG Code",
+  "tips": [
+   "Remove width and height to control size with CSS.",
+   "Use currentColor for icons that should inherit text color.",
+   "Optimize large SVGs before embedding them."
+  ],
+  "faqHeading": "SVG to Code Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert SVG to JSX?",
+    "answer": "Paste or upload the SVG, choose React JSX Component, set a component name, and copy the generated code."
+   },
+   {
+    "question": "Can I convert SVG to CSS?",
+    "answer": "Yes. Choose CSS Data URI or CSS Mask to use the SVG in CSS."
+   },
+   {
+    "question": "Can I load an SVG from a URL?",
+    "answer": "Yes. Use From URL and enter the SVG address, if the server allows access."
+   },
+   {
+    "question": "Is my SVG uploaded to a server?",
+    "answer": "No. The SVG is processed in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/code-to-svg-converter": {
+  "title": "SVG Viewer: Preview SVG Code and Inspect Elements",
+  "description": "Paste or upload SVG code to preview it, zoom, toggle a grid, inspect colors, size and elements, and download the SVG or a PNG. Free online SVG viewer.",
+  "keywords": [
+   "svg viewer",
+   "svg code viewer",
+   "view svg online",
+   "svg preview online"
+  ],
+  "summary": "An SVG viewer displays SVG code as an image. This tool previews pasted or uploaded SVG code, lets you zoom, show a grid, inspect colors, size and elements, and download the SVG or a PNG.",
+  "aboutHeading": "SVG Viewer and SVG Code Preview Online",
+  "overview": [
+   "SVG files are written as XML code, so it is useful to see how the code renders. This SVG viewer lets you paste SVG markup or upload an SVG file and see the preview.",
+   "Use zoom and grid options to inspect details. The SVG Info panel shows colors (fill and stroke), size and the number of elements. You can change fill and stroke colors and size, then copy or download the SVG or export a transparent PNG.",
+   "If the input does not contain valid SVG markup, the tool shows an error. Processing happens in your browser."
+  ],
+  "howToHeading": "How to Preview SVG Code",
+  "howTo": [
+   "Paste SVG markup or upload an SVG file.",
+   "View the preview.",
+   "Use zoom and grid to inspect details.",
+   "Check SVG Info for colors, size and elements.",
+   "Copy or download the SVG, or download a PNG."
+  ],
+  "exampleHeading": "Example: Checking an SVG Icon Before Using It",
+  "example": [
+   "Paste the SVG code of an icon.",
+   "The preview shows the rendered icon. Zoom in to check fine details, and turn on the grid to check alignment.",
+   "SVG Info shows the fill color and dimensions. If needed, change the fill color and download the updated SVG or a transparent PNG."
+  ],
+  "featuresHeading": "SVG Viewer Features",
+  "features": [
+   "Paste or upload SVG.",
+   "Zoom and grid.",
+   "SVG Info with colors, size and elements.",
+   "Copy SVG, download SVG and transparent PNG."
+  ],
+  "tipsHeading": "Tips for Viewing SVG",
+  "tips": [
+   "Make sure the code includes the <svg> element.",
+   "Use the grid to check spacing and alignment.",
+   "Export PNG when you need a raster image."
+  ],
+  "faqHeading": "SVG Viewer FAQs",
+  "faqs": [
+   {
+    "question": "How do I view SVG code as an image?",
+    "answer": "Paste the SVG code or upload an SVG file, and the preview shows the rendered image."
+   },
+   {
+    "question": "Can I download the SVG as PNG?",
+    "answer": "Yes. Use the transparent PNG download."
+   },
+   {
+    "question": "Why does it say no SVG markup found?",
+    "answer": "The input does not contain an SVG element. Paste complete SVG code."
+   },
+   {
+    "question": "Is my SVG uploaded?",
+    "answer": "No. The SVG preview is rendered in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/video-to-gif": {
+  "title": "Video to GIF Converter: MP4 to GIF Online",
+  "description": "Convert MP4, WebM, MOV or OGG video clips to animated GIF, trim the timeline, and set frame rate, output width and loop count. Free online.",
+  "keywords": [
+   "video to gif converter",
+   "mp4 to gif converter",
+   "convert video to gif online",
+   "video to gif"
+  ],
+  "summary": "A video to GIF converter turns a video clip into an animated GIF. This tool converts MP4, WebM, MOV or OGG videos to GIF in your browser, with trimming, frame rate, width and loop settings.",
+  "aboutHeading": "Video to GIF Converter: MP4 to GIF with Trim and Frame Rate",
+  "overview": [
+   "GIFs are easy to share in chats, emails and pages that do not play video. This video to GIF converter accepts MP4, WebM, MOV or OGG videos.",
+   "Upload a video, then trim it with start and end offsets on the timeline. Choose the output width and frame rate: 10 FPS (low), 15 FPS (standard), 24 FPS (cinematic), 30 FPS (high) or 60 FPS (ultra smooth). Advanced settings include infinite repeating loop or a repeat count, and the output file name.",
+   "Click Convert to GIF and download the result. Lower frame rates and smaller widths produce smaller files. Conversion happens locally in the browser."
+  ],
+  "howToHeading": "How to Convert a Video to GIF",
+  "howTo": [
+   "Upload a video file (MP4, WebM, MOV or OGG).",
+   "Set the start and end offsets to trim the clip.",
+   "Choose the output width and frame rate.",
+   "Set loop options and the output file name.",
+   "Click Convert to GIF and download the GIF."
+  ],
+  "exampleHeading": "Example: Making a Short GIF from an MP4 Clip",
+  "example": [
+   "Upload an MP4 video and trim it to a 3-second highlight.",
+   "Choose 15 FPS and a smaller output width to keep the file small.",
+   "Keep infinite loop enabled, click Convert to GIF, and download the GIF.",
+   "If the file is too large, lower the frame rate or width, or compress the GIF with the GIF compressor."
+  ],
+  "featuresHeading": "Video to GIF Converter Features",
+  "features": [
+   "MP4, WebM, MOV and OGG input.",
+   "Timeline trimming with start and end offsets.",
+   "Frame rate presets from 10 to 60 FPS and output width.",
+   "Loop settings and custom file name."
+  ],
+  "tipsHeading": "Tips for Video to GIF",
+  "tips": [
+   "Keep clips short to reduce file size.",
+   "Use 10 to 15 FPS for smaller GIFs.",
+   "GIFs do not include audio."
+  ],
+  "faqHeading": "Video to GIF Converter FAQs",
+  "faqs": [
+   {
+    "question": "How do I convert MP4 to GIF?",
+    "answer": "Upload the MP4, trim the clip, choose width and frame rate, click Convert to GIF, and download the GIF."
+   },
+   {
+    "question": "How can I make a smaller GIF?",
+    "answer": "Use a shorter clip, a lower frame rate such as 10 or 15 FPS, and a smaller output width."
+   },
+   {
+    "question": "Can I choose how many times the GIF loops?",
+    "answer": "Yes. Use infinite repeating loop or set a repeat count."
+   },
+   {
+    "question": "Is my video uploaded when converting to GIF?",
+    "answer": "No. Video to GIF conversion happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/image-tools/gif-compressor": {
+  "title": "GIF Compressor: Reduce Animated GIF File Size",
+  "description": "Compress animated GIFs by scaling resolution, reducing the color palette, dropping frames and using delta optimization, with size comparison. Free.",
+  "keywords": [
+   "gif compressor",
+   "compress gif online",
+   "reduce gif size",
+   "gif optimizer"
+  ],
+  "summary": "A GIF compressor reduces the file size of animated GIFs. This tool compresses GIFs in your browser by scaling resolution, limiting colors, dropping frames and optimizing repeated pixels.",
+  "aboutHeading": "GIF Compressor to Reduce Animated GIF File Size",
+  "overview": [
+   "Large GIFs load slowly and may exceed upload limits. This GIF compressor reduces file size while letting you control quality.",
+   "Upload a GIF, then adjust scale resolution and the maximum color palette. Frame dropping can keep all frames, drop every 2nd frame (about 50% smaller) or drop 2 of 3 frames (about 66% smaller). Delta optimization converts matching pixels between frames to transparent layers. Floyd-Steinberg dithering reduces color banding but tends to increase file size.",
+   "The metrics show bytes saved, encoding duration and new dimensions, and compare the original and compressed GIF. If the compressed size is larger than the original, try disabling dithering, reducing the palette to 64 colors, or scaling below 80%. Compression happens locally in the browser."
+  ],
+  "howToHeading": "How to Compress a GIF",
+  "howTo": [
+   "Upload the animated GIF you want to compress.",
+   "Set the scale resolution and maximum color palette.",
+   "Choose frame dropping and delta optimization options.",
+   "Click Compress GIF.",
+   "Compare sizes and download the optimized GIF."
+  ],
+  "exampleHeading": "Example: Compressing a Large GIF for a Website",
+  "example": [
+   "Upload a GIF that is 8 MB.",
+   "Scale the resolution to 70%, set the color palette to 64 colors, and enable delta optimization.",
+   "Click Compress GIF and compare the original and compressed sizes.",
+   "If quality is acceptable, download the optimized GIF. If the result is larger, disable dithering."
+  ],
+  "featuresHeading": "GIF Compressor Features",
+  "features": [
+   "Scale resolution.",
+   "Maximum color palette control.",
+   "Frame dropping options.",
+   "Delta optimization and dithering, with size comparison."
+  ],
+  "tipsHeading": "Tips for Compressing GIFs",
+  "tips": [
+   "Reducing resolution usually gives the biggest savings.",
+   "Disable dithering if the file size increases.",
+   "Dropping frames reduces smoothness but saves space."
+  ],
+  "faqHeading": "GIF Compressor FAQs",
+  "faqs": [
+   {
+    "question": "How do I reduce the size of a GIF?",
+    "answer": "Upload the GIF, reduce resolution and colors, optionally drop frames, and click Compress GIF."
+   },
+   {
+    "question": "Why is my compressed GIF larger?",
+    "answer": "Dithering and some settings can increase size. Try disabling dithering, reducing the palette to 64 colors, or scaling below 80%."
+   },
+   {
+    "question": "What does delta optimization do?",
+    "answer": "It converts matching pixels between frames to transparent layers, which can reduce file size."
+   },
+   {
+    "question": "Is my GIF uploaded when compressing?",
+    "answer": "No. Compression happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/image-tools/gif-background-remover": {
+  "title": "GIF Background Remover: Make GIF Background Transparent",
+  "description": "Remove a background color from an animated GIF, pick the color from the preview, adjust tolerance and edge softness, and make it transparent. Free.",
+  "keywords": [
+   "gif background remover",
+   "transparent gif maker",
+   "remove background from gif",
+   "gif background transparent"
+  ],
+  "summary": "A GIF background remover deletes a chosen background color from every frame of an animated GIF. This tool makes GIF backgrounds transparent or replaces them with a solid color, in your browser.",
+  "aboutHeading": "GIF Background Remover for Transparent Animated GIFs",
+  "overview": [
+   "Stickers, logos and animations often look better with a transparent background. This tool removes a selected background color from an animated GIF.",
+   "Upload a GIF and choose the background color to remove, or click directly on the original preview to sample its color. Adjust color tolerance (YCbCr match) to include similar shades, and edge softness (feathering) to smooth the edges. Choose a replacement background: transparent or a solid color.",
+   "Click Remove Background, compare the original and output previews, and download the reconstructed GIF. Processing happens locally in the browser."
+  ],
+  "howToHeading": "How to Remove the Background from a GIF",
+  "howTo": [
+   "Upload the animated GIF whose background you want to remove.",
+   "Pick the background color, or click it on the original preview.",
+   "Adjust color tolerance and edge softness.",
+   "Choose transparent or a solid replacement color.",
+   "Click Remove Background and download the result."
+  ],
+  "exampleHeading": "Example: Making a White-Background GIF Transparent",
+  "example": [
+   "Upload a GIF of a logo on a white background.",
+   "Click the white background on the preview to pick its color.",
+   "Set a moderate tolerance so off-white pixels are included, and add some edge softness to avoid jagged edges.",
+   "Choose Transparent, click Remove Background, and download the GIF with a transparent background."
+  ],
+  "featuresHeading": "GIF Background Remover Features",
+  "features": [
+   "Pick background color by clicking the preview.",
+   "Color tolerance and edge softness controls.",
+   "Transparent or solid color replacement.",
+   "Before and after preview and download."
+  ],
+  "tipsHeading": "Tips for GIF Background Removal",
+  "tips": [
+   "Works best when the background is a solid, distinct color.",
+   "Increase tolerance if parts of the background remain.",
+   "Lower tolerance if parts of the subject are removed."
+  ],
+  "faqHeading": "GIF Background Remover FAQs",
+  "faqs": [
+   {
+    "question": "How do I make a GIF background transparent?",
+    "answer": "Upload the GIF, pick the background color, choose Transparent as the replacement, click Remove Background, and download the result."
+   },
+   {
+    "question": "Can I replace the background with another color?",
+    "answer": "Yes. Choose Solid Color as the replacement background."
+   },
+   {
+    "question": "What does color tolerance do?",
+    "answer": "Tolerance controls how similar a pixel must be to the chosen color to be removed. Higher tolerance removes more similar shades."
+   },
+   {
+    "question": "Is my GIF uploaded when removing its background?",
+    "answer": "No. GIF background removal happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/exif-data-remover": {
+  "title": "EXIF Data Remover: Remove Photo Metadata & GPS Location",
+  "description": "View and remove EXIF metadata from JPEG, PNG, WebP and TIFF images, including GPS location, camera model and date taken, in your browser. Free.",
+  "keywords": [
+   "exif data remover",
+   "remove metadata from photo",
+   "remove gps location from photo",
+   "exif remover online"
+  ],
+  "summary": "EXIF data is metadata stored inside photos, such as camera model, date taken and GPS location. This EXIF data remover shows the metadata in an image and saves a cleaned copy without it.",
+  "aboutHeading": "EXIF Data Remover: Remove Metadata and GPS Location from Photos",
+  "overview": [
+   "Photos can contain hidden details such as the camera make and model, date and time, exposure settings, software, copyright and GPS coordinates. Removing this metadata helps protect privacy before sharing images.",
+   "Drop an image or click to browse. Supported formats are JPEG, PNG, WebP and TIFF. The tool lists detected metadata, such as camera make, camera model, date taken, aperture, focal length, shutter speed, ISO-related settings, orientation, GPS latitude, longitude and altitude, copyright and description. If no EXIF data is detected, it says the image is already clean.",
+   "Click Remove EXIF & Download to save a cleaned image. The tool redraws the image on a canvas and re-encodes it, which removes metadata; JPEG and WebP images are re-encoded at quality 0.92, so there may be a small change in file size or quality. A file size comparison shows original and cleaned sizes. Processing happens locally in the browser."
+  ],
+  "howToHeading": "How to Remove EXIF Data from a Photo",
+  "howTo": [
+   "Drop an image into the upload area or click to browse.",
+   "Review the detected metadata, including any GPS location.",
+   "Click Remove EXIF & Download.",
+   "Compare the original and cleaned file sizes.",
+   "Download the cleaned image."
+  ],
+  "exampleHeading": "Example: Removing GPS Location Before Sharing a Photo",
+  "example": [
+   "Upload a JPEG photo taken with a phone.",
+   "The metadata list shows the camera model, date taken and GPS latitude and longitude.",
+   "Click Remove EXIF & Download and save the cleaned image.",
+   "Upload the cleaned image again to confirm that no EXIF data is detected."
+  ],
+  "featuresHeading": "EXIF Data Remover Features",
+  "features": [
+   "Supports JPEG, PNG, WebP and TIFF.",
+   "Lists detected metadata, including GPS coordinates.",
+   "Removes metadata and downloads a cleaned image.",
+   "File size comparison and local processing."
+  ],
+  "tipsHeading": "Tips for Removing Photo Metadata",
+  "tips": [
+   "Remove metadata before posting photos publicly if location privacy matters.",
+   "Keep the original file if you want to preserve metadata for your own records.",
+   "Some platforms remove metadata automatically, but others may not."
+  ],
+  "faqHeading": "EXIF Data Remover FAQs",
+  "faqs": [
+   {
+    "question": "What is EXIF data?",
+    "answer": "EXIF data is metadata stored in image files, such as camera model, date taken, exposure settings and sometimes GPS location."
+   },
+   {
+    "question": "How do I remove GPS location from a photo?",
+    "answer": "Upload the photo, check the GPS fields in the metadata list, and click Remove EXIF & Download to save a cleaned copy."
+   },
+   {
+    "question": "Does removing EXIF data affect image quality?",
+    "answer": "The image is redrawn and re-encoded. JPEG and WebP are saved at quality 0.92, which can cause a small change, while PNG is lossless."
+   },
+   {
+    "question": "Are my photos uploaded?",
+    "answer": "No. EXIF removal happens locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/video-compressor": {
+  "title": "Video Compressor: Compress & Convert MP4, WebM, MOV",
+  "description": "Compress videos in your browser with FFmpeg, choose format, codec, resolution, frame rate, CRF quality and audio options, and trim clips. Free.",
+  "keywords": [
+   "video compressor",
+   "compress video online",
+   "reduce video file size",
+   "compress mp4"
+  ],
+  "summary": "A video compressor reduces the file size of a video. This tool compresses and converts videos in your browser using FFmpeg WebAssembly, with presets and detailed settings for format, resolution, quality and audio.",
+  "aboutHeading": "Video Compressor to Reduce Video File Size and Convert Formats",
+  "overview": [
+   "Large videos are hard to upload, email or share. This video compressor accepts MP4, WebM, MOV, MKV and AVI files and processes them locally with FFmpeg WebAssembly. The engine (about 30 MB) is downloaded on first use and cached in the browser.",
+   "Quick presets include YouTube, Twitter / X, Instagram, Discord, WebM Video, High Quality and Small File. Settings include target format, codec (H.264 or H.265), resolution, frame rate, quality (CRF, from higher quality to smaller file), encoding speed, audio (keep original, re-encode or mute) and audio bitrate. You can also trim the start and end of the clip.",
+   "A live estimate shows the expected output size. After compression, compare the original and compressed videos and download the result."
+  ],
+  "howToHeading": "How to Compress a Video",
+  "howTo": [
+   "Drop a video into the upload area or click to browse.",
+   "Choose a quick preset or adjust format, codec, resolution and frame rate.",
+   "Set the quality (CRF) and audio options.",
+   "Optionally trim the start and end.",
+   "Click Compress & Convert Video and download the result."
+  ],
+  "exampleHeading": "Example: Compressing a Video for Discord",
+  "example": [
+   "Upload a 200 MB MP4 video.",
+   "Choose the Discord preset, or lower the resolution and raise the CRF value for a smaller file.",
+   "Check the live estimated output size, then click Compress & Convert Video.",
+   "Compare the result with the original and download it if the quality is acceptable."
+  ],
+  "featuresHeading": "Video Compressor Features",
+  "features": [
+   "MP4, WebM, MOV, MKV and AVI input.",
+   "Presets for popular platforms.",
+   "Codec, resolution, frame rate, CRF quality and speed settings.",
+   "Audio options, trimming and estimated output size."
+  ],
+  "tipsHeading": "Tips for Compressing Videos",
+  "tips": [
+   "Lowering resolution is one of the most effective ways to reduce size.",
+   "Higher CRF values give smaller files with lower quality.",
+   "Muting audio reduces size if sound is not needed."
+  ],
+  "faqHeading": "Video Compressor FAQs",
+  "faqs": [
+   {
+    "question": "How do I compress a video online?",
+    "answer": "Upload the video, choose a preset or settings, click Compress & Convert Video, and download the compressed file."
+   },
+   {
+    "question": "What does CRF mean?",
+    "answer": "CRF is a quality setting. Lower values give higher quality and larger files, while higher values give smaller files with lower quality."
+   },
+   {
+    "question": "Why does the tool download a video engine?",
+    "answer": "Compression runs locally using FFmpeg WebAssembly, which is about 30 MB and cached in your browser after the first download."
+   },
+   {
+    "question": "Is my video uploaded to a server?",
+    "answer": "No. Processing runs locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/json-formatter-validator": {
+  "title": "JSON Formatter & Validator: Beautify, Minify & Repair",
+  "description": "Format, validate, minify, repair and sort JSON, view it as a tree, and convert it to TypeScript types, YAML or CSV. Free online JSON formatter.",
+  "keywords": [
+   "json formatter",
+   "json validator",
+   "json beautifier",
+   "json formatter online"
+  ],
+  "summary": "A JSON formatter makes JSON easy to read, and a validator checks whether it is valid. This JSON formatter and validator formats, minifies, repairs and sorts JSON, and converts it to TypeScript, YAML or CSV.",
+  "aboutHeading": "JSON Formatter, Validator, Beautifier and Repair Tool",
+  "overview": [
+   "JSON is widely used for APIs and configuration files, but minified or broken JSON is hard to read. This tool checks whether JSON is valid and shows syntax errors with recommendations.",
+   "Use Format to pretty print, Minify to remove whitespace, Auto-Repair to fix common problems such as comments or trailing commas, Sort A-Z to sort object keys, and Escape / Unescape for JSON strings. An interactive tree view lets you expand and collapse nodes and search keys, values or paths.",
+   "The tool also generates TypeScript type definitions, YAML output and CSV table export for arrays of objects, and shows statistics such as file size, lines, keys, max depth and counts of objects, arrays and primitives. Sample JSON files are included. Processing runs locally in your browser."
+  ],
+  "howToHeading": "How to Format and Validate JSON",
+  "howTo": [
+   "Paste or type JSON, upload a file, or load a sample.",
+   "Check whether it shows Valid JSON or a syntax error.",
+   "Click Format to beautify, or Minify to compress.",
+   "Use Auto-Repair if the JSON has errors.",
+   "Explore the tree view or convert to TypeScript, YAML or CSV."
+  ],
+  "exampleHeading": "Example: Formatting Minified JSON",
+  "example": [
+   "Input: {\"name\":\"Ava\",\"age\":30,\"skills\":[\"JS\",\"SQL\"]}",
+   "Click Format. The output shows each key on its own line with indentation.",
+   "If the input had a trailing comma, validation would show a syntax error, and Auto-Repair could fix it.",
+   "Use the TypeScript output to generate an interface for the object."
+  ],
+  "featuresHeading": "JSON Formatter Features",
+  "features": [
+   "Validate JSON with error messages.",
+   "Format, minify, auto-repair, sort keys and escape.",
+   "Interactive tree view with search.",
+   "TypeScript, YAML and CSV output, plus statistics."
+  ],
+  "tipsHeading": "Tips for Working with JSON",
+  "tips": [
+   "Standard JSON does not allow comments or trailing commas.",
+   "Use double quotes for keys and strings.",
+   "Minify JSON for storage or transfer, and format it for reading."
+  ],
+  "faqHeading": "JSON Formatter FAQs",
+  "faqs": [
+   {
+    "question": "How do I format JSON online?",
+    "answer": "Paste the JSON and click Format to pretty print it with indentation."
+   },
+   {
+    "question": "Can this tool fix invalid JSON?",
+    "answer": "Auto-Repair can fix common issues such as comments, trailing commas or Python-style literals, but badly broken JSON may still need manual fixes."
+   },
+   {
+    "question": "Can I convert JSON to TypeScript or CSV?",
+    "answer": "Yes. The tool generates TypeScript type definitions, YAML output and CSV for arrays of objects."
+   },
+   {
+    "question": "Is my JSON uploaded?",
+    "answer": "No. Processing runs entirely in your browser."
+   }
+  ]
+ },
+ "/utility-tools/token-counter": {
+  "title": "AI Token Counter & LLM Cost Calculator",
+  "description": "Count tokens in your prompt and estimate API cost across GPT, Claude, Gemini, Grok and DeepSeek models. Free, private, runs in your browser.",
+  "keywords": [
+   "token counter",
+   "ai token counter",
+   "chatgpt token counter",
+   "llm token counter",
+   "how many tokens is this"
+  ],
+  "summary": "A token counter shows how many tokens a prompt uses, which determines LLM API cost and whether text fits a model's context window. This AI token counter counts tokens with OpenAI encodings and estimates cost per request and per month for popular models.",
+  "aboutHeading": "AI Token Counter and LLM Cost Calculator for GPT, Claude, Gemini, Grok and DeepSeek",
+  "overview": [
+   "Large language models split text into tokens, which are pieces of words, punctuation or characters. API pricing is charged per million tokens, so knowing how many tokens a prompt contains helps you estimate cost before sending requests.",
+   "Paste text or upload a .txt or .md file. Choose an encoding: o200k_base (matches GPT-5 counts in independent tests), cl100k_base, o200k_harmony, p50k_base or r50k_base. The counter shows tokens, characters, words and characters per token, and highlights token boundaries with optional token IDs. Chat Messages mode lets you enter system, user and assistant messages and adds an estimate of about 4 tokens per message for formatting.",
+   "The model table lists GPT, Claude, Gemini, Grok and DeepSeek models with tokens, input cost, output cost, cost per request, monthly cost and a context-window fit bar. Set expected output tokens (default 500), requests per day, days per month and cached input percentage. Input cost = tokens x (1 - cached share) x input price / 1,000,000 + tokens x cached share x cached price / 1,000,000. Output cost = output tokens x output price / 1,000,000. Monthly cost = cost per request x requests per day x days per month.",
+   "OpenAI counts are exact for plain text with the matching encoding. Counts for Claude, Gemini, Grok and DeepSeek are estimates using the OpenAI o200k tokenizer; newer Claude models can use about 30% more tokens, so those rows apply a 1.3 multiplier. You can override the token count for any row. Pricing is as of December 31, 2026."
+  ],
+  "howToHeading": "How to Count Tokens and Estimate LLM Cost",
+  "howTo": [
+   "Paste your prompt, or upload a .txt or .md file.",
+   "Choose the tokenizer encoding, or switch to Chat Messages mode.",
+   "Read the token, character and word counts and the highlighted token boundaries.",
+   "Set expected output tokens, requests per day, days per month and cached input percentage.",
+   "Compare cost per request and monthly cost for each model, and check the context fit bar.",
+   "Use Copy Results to copy the counts and cost estimates."
+  ],
+  "exampleHeading": "Example: Estimating the Cost of a 1,000-Token Prompt",
+  "example": [
+   "Suppose your prompt is 1,000 tokens, the expected output is 500 tokens, and you send 100 requests per day for 30 days.",
+   "For GPT-6.2 Sol at $2 per million input tokens and $10 per million output tokens: input cost = 1,000 x 2 / 1,000,000 = $0.002, output cost = 500 x 10 / 1,000,000 = $0.005.",
+   "Cost per request = $0.007. Monthly cost = 0.007 x 100 x 30 = $21.00.",
+   "If 50% of input tokens are cached at $0.10 per million, input cost = 500 x 2 / 1,000,000 + 500 x 0.10 / 1,000,000 = $0.00105, so the request costs about $0.00605."
+  ],
+  "featuresHeading": "AI Token Counter Features",
+  "features": [
+   "Token counts with five OpenAI encodings.",
+   "Colored token boundaries and optional token IDs.",
+   "Plain text and chat message modes, plus .txt/.md upload.",
+   "Cost table for GPT, Claude, Gemini, Grok and DeepSeek with context fit and per-row token overrides."
+  ],
+  "tipsHeading": "Tips for Token Counting",
+  "tips": [
+   "Code, numbers and non-English text often use more tokens per character than English prose.",
+   "Include expected output tokens, including reasoning tokens, which are billed as output.",
+   "Check provider pricing pages before relying on cost estimates."
+  ],
+  "faqHeading": "AI Token Counter FAQs",
+  "faqs": [
+   {
+    "question": "How many tokens is this text?",
+    "answer": "Paste the text into the token counter. It shows the token count for the selected encoding, along with characters, words and highlighted token boundaries."
+   },
+   {
+    "question": "Is the token count exact for ChatGPT models?",
+    "answer": "For plain text, counts are exact for OpenAI models that use the selected encoding. o200k_base matches GPT-5 counts in independent tests."
+   },
+   {
+    "question": "Are Claude, Gemini, Grok and DeepSeek token counts exact?",
+    "answer": "No. Those counts are estimates based on the OpenAI o200k tokenizer. Newer Claude models can use about 30% more tokens, so the calculator applies a 1.3 multiplier to Claude rows."
+   },
+   {
+    "question": "How is LLM API cost calculated?",
+    "answer": "Input cost uses the input price for uncached tokens and the cached price for cached tokens. Output cost uses the output price. Monthly cost multiplies cost per request by requests per day and days per month."
+   },
+   {
+    "question": "Is my prompt uploaded?",
+    "answer": "No. Tokenization runs locally in your browser."
+   }
+  ]
+ },
+ "/utility-tools/converter-tools/scrap-silver-calculator": {
+  "title": "Scrap Silver Calculator & Melt Value",
+  "description": "Calculate scrap silver melt value by weight and purity: sterling 925, coin 900, 800 and fine 999. Enter today's spot price. Free, no signup.",
+  "keywords": [
+   "scrap silver calculator",
+   "silver melt value calculator",
+   "sterling silver calculator",
+   "silver price calculator",
+   "junk silver calculator"
+  ],
+  "summary": "A scrap silver calculator estimates the melt value of silver items from their weight, purity and the silver spot price. This scrap silver calculator supports sterling, coin silver, Britannia and other purities, sums multiple items, and shows a typical dealer offer range.",
+  "aboutHeading": "Scrap Silver Calculator for Melt Value by Weight and Purity",
+  "overview": [
+   "Scrap silver is valued by the amount of pure silver it contains. Sterling silver is 92.5% silver, coin silver is usually 90%, and fine silver is 99.9%. The melt value is the pure silver weight multiplied by the spot price.",
+   "Enter the silver spot price in USD per troy ounce, or per gram. Add one or more items with a label, weight and unit: grams, kilograms, troy ounces, pennyweight, tola or ounces. Choose a purity preset: .999, .958 Britannia, .950, .925 sterling, .900 coin, .835, .830, .800, .500, .400, .350 war nickel, or a custom percentage.",
+   "Pure silver = weight in grams x purity. Melt value = pure silver in troy ounces x spot price per troy ounce, where 1 troy ounce = 31.1035 grams. The dealer offer range uses the payout percentages, 80% to 95% by default. You can convert results to another currency with a manual exchange rate.",
+   "Weighted items and silver-plated items such as EPNS contain little or no recoverable silver, so their melt value may be much lower than their weight suggests. Melt value is not a sale offer."
+  ],
+  "howToHeading": "How to Calculate Scrap Silver Melt Value",
+  "howTo": [
+   "Enter today's silver spot price and choose USD per troy ounce or per gram.",
+   "Enter the weight of each item and choose its unit.",
+   "Choose the purity, such as sterling .925 or coin .900.",
+   "Add more items if needed.",
+   "Read pure silver weight, melt value, value per gram and the dealer offer range."
+  ],
+  "exampleHeading": "Example: 5 Grams of Sterling Silver",
+  "example": [
+   "Weight: 5.00 g. Purity: sterling .925. Spot price: $41.76 per troy ounce.",
+   "Pure silver = 5.00 x 0.925 = 4.625 g.",
+   "Pure silver in troy ounces = 4.625 / 31.1035 = 0.1487 oz t.",
+   "Melt value = 0.1487 x 41.76 = $6.21.",
+   "With dealer payouts of 80% to 95%, the offer range is about $4.97 to $5.90."
+  ],
+  "featuresHeading": "Scrap Silver Calculator Features",
+  "features": [
+   "Purity presets including sterling, coin, Britannia and fine silver.",
+   "Grams, kilograms, troy ounces, pennyweight, tola and ounces.",
+   "Multiple items summed with a per-item table.",
+   "Melt value, value per gram and troy ounce, and dealer offer range."
+  ],
+  "tipsHeading": "Tips for Selling Scrap Silver",
+  "tips": [
+   "Look for purity marks such as 925, 900 or Sterling.",
+   "Check a current spot price, because prices change daily.",
+   "Compare offers from several dealers, since payout percentages vary."
+  ],
+  "faqHeading": "Scrap Silver Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How do I calculate scrap silver melt value?",
+    "answer": "Convert the weight to grams, multiply by purity to get pure silver, divide by 31.1035 to get troy ounces, and multiply by the spot price per troy ounce."
+   },
+   {
+    "question": "How much pure silver is in sterling silver?",
+    "answer": "Sterling silver is 92.5% pure silver. For example, 5 g of sterling contains 4.625 g of pure silver."
+   },
+   {
+    "question": "How much will a dealer pay for scrap silver?",
+    "answer": "Dealers usually pay a percentage of melt value, often around 80% to 95%, depending on the dealer and quantity."
+   },
+   {
+    "question": "Does the calculator use live silver prices?",
+    "answer": "No. Enter today's spot price yourself, using a current public silver price page."
+   },
+   {
+    "question": "Is silver-plated silverware worth its weight in silver?",
+    "answer": "No. Plated items such as EPNS have only a thin silver coating, so their silver content is much lower than solid silver."
+   }
+  ]
+ }
+}

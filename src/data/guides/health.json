@@ -1,0 +1,781 @@
+{
+ "/health/calculators/bmi-calculator": {
+  "title": "BMI Calculator: Body Mass Index in Metric & Imperial",
+  "description": "Calculate your BMI in kg/cm or lb/ft-in, see your WHO weight category, healthy weight range and ponderal index. Free online BMI calculator for adults.",
+  "keywords": [
+   "bmi calculator",
+   "bmi calculator kg and cm",
+   "bmi calculator lbs",
+   "bmi chart calculator"
+  ],
+  "summary": "Body mass index (BMI) is weight in kilograms divided by height in metres squared. This BMI calculator works in metric or imperial units, shows your WHO weight category and the healthy weight range for your height.",
+  "aboutHeading": "BMI Calculator: Body Mass Index in Metric and Imperial Units",
+  "overview": [
+   "BMI is a simple screening measure that relates weight to height. In metric units, BMI = weight (kg) / height (m)^2. In imperial units, the calculator uses BMI = weight (lb) x 703 / height (in)^2, which gives the same result.",
+   "Enter your unit system, height, gender, weight and age group (adult 18+ or senior 65+). The results show the calculated BMI on a visual BMI spectrum gauge, the WHO category, the ideal weight range for a BMI of 18.5 to 24.9, and the ponderal index, which is weight divided by height cubed.",
+   "If your BMI is below 18.5 or above 24.9, the calculator estimates how much weight you would need to gain or lose to reach the edge of the healthy range. It also shows personalized wellness advice and a WHO BMI classification reference table.",
+   "BMI does not distinguish muscle from fat, so it is a screening tool rather than a diagnosis."
+  ],
+  "howToHeading": "How to Calculate Your BMI",
+  "howTo": [
+   "Choose Metric (kg/cm) or Imperial (lbs/ft-in).",
+   "Enter your height, gender, weight and age group.",
+   "Press Calculate to see your BMI and category.",
+   "Read your BMI, category and ideal weight range on the results panel.",
+   "Check the WHO BMI classification table to see where your BMI falls."
+  ],
+  "exampleHeading": "Worked Example: 70 kg and 175 cm",
+  "example": [
+   "Height 175 cm = 1.75 m. Height squared = 1.75 x 1.75 = 3.0625.",
+   "BMI = 70 / 3.0625 = about 22.9.",
+   "A BMI of 22.9 is within the normal range of 18.5 to 24.9.",
+   "For this height, the healthy weight range is 18.5 x 3.0625 = about 56.7 kg to 24.9 x 3.0625 = about 76.3 kg.",
+   "Ponderal index = 70 / (1.75^3) = 70 / 5.359 = about 13.06."
+  ],
+  "featuresHeading": "BMI Calculator Features",
+  "features": [
+   "Metric and imperial units.",
+   "WHO BMI category and spectrum gauge.",
+   "Healthy weight range for your height and weight to gain or lose.",
+   "Ponderal index and personalized advice."
+  ],
+  "tipsHeading": "Tips for Interpreting BMI",
+  "tips": [
+   "BMI is designed for adults; children and teens use age- and sex-specific charts.",
+   "Muscular people can have a high BMI without excess body fat.",
+   "Use BMI alongside other measures, such as waist circumference, and consult a professional for health decisions."
+  ],
+  "faqHeading": "BMI Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How is BMI calculated?",
+    "answer": "BMI = weight in kilograms divided by height in metres squared. In pounds and inches, BMI = weight (lb) x 703 / height (in)^2."
+   },
+   {
+    "question": "What is a healthy BMI?",
+    "answer": "For adults, the WHO normal range is 18.5 to 24.9. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or above is obese."
+   },
+   {
+    "question": "What is the BMI of a person who is 70 kg and 175 cm?",
+    "answer": "About 22.9, which is in the normal range."
+   },
+   {
+    "question": "Can I calculate BMI in pounds and feet?",
+    "answer": "Yes. Choose Imperial (lbs/ft-in) and enter height in feet and inches and weight in pounds."
+   },
+   {
+    "question": "What is the ponderal index?",
+    "answer": "The ponderal index is weight in kilograms divided by height in metres cubed. For 70 kg and 175 cm it is about 13.06."
+   }
+  ]
+ },
+ "/health/calculators/calorie-calculator": {
+  "title": "Calorie Calculator: Daily Calories to Maintain, Lose or Gain",
+  "description": "Estimate daily calorie needs to maintain, lose or gain weight using the Mifflin-St Jeor equation, activity level and goal, with macro targets. Free online.",
+  "keywords": [
+   "calorie calculator",
+   "daily calorie calculator",
+   "calorie deficit calculator",
+   "maintenance calorie calculator"
+  ],
+  "summary": "A calorie calculator estimates how many calories you need each day. This one uses the Mifflin-St Jeor equation for BMR, multiplies by an activity factor to get TDEE, and adjusts for weight loss or gain goals.",
+  "aboutHeading": "Calorie Calculator: Daily Calories to Maintain, Lose or Gain Weight",
+  "overview": [
+   "Daily calorie needs depend on your basal metabolic rate (BMR), the energy used at rest, and your activity level. This calorie calculator estimates BMR with the Mifflin-St Jeor equation: for men, BMR = 10W + 6.25H - 5A + 5; for women, BMR = 10W + 6.25H - 5A - 161, where W is weight in kg, H is height in cm and A is age in years.",
+   "Total daily energy expenditure (TDEE) is BMR multiplied by an activity multiplier: sedentary, light, moderate, very active or extra active. Choose a weight goal: maintain, lose or gain. For loss or gain, choose a weekly rate: slow (0.25 kg/week), moderate (0.5 kg/week), fast (0.75 kg/week) or aggressive (1.0 kg/week). The calculator adjusts daily calories by the weekly rate times 1,100, based on roughly 7,700 kcal per kg spread over 7 days.",
+   "Results show BMR, TDEE, the calorie target, recommended macronutrient distribution (30% protein, 40% carbs, 30% fat), current and projected weight, personalized recommendations and reference tables for macros and activity levels. A minimum calorie level is applied if the target would otherwise be too low."
+  ],
+  "howToHeading": "How to Calculate Your Daily Calories",
+  "howTo": [
+   "Pick metric or imperial units for your calorie inputs.",
+   "Enter height, gender, weight, age and age group.",
+   "Choose your weight goal and, for loss or gain, the weekly rate.",
+   "Select the activity level that matches your weekly exercise.",
+   "Press Calculate Calories and read BMR, TDEE, the calorie target and macro distribution."
+  ],
+  "exampleHeading": "Worked Example: 30-Year-Old Man, 70 kg, 175 cm",
+  "example": [
+   "BMR = 10 x 70 + 6.25 x 175 - 5 x 30 + 5 = 700 + 1,093.75 - 150 + 5 = 1,648.75 kcal.",
+   "Moderate activity multiplier 1.55: TDEE = 1,648.75 x 1.55 = about 2,556 kcal per day to maintain weight.",
+   "To lose 0.5 kg per week, subtract 0.5 x 1,100 = 550 kcal: target = about 2,006 kcal per day.",
+   "Macros at 30/40/30 for about 2,006 kcal: protein about 150 g, carbs about 201 g, fat about 67 g."
+  ],
+  "featuresHeading": "Calorie Calculator Features",
+  "features": [
+   "Daily calorie needs based on the Mifflin-St Jeor BMR.",
+   "TDEE with five activity levels.",
+   "Maintain, lose or gain goals with weekly rate options.",
+   "Macro distribution and personalized recommendations."
+  ],
+  "tipsHeading": "Tips for Calorie Planning",
+  "tips": [
+   "Activity multipliers are estimates; adjust based on real weight changes over a few weeks.",
+   "Very low calorie targets are not recommended without professional guidance.",
+   "Pair calorie targets with adequate protein and strength training when losing weight."
+  ],
+  "faqHeading": "Calorie Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How many calories should I eat a day?",
+    "answer": "It depends on your BMR, activity and goal. For example, a moderately active 30-year-old man who is 70 kg and 175 cm needs about 2,556 kcal a day to maintain weight."
+   },
+   {
+    "question": "What is the Mifflin-St Jeor equation?",
+    "answer": "It estimates BMR: men 10W + 6.25H - 5A + 5, women 10W + 6.25H - 5A - 161, with weight in kg, height in cm and age in years."
+   },
+   {
+    "question": "How big a calorie deficit do I need to lose 0.5 kg a week?",
+    "answer": "About 550 kcal a day, because the calculator uses 1,100 kcal per day for each kg per week of weight change."
+   },
+   {
+    "question": "What is the difference between BMR and TDEE?",
+    "answer": "BMR is energy used at complete rest. TDEE is BMR multiplied by an activity factor and represents total daily calories burned."
+   }
+  ]
+ },
+ "/health/calculators/calorie-burn-calculator": {
+  "title": "Calories Burned Calculator by Activity, Weight & Time",
+  "description": "Estimate calories burned for walking, running, cycling, swimming and more using MET values, body weight and duration, with optional personal adjustments. Free.",
+  "keywords": [
+   "calories burned calculator",
+   "calories burned calculator by activity",
+   "calories burned walking calculator",
+   "met calorie calculator"
+  ],
+  "summary": "Calories burned during exercise can be estimated as MET x weight (kg) x duration (hours). This calories burned calculator applies that formula to a list of activities and can adjust for fitness, age, intensity and temperature.",
+  "aboutHeading": "Calories Burned Calculator by Activity, Weight and Duration",
+  "overview": [
+   "A MET (metabolic equivalent of task) describes how much energy an activity uses compared with resting. This calories burned calculator multiplies the MET value of the chosen activity by body weight in kilograms and duration in hours.",
+   "Activities are grouped into light (slow walking MET 2.5, light cycling 4.0, light swimming 4.5, yoga 2.5, stretching 2.3), moderate (brisk walking 3.8, moderate cycling 6.8, moderate swimming 6.0, dancing 4.5, hiking 5.3) and vigorous (running 9.8, vigorous cycling 10.0, vigorous swimming 9.0, HIIT 8.0, weightlifting 6.0).",
+   "Advanced options let you add age, gender, height, fitness level, intensity and temperature. Fitness level adjusts the MET (beginner x0.85, advanced x1.1, athlete x1.2), age reduces it by 0.5% per year after 40 up to 20%, intensity adjusts it (low x0.85, high x1.15), and temperature adds a small amount in cold or hot conditions. If age, height and gender are given, the MET is also scaled by your estimated BMR relative to an average.",
+   "Results show calories burned, MET value, fat burned, calories per minute and a food equivalent."
+  ],
+  "howToHeading": "How to Calculate Calories Burned",
+  "howTo": [
+   "Enter your weight and choose kg or lb.",
+   "Enter the duration in minutes or hours.",
+   "Choose the activity type.",
+   "Optionally open advanced options to add age, gender, height, fitness level, intensity and temperature.",
+   "Press Calculate Calories Burned and read the results."
+  ],
+  "exampleHeading": "Worked Example: Brisk Walking for 30 Minutes",
+  "example": [
+   "Weight 70 kg, brisk walking (MET 3.8), duration 30 minutes = 0.5 hours.",
+   "Calories = 3.8 x 70 x 0.5 = 133 kcal, without advanced adjustments.",
+   "Running (MET 9.8) for the same 30 minutes: 9.8 x 70 x 0.5 = 343 kcal.",
+   "Advanced options can change these estimates based on fitness, age, intensity and temperature."
+  ],
+  "featuresHeading": "Calories Burned Calculator Features",
+  "features": [
+   "MET-based estimates for light, moderate and vigorous activities.",
+   "Weight in kg or lb and duration in minutes or hours.",
+   "Optional adjustments for fitness, age, BMR, intensity and temperature.",
+   "MET value, fat burned, calories per minute and food equivalents."
+  ],
+  "tipsHeading": "Tips for Estimating Calories Burned",
+  "tips": [
+   "MET values are averages, so actual calorie burn varies between people.",
+   "Include only the time spent actively doing the activity.",
+   "Wearable devices may give different estimates because they use heart rate or other data."
+  ],
+  "faqHeading": "Calories Burned Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How are calories burned calculated?",
+    "answer": "Calories = MET x weight (kg) x duration (hours). For example, brisk walking at MET 3.8 for 30 minutes at 70 kg burns about 133 kcal."
+   },
+   {
+    "question": "How many calories does walking burn?",
+    "answer": "It depends on pace, weight and time. A 70 kg person walking briskly for 30 minutes burns about 133 kcal using this calculator's MET value of 3.8."
+   },
+   {
+    "question": "What is a MET value?",
+    "answer": "MET stands for metabolic equivalent of task. It compares the energy cost of an activity with resting energy use; higher MET values mean more intense activities."
+   },
+   {
+    "question": "Does the calculator adjust for age or fitness?",
+    "answer": "Yes, if you use the advanced options. Fitness level, age over 40, intensity, temperature and estimated BMR can adjust the MET value."
+   }
+  ]
+ },
+ "/health/calculators/water-intake-calculator": {
+  "title": "Water Intake Calculator: Daily Water Requirement",
+  "description": "Estimate how much water to drink per day from body weight, activity and climate, with optional age, height and health factors, in liters, cups and ounces. Free.",
+  "keywords": [
+   "water intake calculator",
+   "daily water intake calculator by weight",
+   "how much water should i drink calculator",
+   "water intake calculator in liters"
+  ],
+  "summary": "A water intake calculator estimates how much water you should drink each day. This one starts from body weight and adjusts for activity level and climate, with optional advanced factors.",
+  "aboutHeading": "Water Intake Calculator: Daily Water Requirement by Weight",
+  "overview": [
+   "Daily water needs vary with body size, activity, climate and other factors. This water intake calculator starts with a basic estimate of 0.033 litres per kg of body weight. If you enter age and height in the advanced options, it uses a more detailed estimate: weight (kg) x 0.033 + height (cm) x 0.0005 - age x 0.005 + 1.5, multiplied by 0.95 for women.",
+   "The estimate is then multiplied by an activity factor (sedentary 1.0, light 1.1, moderate 1.2, very active 1.3, extra active 1.4) and a climate factor (temperate 1.0, hot/dry 1.2, hot/humid 1.3, cold 0.95).",
+   "Advanced factors can add water for caffeine or alcohol intake and for pregnancy or breastfeeding, and adjust for heart conditions or diabetes. If kidney issues are selected, the calculator advises consulting a doctor instead of giving a number.",
+   "Results show daily water intake in litres, cups and ounces, a daily hydration schedule for morning, afternoon and evening, and hydration tips."
+  ],
+  "howToHeading": "How to Calculate Your Daily Water Intake",
+  "howTo": [
+   "Enter your weight and choose the unit.",
+   "Choose your activity level and climate.",
+   "Optionally open advanced factors to add age, gender, height, caffeine, alcohol, pregnancy or health conditions.",
+   "Press Calculate Water Intake.",
+   "Read the daily intake in litres, cups and ounces and the hydration schedule."
+  ],
+  "exampleHeading": "Worked Example: 70 kg, Moderate Activity, Temperate Climate",
+  "example": [
+   "Without advanced factors, base intake = 70 x 0.033 = 2.31 litres.",
+   "Moderate activity multiplier 1.2: 2.31 x 1.2 = 2.772 litres.",
+   "Temperate climate multiplier 1.0 leaves the estimate at about 2.77 litres, roughly 94 ounces or about 12 cups.",
+   "In a hot/dry climate, multiply by 1.2: about 3.33 litres."
+  ],
+  "featuresHeading": "Water Intake Calculator Features",
+  "features": [
+   "Estimate from body weight, activity level and climate.",
+   "Advanced factors: age, gender, height, caffeine, alcohol, pregnancy and health conditions.",
+   "Results in litres, cups and ounces.",
+   "Daily hydration schedule and tips."
+  ],
+  "tipsHeading": "Tips for Staying Hydrated",
+  "tips": [
+   "Water needs rise with exercise and heat.",
+   "Some daily water also comes from food and other drinks.",
+   "People with kidney, heart or other medical conditions should follow medical advice on fluid intake."
+  ],
+  "faqHeading": "Water Intake Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How much water should I drink a day?",
+    "answer": "It depends on weight, activity and climate. For example, a 70 kg person with moderate activity in a temperate climate gets an estimate of about 2.77 litres a day from this calculator."
+   },
+   {
+    "question": "How is daily water intake calculated from weight?",
+    "answer": "The basic estimate is 0.033 litres per kg of body weight, then adjusted for activity and climate."
+   },
+   {
+    "question": "Does exercise increase water needs?",
+    "answer": "Yes. The calculator multiplies the estimate by an activity factor, from 1.0 for sedentary up to 1.4 for extra active."
+   },
+   {
+    "question": "Does the calculator include water from food?",
+    "answer": "The result is an estimate of daily water needs; some of this can come from food and other drinks."
+   }
+  ]
+ },
+ "/health/calculators/weight-loss-calculator": {
+  "title": "Weight Loss Calculator: Calorie Deficit & Timeline",
+  "description": "Estimate the daily calorie target and time needed to reach a goal weight, with BMR, TDEE, BMI and a weekly weight projection. Free weight loss calculator.",
+  "keywords": [
+   "weight loss calculator",
+   "calorie deficit for weight loss calculator",
+   "how long to lose weight calculator",
+   "weight loss timeline calculator"
+  ],
+  "summary": "A weight loss calculator estimates how many calories to eat and how long it takes to reach a target weight. This one uses the Mifflin-St Jeor equation, your activity level and a chosen weekly loss rate.",
+  "aboutHeading": "Weight Loss Calculator: Calorie Deficit and Timeline to Your Goal",
+  "overview": [
+   "Losing weight requires a calorie deficit: eating fewer calories than you burn. This weight loss calculator estimates your basal metabolic rate (BMR) with the Mifflin-St Jeor equation, multiplies it by your activity level to get total daily energy expenditure (TDEE), and subtracts a daily deficit based on your chosen weekly loss rate.",
+   "The weekly loss rate options are slow (0.25 kg or 0.5 lb per week), moderate (0.5 kg or 1 lb), fast (0.75 kg or 1.5 lb) and aggressive (1.0 kg or 2 lb). The calculator uses about 1,100 kcal per day for each kg per week, shown as Target = TDEE - (WeeklyRate x 1100 / 7). If the result is below a minimum level (1,500 kcal for men, 1,200 kcal for women), it is raised to that minimum.",
+   "Results show BMR, TDEE, the weight loss calorie target, time to goal in weeks, current and target BMI, recommended macros, a weekly weight projection and personalized recommendations. The target weight must be lower than the current weight."
+  ],
+  "howToHeading": "How to Plan Weight Loss with This Calculator",
+  "howTo": [
+   "Use metric or imperial units for weight loss inputs.",
+   "Enter your height, gender, age, current weight and the lower goal weight.",
+   "Choose your activity level and weekly loss rate.",
+   "Press Calculate Weight Loss Plan.",
+   "Read the daily calorie deficit target, time to reach the goal, BMI values and weekly loss projection."
+  ],
+  "exampleHeading": "Worked Example: 85 kg to 75 kg at 0.5 kg per Week",
+  "example": [
+   "Man, 40 years old, 180 cm, current weight 85 kg, target 75 kg, moderate activity (1.55), moderate loss rate 0.5 kg per week.",
+   "BMR = 10 x 85 + 6.25 x 180 - 5 x 40 + 5 = 850 + 1,125 - 200 + 5 = 1,780 kcal.",
+   "TDEE = 1,780 x 1.55 = 2,759 kcal.",
+   "Daily deficit = 0.5 x 1,100 = 550 kcal, so target = 2,759 - 550 = 2,209 kcal per day.",
+   "Time to goal = 10 kg / 0.5 kg per week = 20 weeks."
+  ],
+  "featuresHeading": "Weight Loss Calculator Features",
+  "features": [
+   "BMR and TDEE estimates for a calorie deficit.",
+   "Calorie target for a chosen weekly loss rate.",
+   "Time to reach the goal weight and weekly loss projection.",
+   "Current and goal BMI with recommended macros for losing weight."
+  ],
+  "tipsHeading": "Tips for Weight Loss Planning",
+  "tips": [
+   "Slower loss rates are often easier to maintain.",
+   "If the calorie target is set to the minimum safe level, consider a slower rate and professional advice.",
+   "Actual results vary with metabolism, adherence and activity."
+  ],
+  "faqHeading": "Weight Loss Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How long will it take to lose weight?",
+    "answer": "Divide the weight to lose by the weekly loss rate. For example, losing 10 kg at 0.5 kg per week takes 20 weeks."
+   },
+   {
+    "question": "How many calories should I eat to lose weight?",
+    "answer": "The calculator subtracts a daily deficit from your TDEE. For a 0.5 kg weekly loss, the deficit is about 550 kcal per day."
+   },
+   {
+    "question": "What is a safe rate of weight loss?",
+    "answer": "Many guidelines suggest gradual loss. The calculator offers rates from 0.25 kg to 1.0 kg per week and warns when the calorie target reaches its minimum level."
+   },
+   {
+    "question": "Why is my calorie target set to a minimum?",
+    "answer": "If the calculated target is below 1,500 kcal for men or 1,200 kcal for women, the calculator raises it to that minimum."
+   }
+  ]
+ },
+ "/health/calculators/weight-gain-calculator": {
+  "title": "Weight Gain Calculator: Calorie Surplus & Timeline",
+  "description": "Estimate the daily calories and time needed to reach a higher goal weight, with BMR, TDEE, BMI, macros and a weekly weight projection. Free online.",
+  "keywords": [
+   "weight gain calculator",
+   "calorie surplus calculator",
+   "how many calories to gain weight calculator",
+   "weight gain timeline calculator"
+  ],
+  "summary": "A weight gain calculator estimates how many calories to eat and how long it takes to reach a higher target weight. This one uses the Mifflin-St Jeor equation, activity level and a chosen weekly gain rate.",
+  "aboutHeading": "Weight Gain Calculator: Calorie Surplus and Timeline",
+  "overview": [
+   "Gaining weight requires a calorie surplus: eating more calories than you burn. This weight gain calculator estimates BMR with the Mifflin-St Jeor equation, multiplies by activity level to get TDEE, and adds a daily surplus based on the weekly gain rate.",
+   "Weekly gain rates are slow (0.25 kg or 0.5 lb per week), moderate (0.5 kg or 1 lb), fast (0.75 kg or 1.5 lb) and aggressive (1.0 kg or 2 lb). The calculator uses about 1,100 kcal per day for each kg per week, shown as Target = TDEE + (WeeklyRate x 1100 / 7).",
+   "Results show BMR, TDEE, the weight gain calorie target, time to goal, current and target BMI, recommended macros, a weekly weight projection and personalized recommendations. The target weight must be higher than the current weight."
+  ],
+  "howToHeading": "How to Plan Weight Gain with This Calculator",
+  "howTo": [
+   "Use metric or imperial units for weight gain inputs.",
+   "Enter your height, gender, age, current weight and the higher target weight.",
+   "Choose your activity level and weekly gain rate.",
+   "Press Calculate Weight Gain Plan.",
+   "Read the daily calorie surplus target, time to reach the goal, BMI values and weekly gain projection."
+  ],
+  "exampleHeading": "Worked Example: 55 kg to 62 kg at 0.25 kg per Week",
+  "example": [
+   "Woman, 25 years old, 165 cm, current weight 55 kg, target 62 kg, light activity (1.375), slow gain rate 0.25 kg per week.",
+   "BMR = 10 x 55 + 6.25 x 165 - 5 x 25 - 161 = 550 + 1,031.25 - 125 - 161 = 1,295.25 kcal.",
+   "TDEE = 1,295.25 x 1.375 = about 1,781 kcal.",
+   "Daily surplus = 0.25 x 1,100 = 275 kcal, so target = about 2,056 kcal per day.",
+   "Time to goal = 7 kg / 0.25 kg per week = 28 weeks."
+  ],
+  "featuresHeading": "Weight Gain Calculator Features",
+  "features": [
+   "BMR and TDEE estimates for a calorie surplus.",
+   "Calorie target for a chosen weekly gain rate.",
+   "Time to reach the target weight and weekly gain projection.",
+   "Current and target BMI with recommended macros for gaining."
+  ],
+  "tipsHeading": "Tips for Healthy Weight Gain",
+  "tips": [
+   "Slower gain rates may help gain more lean mass relative to fat.",
+   "Include protein and strength training to support muscle gain.",
+   "Actual results vary, so track progress and adjust."
+  ],
+  "faqHeading": "Weight Gain Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How many extra calories do I need to gain weight?",
+    "answer": "The calculator adds about 1,100 kcal per day for each kg per week of gain. For 0.25 kg per week, that is about 275 kcal per day above TDEE."
+   },
+   {
+    "question": "How long will it take to gain weight?",
+    "answer": "Divide the weight to gain by the weekly gain rate. For example, gaining 7 kg at 0.25 kg per week takes 28 weeks."
+   },
+   {
+    "question": "What is a calorie surplus?",
+    "answer": "A calorie surplus means eating more calories than you burn, which leads to weight gain over time."
+   },
+   {
+    "question": "Does the calculator show macros?",
+    "answer": "Yes, it shows recommended protein, carbohydrate and fat amounts for the calorie target."
+   }
+  ]
+ },
+ "/health/calculators/body-fat-calculator": {
+  "title": "Body Fat Calculator: US Navy Method with Tape Measure",
+  "description": "Estimate body fat percentage from neck, waist and hip measurements with the US Navy method, or use the BMI-based estimate, with fat mass and lean mass. Free.",
+  "keywords": [
+   "body fat calculator",
+   "body fat percentage calculator navy method",
+   "body fat calculator with tape measure",
+   "body fat calculator for women"
+  ],
+  "summary": "A body fat calculator estimates the percentage of your body weight that is fat. This one uses the US Navy circumference method with neck, waist and hip measurements, or a BMI-based estimate from BMI, age and gender.",
+  "aboutHeading": "Body Fat Calculator: US Navy Method and BMI-Based Estimate",
+  "overview": [
+   "The US Navy method estimates body fat from circumference measurements. For men, the calculator uses BF% = 86.010 x log10(waist - neck) - 70.041 x log10(height) + 36.76. For women, it uses BF% = 163.205 x log10(waist + hip - neck) - 97.684 x log10(height) - 78.387, with all measurements in inches.",
+   "The BMI-based estimation uses BF% = 1.20 x BMI + 0.23 x age - 10.8 x gender - 5.4, where gender is 1 for male and 0 for female. It needs fewer measurements but is less specific to body shape.",
+   "Choose metric or imperial units and enter height, gender, weight, age group and, for the Navy method, neck, waist and, for women, hip. The results show body fat percentage, fat mass, lean mass, method, body composition and category, with a reference table of male and female ranges and measurement instructions."
+  ],
+  "howToHeading": "How to Estimate Body Fat Percentage",
+  "howTo": [
+   "Select metric or imperial units for body fat measurements.",
+   "Enter height, gender, weight and age group.",
+   "Choose the calculation method: US Navy or BMI-based.",
+   "For the US Navy method, measure and enter neck, waist and, for women, hip circumference.",
+   "Press Calculate Body Fat and read body fat percentage, fat mass, lean mass and category."
+  ],
+  "exampleHeading": "Worked Examples: US Navy Method for Men and Women",
+  "example": [
+   "Man: height 70 in, waist 34 in, neck 15 in. BF% = 86.010 x log10(34 - 15) - 70.041 x log10(70) + 36.76 = 86.010 x 1.2788 - 70.041 x 1.8451 + 36.76 = about 17.5%.",
+   "Woman: height 65 in, waist 30 in, hip 40 in, neck 13 in. BF% = 163.205 x log10(30 + 40 - 13) - 97.684 x log10(65) - 78.387 = 163.205 x 1.7559 - 97.684 x 1.8129 - 78.387 = about 31.1%.",
+   "Fat mass = body weight x body fat percentage, and lean mass is the rest."
+  ],
+  "featuresHeading": "Body Fat Calculator Features",
+  "features": [
+   "US Navy circumference method for men and women.",
+   "BMI-based estimate using BMI, age and gender.",
+   "Fat mass and lean mass.",
+   "Category ranges and measurement instructions."
+  ],
+  "tipsHeading": "Tips for Measuring Body Fat",
+  "tips": [
+   "Measure the neck just below the larynx, the waist at the navel for men or the narrowest point for women, and hips at the widest point.",
+   "Keep the tape snug but not tight, and measure consistently.",
+   "Estimates from formulas are less accurate than methods such as DEXA scans."
+  ],
+  "faqHeading": "Body Fat Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How does the US Navy body fat method work?",
+    "answer": "It estimates body fat percentage from neck, waist and height for men, plus hip for women, using logarithmic formulas."
+   },
+   {
+    "question": "What measurements do women need?",
+    "answer": "For the US Navy method, women need neck, waist, hip and height measurements."
+   },
+   {
+    "question": "How accurate is a body fat calculator?",
+    "answer": "Formula-based estimates are approximations. Consistent measurements help track changes, but clinical methods are more accurate."
+   },
+   {
+    "question": "What is lean mass?",
+    "answer": "Lean mass is body weight minus fat mass, including muscle, bone and water."
+   }
+  ]
+ },
+ "/health/calculators/ideal-body-weight-calculator": {
+  "title": "Ideal Body Weight Calculator: IBW Formulas for Height",
+  "description": "Estimate ideal body weight from height and sex using the Devine, Robinson, Miller, Hamwi, Broca and BMI-based formulas, with the healthy BMI range. Free.",
+  "keywords": [
+   "ideal body weight calculator",
+   "ibw calculator",
+   "ideal weight calculator by height",
+   "devine formula calculator"
+  ],
+  "summary": "An ideal body weight calculator estimates a healthy target weight for your height. This one compares six formulas, Devine, Robinson, Miller, Hamwi, Broca and a BMI-based method, and shows their average.",
+  "aboutHeading": "Ideal Body Weight Calculator: IBW Formulas for Height and Sex",
+  "overview": [
+   "There is no single ideal weight, and different formulas give different estimates. This ideal body weight calculator calculates six of them. Devine (1974): men 50 + 0.9 x (cm - 152.4), women 45.5 + 0.9 x (cm - 152.4). Robinson (1983): men 52 + 1.9 x (in - 60), women 49 + 1.7 x (in - 60). Miller (1983): men 56.2 + 1.41 x (in - 60), women 53.1 + 1.36 x (in - 60). Hamwi (1964): men 48 + 1.1 x (in - 60), women 45.5 + 1.0 x (in - 60). Broca (1871): height (cm) - 100. BMI-based: 21.75 x height (m)^2.",
+   "Enter unit system, height, gender, age group and current weight. The results show the average ideal weight across all methods, a comparison table with each method's year, ideal weight and difference from your weight, the healthy BMI range of 18.5 to 24.9 and the ideal weight range across methods.",
+   "Personalized insights compare your current weight with the healthy BMI range and suggest related tools."
+  ],
+  "howToHeading": "How to Calculate Ideal Body Weight",
+  "howTo": [
+   "Choose metric or imperial units for height.",
+   "Enter height, gender, age group and current weight.",
+   "Press Calculate Ideal Weight.",
+   "Read the average ideal weight and compare the methods in the table.",
+   "Check the healthy BMI weight range for your height."
+  ],
+  "exampleHeading": "Worked Example: Man, 175 cm Tall",
+  "example": [
+   "Height 175 cm = about 68.90 in, which is 8.90 in over 60 in.",
+   "Devine: 50 + 0.9 x (175 - 152.4) = 50 + 20.34 = 70.34 kg.",
+   "Robinson: 52 + 1.9 x 8.90 = about 68.91 kg. Miller: 56.2 + 1.41 x 8.90 = about 68.75 kg. Hamwi: 48 + 1.1 x 8.90 = about 57.79 kg.",
+   "Broca: 175 - 100 = 75 kg. BMI-based: 21.75 x 1.75^2 = about 66.61 kg.",
+   "Average of all six methods = about 67.9 kg."
+  ],
+  "featuresHeading": "Ideal Body Weight Calculator Features",
+  "features": [
+   "Six ideal weight formulas compared side by side.",
+   "Average ideal weight across methods.",
+   "Healthy BMI weight range for your height.",
+   "Difference between your current weight and each estimate."
+  ],
+  "tipsHeading": "Tips for Using Ideal Weight Estimates",
+  "tips": [
+   "Formulas are estimates and do not account for muscle mass or body frame.",
+   "A healthy weight range is often more useful than a single number.",
+   "Consult a healthcare professional for personal weight goals."
+  ],
+  "faqHeading": "Ideal Body Weight Calculator FAQs",
+  "faqs": [
+   {
+    "question": "What is the Devine formula for ideal body weight?",
+    "answer": "For men, IBW = 50 kg + 0.9 kg per cm over 152.4 cm. For women, IBW = 45.5 kg + 0.9 kg per cm over 152.4 cm."
+   },
+   {
+    "question": "Why do ideal weight formulas give different results?",
+    "answer": "They were developed from different data and assumptions, so estimates can differ by several kilograms."
+   },
+   {
+    "question": "What is the ideal weight for a man who is 175 cm tall?",
+    "answer": "Depending on the formula, about 58 to 75 kg, with an average of about 67.9 kg across the six methods in this calculator."
+   },
+   {
+    "question": "Is ideal body weight the same as a healthy BMI weight?",
+    "answer": "Not exactly. The healthy BMI range gives a range of weights for your height, while formulas give a single estimate."
+   }
+  ]
+ },
+ "/health/calculators/diabetes-risk-calculator": {
+  "title": "Diabetes Risk Calculator: Type 2 Risk Screening",
+  "description": "Check type 2 diabetes risk factors with a points-based screening using age, BMI, waist, activity, diet, blood pressure and family history. Not a diagnosis.",
+  "keywords": [
+   "diabetes risk calculator",
+   "type 2 diabetes risk test",
+   "diabetes risk assessment online",
+   "prediabetes risk calculator"
+  ],
+  "summary": "A diabetes risk calculator estimates the likelihood of type 2 diabetes from known risk factors. This one adds points for age, gender, BMI, waist, activity, diet, blood pressure medication, blood glucose, family history and gestational diabetes, and is not a diagnosis.",
+  "aboutHeading": "Diabetes Risk Calculator: Type 2 Diabetes Risk Screening",
+  "overview": [
+   "Type 2 diabetes risk is linked to factors such as age, weight, waist size, activity, diet, blood pressure, blood glucose and family history. This diabetes risk calculator assigns points to each factor and adds them into a total score.",
+   "Points include age (0 under 45, 2 for 45-54, 3 for 55-64, 4 for 65 or older), gender (1 for male), BMI (0 below 25, 1 for 25 to 30, 3 above 30), waist circumference, physical activity (2 for little or no exercise), diet (2 for poor diet), blood pressure medication (2 if taking), blood glucose (5 if high, 100 mg/dL or above), family history (5) and, for women, gestational diabetes (1).",
+   "The total score is mapped to categories: slightly elevated from 7, moderate from 12, high from 15 and very high from 21. Results show the score, risk level, factor breakdown, risk categories and personalized recommendations. This is a screening estimate, not a diagnosis."
+  ],
+  "howToHeading": "How to Use the Diabetes Risk Calculator",
+  "howTo": [
+   "Enter gender, age, height and weight to estimate BMI for the risk score.",
+   "Enter waist circumference.",
+   "Answer the questions on physical activity, diet, blood pressure medication, blood glucose and family history, and gestational diabetes if applicable.",
+   "Press Calculate Diabetes Risk.",
+   "Read the score, risk level and factor breakdown, and discuss concerns with a healthcare professional."
+  ],
+  "exampleHeading": "Worked Example: Reading a Risk Score",
+  "example": [
+   "Suppose a 50-year-old man (age 2 points, male 1 point) has a BMI of 27 (1 point), little or no exercise (2 points) and a family history of diabetes (5 points), with healthy diet, no blood pressure medication and normal glucose.",
+   "Total score = 2 + 1 + 1 + 2 + 5 = 11, plus any waist circumference points.",
+   "A score of 11 falls in the slightly elevated range, which starts at 7 and ends before 12.",
+   "The factor breakdown shows which answers contributed most, here family history and low activity."
+  ],
+  "featuresHeading": "Diabetes Risk Calculator Features",
+  "features": [
+   "Points-based scoring of common type 2 diabetes risk factors.",
+   "Factor breakdown showing points for each answer.",
+   "Risk categories with recommendations.",
+   "Waist circumference and family history included."
+  ],
+  "tipsHeading": "Tips for Understanding Your Risk",
+  "tips": [
+   "A screening score cannot diagnose diabetes; blood tests are needed.",
+   "Lifestyle factors such as activity, diet and weight can be changed.",
+   "Talk to a healthcare professional if your score is elevated or you have symptoms."
+  ],
+  "faqHeading": "Diabetes Risk Calculator FAQs",
+  "faqs": [
+   {
+    "question": "Can this calculator diagnose diabetes?",
+    "answer": "No. It is a screening tool that estimates risk from risk factors. Only medical tests can diagnose diabetes or prediabetes."
+   },
+   {
+    "question": "Which risk factors add the most points?",
+    "answer": "High blood glucose and family history add 5 points each, and age 65 or older adds 4 points."
+   },
+   {
+    "question": "What does a high risk score mean?",
+    "answer": "A higher score means more risk factors are present. The calculator recommends discussing blood glucose testing with a doctor for moderate or higher scores."
+   },
+   {
+    "question": "Does waist circumference affect diabetes risk?",
+    "answer": "Yes. Waist circumference is included as a risk factor and adds points depending on the measurement."
+   }
+  ]
+ },
+ "/health/calculators/dri-calculator": {
+  "title": "DRI Calculator: Daily Nutrient & Dietary Reference Intakes",
+  "description": "Find your daily Dietary Reference Intakes for energy, water, macronutrients, vitamins and minerals by age, sex, activity, pregnancy and diet type. Free online.",
+  "keywords": [
+   "dietary reference intake calculator",
+   "dri calculator",
+   "daily nutrient requirements calculator",
+   "recommended daily intake calculator"
+  ],
+  "summary": "Dietary Reference Intakes (DRIs) are recommended daily amounts of energy and nutrients. This DRI calculator estimates energy needs, water, macronutrients, vitamins and minerals from your profile.",
+  "aboutHeading": "DRI Calculator: Daily Nutrient and Dietary Reference Intakes",
+  "overview": [
+   "Dietary Reference Intakes are reference values used to plan and assess nutrient intake. This DRI calculator estimates your daily energy needs using the Mifflin-St Jeor equation for BMR multiplied by an activity factor, and adjusts for pregnancy or lactation.",
+   "Enter gender, age, height, weight and activity level. Advanced options include pregnancy status, lactation status, diet type and health conditions. Diet type changes the calorie percentages for protein, carbohydrates and fat.",
+   "Results show energy needs in kcal per day, water, macronutrients (protein, carbs, fiber and fat), a list of vitamins such as vitamin A, C, D, E, K and B vitamins, and minerals such as calcium, magnesium, potassium, phosphorus, selenium, manganese, chromium and molybdenum. Vitamin and mineral values are adjusted for age and gender, and some health conditions modify specific targets. Personalized recommendations are shown below."
+  ],
+  "howToHeading": "How to Use the DRI Calculator",
+  "howTo": [
+   "Enter gender, age, height and weight for dietary reference intakes.",
+   "Choose your activity level to set energy needs.",
+   "Optionally open advanced options to set pregnancy, lactation, diet type and health conditions.",
+   "Press Calculate DRI.",
+   "Review energy needs, macronutrients, vitamins, minerals and recommendations."
+  ],
+  "exampleHeading": "Worked Example: Energy Needs for a 30-Year-Old Man",
+  "example": [
+   "Man, 30 years old, 175 cm, 70 kg. BMR = 10 x 70 + 6.25 x 175 - 5 x 30 + 5 = 1,648.75 kcal.",
+   "With moderate activity (multiplier 1.55), energy needs = 1,648.75 x 1.55 = about 2,556 kcal per day.",
+   "Macronutrient grams are calculated from the calorie percentages for the chosen diet type. For an omnivore diet, protein is 15% of calories: 2,556 x 0.15 / 4 = about 96 g of protein.",
+   "Vitamin and mineral targets are then listed based on age and gender."
+  ],
+  "featuresHeading": "DRI Calculator Features",
+  "features": [
+   "Energy needs from BMR and activity factor.",
+   "Water and macronutrient targets.",
+   "Vitamins and minerals adjusted for age and gender.",
+   "Pregnancy, lactation, diet type and health condition options."
+  ],
+  "tipsHeading": "Tips for Using DRI Values",
+  "tips": [
+   "DRI values are reference targets for healthy people and may differ for medical conditions.",
+   "Nutrient needs change during pregnancy and breastfeeding.",
+   "Consult a dietitian or doctor for personalized nutrition advice."
+  ],
+  "faqHeading": "DRI Calculator FAQs",
+  "faqs": [
+   {
+    "question": "What are Dietary Reference Intakes?",
+    "answer": "DRIs are reference values for nutrient intake, including recommended amounts of vitamins, minerals and macronutrients for different age and sex groups."
+   },
+   {
+    "question": "How does the DRI calculator estimate energy needs?",
+    "answer": "It calculates BMR with the Mifflin-St Jeor equation and multiplies by an activity factor, with adjustments for pregnancy or lactation."
+   },
+   {
+    "question": "Does diet type change the results?",
+    "answer": "Yes. Diet type changes the percentage of calories from protein, carbohydrates and fat, which changes the macronutrient gram targets."
+   },
+   {
+    "question": "Are DRI values the same for everyone?",
+    "answer": "No. They vary by age, sex, pregnancy, lactation and sometimes health conditions."
+   }
+  ]
+ },
+ "/health/calculators/bri-calculator": {
+  "title": "Body Roundness Index (BRI) Calculator",
+  "description": "Calculate your Body Roundness Index from height and waist circumference, with waist-to-height ratio, waist-to-hip ratio, BMI and risk category. Free online.",
+  "keywords": [
+   "body roundness index calculator",
+   "bri calculator",
+   "body roundness index formula",
+   "bri vs bmi calculator"
+  ],
+  "summary": "Body Roundness Index (BRI) estimates body shape and visceral fat from height and waist circumference. This BRI calculator computes BRI, BMI, waist-to-height ratio and waist-to-hip ratio and shows a risk category.",
+  "aboutHeading": "Body Roundness Index (BRI) Calculator from Height and Waist",
+  "overview": [
+   "BRI was developed as an alternative to BMI that uses waist circumference to reflect body roundness. The formula is BRI = 364.2 - 365.5 x sqrt(1 - (waist / (pi x height))^2), with waist and height in the same units. A larger waist relative to height gives a higher BRI.",
+   "Enter gender, age, height, weight, waist and hip circumference. The results show Body Roundness Index, waist-to-height ratio (WHtR), body shape, risk score, BRI risk category, ideal weight, weight difference and metabolic age, along with BMI and waist-to-hip ratio.",
+   "Body shape is described as pear, avocado or apple based on waist-to-hip ratio thresholds that differ for men and women. BRI risk categories range from very low (below 1) to very high (4 and above). Risk factors such as high waist-to-height ratio or BMI of 30 or more are listed."
+  ],
+  "howToHeading": "How to Calculate Body Roundness Index",
+  "howTo": [
+   "Enter gender and age.",
+   "Enter height and weight.",
+   "Measure and enter waist circumference, and hip circumference at the widest part.",
+   "Press Calculate BRI.",
+   "Read BRI, risk category, WHtR, WHR, BMI and body shape."
+  ],
+  "exampleHeading": "Worked Example: Height 175 cm, Waist 85 cm",
+  "example": [
+   "Waist / (pi x height) = 85 / (3.14159 x 175) = 0.1546.",
+   "Square it: 0.02390. Then 1 - 0.02390 = 0.97610, and the square root is 0.98798.",
+   "BRI = 364.2 - 365.5 x 0.98798 = 364.2 - 361.11 = about 3.09.",
+   "A BRI of about 3.09 falls in the high category (3 to below 4) used by this calculator.",
+   "Waist-to-height ratio = 85 / 175 = about 0.49."
+  ],
+  "featuresHeading": "BRI Calculator Features",
+  "features": [
+   "Body Roundness Index from height and waist.",
+   "BMI, waist-to-height ratio and waist-to-hip ratio.",
+   "Body shape classification and risk category.",
+   "Risk factors and personalized recommendations."
+  ],
+  "tipsHeading": "Tips for Measuring Waist and Hips",
+  "tips": [
+   "Measure the waist with a flexible tape, keeping it level and snug.",
+   "Measure hips at the widest part over light clothing.",
+   "BRI is an estimate and should be interpreted with other health information."
+  ],
+  "faqHeading": "BRI Calculator FAQs",
+  "faqs": [
+   {
+    "question": "What is the Body Roundness Index formula?",
+    "answer": "BRI = 364.2 - 365.5 x sqrt(1 - (waist / (pi x height))^2), using the same units for waist and height."
+   },
+   {
+    "question": "How is BRI different from BMI?",
+    "answer": "BMI uses weight and height, while BRI uses waist circumference and height, which reflects abdominal fat and body shape."
+   },
+   {
+    "question": "What is a good BRI?",
+    "answer": "Lower BRI values indicate a less round body shape. This calculator labels BRI below 1 as very low risk and 4 or above as very high."
+   },
+   {
+    "question": "What is waist-to-height ratio?",
+    "answer": "It is waist circumference divided by height. A common guideline is to keep it below 0.5."
+   }
+  ]
+ },
+ "/health/calculators/tdee-calculator": {
+  "title": "TDEE Calculator: Maintenance Calories & Macros",
+  "description": "Calculate total daily energy expenditure and maintenance calories with the Mifflin-St Jeor equation, plus macros for cutting, maintenance and bulking. Free.",
+  "keywords": [
+   "tdee calculator",
+   "tdee calculator with macros",
+   "maintenance calories calculator",
+   "tdee calculator for cutting"
+  ],
+  "summary": "Total daily energy expenditure (TDEE) is the number of calories you burn in a day, including activity. This TDEE calculator estimates it from BMR and activity level and gives macro targets for cutting, maintenance and bulking.",
+  "aboutHeading": "TDEE Calculator: Maintenance Calories and Macro Targets",
+  "overview": [
+   "TDEE combines resting energy use with energy used through daily activity and exercise. This TDEE calculator estimates BMR with the Mifflin-St Jeor equation: men 10W + 6.25H - 5A + 5, women 10W + 6.25H - 5A - 161, and multiplies it by an activity multiplier.",
+   "Activity multipliers are sedentary 1.2, light (1-3 days/week) 1.375, moderate (3-5 days/week) 1.55, active (6-7 days/week) 1.725 and very active (2x/day) 1.9. You can enter metric or imperial units, and optionally body fat percentage, which is used to show lean body mass.",
+   "Results show TDEE in kcal per day and three goals: cutting (TDEE - 500, macros 35% protein, 35% carbs, 30% fat), maintenance (TDEE, 30/40/30) and bulking (TDEE + 500, 25/50/25), with grams of protein, carbs and fat."
+  ],
+  "howToHeading": "How to Calculate TDEE",
+  "howTo": [
+   "Switch between metric and imperial units for TDEE inputs.",
+   "Enter gender, age, height and weight.",
+   "Choose an activity level from sedentary to extra active.",
+   "Optionally enter body fat percentage to see lean body mass.",
+   "Press Calculate TDEE and read maintenance calories and macro targets for each goal."
+  ],
+  "exampleHeading": "Worked Example: 30-Year-Old Man, 70 kg, 175 cm, Moderate Activity",
+  "example": [
+   "BMR = 10 x 70 + 6.25 x 175 - 5 x 30 + 5 = 1,648.75 kcal.",
+   "TDEE = 1,648.75 x 1.55 = about 2,556 kcal per day.",
+   "Cutting target = 2,556 - 500 = about 2,056 kcal. Bulking target = 2,556 + 500 = about 3,056 kcal.",
+   "Maintenance macros at 30/40/30: protein 2,556 x 0.30 / 4 = about 192 g, carbs 2,556 x 0.40 / 4 = about 256 g, fat 2,556 x 0.30 / 9 = about 85 g."
+  ],
+  "featuresHeading": "TDEE Calculator Features",
+  "features": [
+   "TDEE built on Mifflin-St Jeor BMR and activity multipliers.",
+   "Five activity levels.",
+   "Cutting, maintenance and bulking calorie and macro targets.",
+   "Optional lean body mass from body fat percentage."
+  ],
+  "tipsHeading": "Tips for Using TDEE",
+  "tips": [
+   "Activity level is the biggest source of error; adjust based on weight trends.",
+   "A 500 kcal daily deficit or surplus is a common starting point, but individual needs vary.",
+   "Track intake and weight over several weeks to refine your estimate."
+  ],
+  "faqHeading": "TDEE Calculator FAQs",
+  "faqs": [
+   {
+    "question": "What does TDEE mean?",
+    "answer": "TDEE stands for total daily energy expenditure, the total calories you burn in a day including activity."
+   },
+   {
+    "question": "How is TDEE calculated?",
+    "answer": "TDEE = BMR x activity multiplier. This calculator uses the Mifflin-St Jeor equation for BMR."
+   },
+   {
+    "question": "How many calories should I eat to cut?",
+    "answer": "The cutting target in this calculator is TDEE minus 500 kcal per day."
+   },
+   {
+    "question": "Does body fat percentage change TDEE here?",
+    "answer": "No. Body fat percentage is used only to estimate lean body mass; TDEE is based on BMR and activity level."
+   }
+  ]
+ }
+}

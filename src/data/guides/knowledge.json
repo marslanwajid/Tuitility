@@ -1,0 +1,962 @@
+{
+ "/knowledge/calculators/zakat-calculator": {
+  "title": "Zakat Calculator: Calculate 2.5% Zakat on Wealth",
+  "description": "Calculate Zakat at 2.5% on cash, gold, silver, investments and business assets after liabilities, with gold or silver Nisab threshold. Free Zakat calculator.",
+  "keywords": [
+   "zakat calculator",
+   "calculate zakat online",
+   "nisab calculator",
+   "zakat on gold calculator"
+  ],
+  "summary": "Zakat is an obligatory charity of 2.5% on wealth above the Nisab threshold held for a lunar year. This Zakat calculator adds your zakatable assets, subtracts liabilities, checks the Nisab and calculates 2.5% if Zakat is due.",
+  "aboutHeading": "Zakat Calculator with Gold and Silver Nisab",
+  "overview": [
+   "Enter cash in hand, bank deposits, loans given and other cash assets; gold and silver in grams; stocks and mutual funds, retirement accounts, business merchandise and business cash; and liabilities such as short-term debt and business expenses.",
+   "Gold and silver are valued using built-in fixed prices of $65.50 per gram for gold and $0.85 per gram for silver, converted to the selected currency using fixed exchange rates. These prices may differ from current market prices, so adjust your entries or check values separately if you need current prices.",
+   "Choose the Nisab method: Gold Standard (87.48 g) or Silver Standard (612.36 g). Total assets = cash + metals + investments - liabilities. If total assets are at least the Nisab, Zakat = total assets x 0.025. Otherwise no Zakat is due. The gauge shows assets by category and the Nisab line."
+  ],
+  "howToHeading": "How to Calculate Zakat",
+  "howTo": [
+   "Choose your currency and the Nisab method (gold or silver).",
+   "Enter cash, bank deposits, loans given and other cash assets.",
+   "Enter gold and silver in grams.",
+   "Enter investments and business assets, then liabilities.",
+   "Click Calculate Zakat and review total assets, Nisab and Zakat due."
+  ],
+  "exampleHeading": "Example: Zakat on Cash and Gold",
+  "example": [
+   "Cash and bank deposits: $8,000. Gold: 20 g, valued at 20 x $65.50 = $1,310. Short-term debt: $1,000.",
+   "Total assets = 8,000 + 1,310 - 1,000 = $8,310.",
+   "Gold Nisab = 87.48 x $65.50 = about $5,729.94. Silver Nisab = 612.36 x $0.85 = about $520.51.",
+   "Since $8,310 is above either Nisab, Zakat = 8,310 x 0.025 = $207.75."
+  ],
+  "featuresHeading": "Zakat Calculator Features",
+  "features": [
+   "Cash, metals, investments, business assets and liabilities.",
+   "Gold or silver Nisab method.",
+   "Multiple currencies.",
+   "Asset breakdown gauge and step-by-step calculation."
+  ],
+  "tipsHeading": "Tips for Calculating Zakat",
+  "tips": [
+   "Zakat is generally due on wealth held for one lunar year (Hawl).",
+   "Primary residence, personal vehicles and clothing are generally exempt.",
+   "For specific rulings, consult a qualified Islamic scholar."
+  ],
+  "faqHeading": "Zakat Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How is Zakat calculated?",
+    "answer": "Zakat is 2.5% of zakatable assets after subtracting liabilities, if the total is at least the Nisab."
+   },
+   {
+    "question": "What is Nisab?",
+    "answer": "Nisab is the minimum wealth threshold for Zakat. This calculator uses 87.48 g of gold or 612.36 g of silver."
+   },
+   {
+    "question": "Which gold and silver prices does the calculator use?",
+    "answer": "It uses built-in fixed prices of $65.50 per gram for gold and $0.85 per gram for silver, which may differ from current market prices."
+   },
+   {
+    "question": "What is the difference between gold and silver Nisab?",
+    "answer": "The silver Nisab is usually lower, so more people may be eligible to pay Zakat when using the silver standard."
+   }
+  ]
+ },
+ "/knowledge/calculators/chronological-age-calculator": {
+  "title": "Chronological Age Calculator with Corrected Age",
+  "description": "Calculate chronological age in years, months, days and total days from date of birth to an assessment date, with corrected age for premature babies. Free.",
+  "keywords": [
+   "chronological age calculator",
+   "corrected age calculator",
+   "age in years months days",
+   "premature baby corrected age"
+  ],
+  "summary": "Chronological age is the time from birth to a given date. This chronological age calculator finds age in years, months and days and total days, and calculates corrected age for babies born prematurely.",
+  "aboutHeading": "Chronological Age Calculator and Corrected Age for Premature Babies",
+  "overview": [
+   "Chronological age is often used in developmental assessments, education and clinical settings. This calculator takes a date of birth, an assessment date and optional weeks premature.",
+   "It shows chronological age in years, months and days, and total days. If weeks premature is entered (0 to 20), it also shows corrected age, which adjusts for prematurity by subtracting the weeks born early from the chronological age. Corrected age is commonly used for babies born before 37 weeks.",
+   "The assessment date must be after the date of birth. Step-by-step calculation and a clinical reference are shown."
+  ],
+  "howToHeading": "How to Calculate Chronological Age",
+  "howTo": [
+   "Enter the date of birth.",
+   "Enter the assessment date.",
+   "Optionally enter weeks premature (0 to 20).",
+   "Click Calculate to see chronological and corrected age.",
+   "Read chronological age, total days and corrected age."
+  ],
+  "exampleHeading": "Example: Chronological and Corrected Age",
+  "example": [
+   "Date of birth: January 1, 2026. Assessment date: July 1, 2026.",
+   "Chronological age = 6 months, and total days = 181.",
+   "If the baby was born 8 weeks premature, the corrected birth date is February 26, 2026, and corrected age = 125 days, which is 4 months and 5 days.",
+   "Corrected age helps compare development with babies born at full term."
+  ],
+  "featuresHeading": "Chronological Age Calculator Features",
+  "features": [
+   "Age in years, months and days.",
+   "Total days.",
+   "Corrected age for weeks premature.",
+   "Step-by-step calculation and clinical reference."
+  ],
+  "tipsHeading": "Tips for Age Calculations",
+  "tips": [
+   "Use the assessment date relevant to the test or evaluation.",
+   "Corrected age is usually used until about 2 years of age.",
+   "Check date formats if you see a validation error."
+  ],
+  "faqHeading": "Chronological Age Calculator FAQs",
+  "faqs": [
+   {
+    "question": "What is chronological age?",
+    "answer": "Chronological age is the time elapsed from birth to a specific date, often expressed in years, months and days."
+   },
+   {
+    "question": "What is corrected age?",
+    "answer": "Corrected age adjusts a premature baby's age by subtracting the number of weeks born before term from the chronological age."
+   },
+   {
+    "question": "How is corrected age calculated?",
+    "answer": "Corrected age = chronological age in days - weeks premature x 7."
+   },
+   {
+    "question": "How many weeks premature can I enter?",
+    "answer": "Weeks premature must be between 0 and 20."
+   }
+  ]
+ },
+ "/knowledge/calculators/gpa-calculator": {
+  "title": "GPA Calculator: Semester GPA, CGPA & Target GPA",
+  "description": "Calculate semester GPA or cumulative CGPA on a 4.0 or 5.0 scale from course grades and credits, and see the GPA needed to reach a target CGPA. Free online.",
+  "keywords": [
+   "gpa calculator",
+   "cgpa calculator",
+   "college gpa calculator",
+   "cumulative gpa calculator"
+  ],
+  "summary": "GPA (grade point average) summarizes grades weighted by course credits. This GPA calculator computes semester GPA or cumulative CGPA on a 4.0 or 5.0 scale and shows what GPA you need to reach a target.",
+  "aboutHeading": "GPA Calculator for Semester GPA and Cumulative CGPA",
+  "overview": [
+   "Add up to 10 courses, each with a grade and credits. Grades range from A+ to F. On the 4.0 scale, A+ and A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0, and so on down to F = 0.0. The 5.0 scale adds 1 point to each grade except F.",
+   "In semester mode, GPA = total quality points / total credits, where quality points = grade points x credits. In cumulative mode, enter prior CGPA and prior earned credits; the calculator combines them with this term's courses to project the new CGPA.",
+   "In cumulative mode, enter a target CGPA goal to see whether it is achieved and what average GPA is needed across the remaining credits of the term. Results include total credits, quality points, a grade distribution graph and step-by-step resolution."
+  ],
+  "howToHeading": "How to Calculate GPA",
+  "howTo": [
+   "Choose the calculation mode: semester or cumulative.",
+   "Choose the grading scale, 4.0 or 5.0.",
+   "For cumulative mode, enter prior CGPA, prior earned credits and a target CGPA.",
+   "Add courses with grades and credits.",
+   "Click Calculate GPA and review the result."
+  ],
+  "exampleHeading": "Example: Semester GPA on a 4.0 Scale",
+  "example": [
+   "Course 1: A (4.0), 3 credits = 12.0 quality points.",
+   "Course 2: B+ (3.3), 4 credits = 13.2 quality points.",
+   "Course 3: B (3.0), 3 credits = 9.0 quality points.",
+   "Total quality points = 34.2, total credits = 10. GPA = 34.2 / 10 = 3.42."
+  ],
+  "featuresHeading": "GPA Calculator Features",
+  "features": [
+   "Semester and cumulative modes.",
+   "4.0 and 5.0 grading scales.",
+   "Target CGPA analysis.",
+   "Grade distribution graph and step-by-step resolution."
+  ],
+  "tipsHeading": "Tips for GPA Calculations",
+  "tips": [
+   "Use the grading scale your school uses.",
+   "Include all courses with their credit hours.",
+   "Check whether your school counts A+ as higher than A; this calculator treats A+ and A the same."
+  ],
+  "faqHeading": "GPA Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How is GPA calculated?",
+    "answer": "GPA = total quality points / total credits, where quality points = grade points x credits for each course."
+   },
+   {
+    "question": "How do I calculate cumulative GPA?",
+    "answer": "Use cumulative mode and enter prior CGPA and prior earned credits. The calculator combines them with this term's courses."
+   },
+   {
+    "question": "What is the difference between the 4.0 and 5.0 scales?",
+    "answer": "On the 5.0 scale, each grade except F is worth 1 point more than on the 4.0 scale. For example, B is 3.0 on the 4.0 scale and 4.0 on the 5.0 scale."
+   },
+   {
+    "question": "How many courses can I add?",
+    "answer": "You can add up to 10 courses."
+   }
+  ]
+ },
+ "/knowledge/calculators/wpm-calculator": {
+  "title": "WPM Calculator & Typing Speed Test",
+  "description": "Test your typing speed in words per minute (WPM) with a timed typing test, see accuracy, words typed and characters, and compare speed categories. Free online.",
+  "keywords": [
+   "wpm calculator",
+   "typing speed test",
+   "words per minute test",
+   "typing test online"
+  ],
+  "summary": "WPM (words per minute) measures typing speed. This WPM calculator runs a timed typing test and reports your speed, accuracy, words typed and a speed category.",
+  "aboutHeading": "WPM Calculator and Typing Speed Test Online",
+  "overview": [
+   "Typing speed is useful for jobs, exams and personal improvement. This typing test shows a passage, or you can use custom text, and times your typing for the chosen duration.",
+   "Click Start Test and type the text. Live stats show time, accuracy, words and WPM, with a speed gauge and typing rhythm scope. When the test ends, WPM = words typed / time in minutes, based on the time elapsed. Accuracy = correct characters / total characters x 100.",
+   "Results are categorized by speed: Beginner (below 31), Average (31-50), Good (51-70), Excellent (71-90), Professional (91-119) and Expert (120 or more). The summary shows words typed, characters and time taken, with character analysis of correct and incorrect characters."
+  ],
+  "howToHeading": "How to Test Your Typing Speed",
+  "howTo": [
+   "Choose a duration, or paste custom text.",
+   "Click Start Test.",
+   "Type the displayed text.",
+   "Watch live stats for time, accuracy and WPM.",
+   "When the test ends, review WPM, accuracy and category."
+  ],
+  "exampleHeading": "Example: Calculating WPM from a 1-Minute Test",
+  "example": [
+   "Suppose you type 55 words in a 60-second test.",
+   "WPM = 55 / 1 minute = 55 WPM, which is in the Good category.",
+   "If 270 of 285 characters were correct, accuracy = 270 / 285 x 100 = about 95%.",
+   "Practice regularly to improve both speed and accuracy."
+  ],
+  "featuresHeading": "WPM Calculator Features",
+  "features": [
+   "Timed typing test with custom text option.",
+   "Live WPM, accuracy and word count.",
+   "Speed categories from Beginner to Expert.",
+   "Character analysis and step-by-step calculation."
+  ],
+  "tipsHeading": "Tips to Improve Typing Speed",
+  "tips": [
+   "Focus on accuracy first, then speed.",
+   "Use all fingers and avoid looking at the keyboard.",
+   "Practice short sessions regularly."
+  ],
+  "faqHeading": "WPM Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How is WPM calculated?",
+    "answer": "WPM = words typed / time in minutes. For example, 55 words in 1 minute is 55 WPM."
+   },
+   {
+    "question": "What is a good typing speed?",
+    "answer": "This test labels 31-50 WPM as Average, 51-70 as Good, 71-90 as Excellent, 91-119 as Professional and 120 or more as Expert."
+   },
+   {
+    "question": "How is accuracy calculated?",
+    "answer": "Accuracy = correct characters / total typed characters x 100."
+   },
+   {
+    "question": "Can I use my own text?",
+    "answer": "Yes. Use the custom text option and paste your own passage."
+   }
+  ]
+ },
+ "/knowledge/calculators/age-calculator": {
+  "title": "Age Calculator: Exact Age in Years, Months & Days",
+  "description": "Calculate your exact age in years, months and days from your date of birth, with total months, weeks, days and hours, and days until your next birthday. Free.",
+  "keywords": [
+   "age calculator",
+   "calculate age from date of birth",
+   "exact age calculator",
+   "age calculator in years months days"
+  ],
+  "summary": "An age calculator finds how old someone is on a given date. This age calculator gives exact age in years, months and days, totals in other units, and details about the next birthday.",
+  "aboutHeading": "Age Calculator: Exact Age from Date of Birth",
+  "overview": [
+   "Enter your birth date and optionally a birth time. Choose the date to calculate age on, which defaults to today, and optionally a time.",
+   "The result shows exact age in years, months and days, and totals for years, months, weeks, days, hours and minutes. It also shows the next birthday, days until it, and the day of the week and date.",
+   "A life stage visualizer shows your position across age stages such as toddler, preschooler, teenager, young adult and middle age. The birth date cannot be in the future."
+  ],
+  "howToHeading": "How to Calculate Age",
+  "howTo": [
+   "Enter your birth date and optional birth time.",
+   "Choose the calculation date, or keep today.",
+   "Click Calculate Age.",
+   "Read exact age and totals.",
+   "Check the next birthday and life stage."
+  ],
+  "exampleHeading": "Example: Age on a Specific Date",
+  "example": [
+   "Birth date: March 15, 2000. Calculate age on December 31, 2026.",
+   "From March 15, 2000 to March 15, 2026 is 26 years. From March 15 to December 15 is 9 months, and from December 15 to December 31 is 16 days.",
+   "Exact age = 26 years, 9 months and 16 days.",
+   "The next birthday is March 15, 2027."
+  ],
+  "featuresHeading": "Age Calculator Features",
+  "features": [
+   "Exact age in years, months and days.",
+   "Totals in months, weeks, days, hours and minutes.",
+   "Next birthday and day of week.",
+   "Life stage visualizer and step-by-step resolution."
+  ],
+  "tipsHeading": "Tips for Calculating Age",
+  "tips": [
+   "Use the calculation date to find age on a past or future date.",
+   "Add birth time for more precise totals in hours and minutes.",
+   "Month lengths differ, so days in the result depend on the months involved."
+  ],
+  "faqHeading": "Age Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How do I calculate my exact age?",
+    "answer": "Enter your birth date and the date to calculate on, then click Calculate Age. The result shows years, months and days."
+   },
+   {
+    "question": "Can I calculate age on a future date?",
+    "answer": "Yes. Set the calculation date to the future date you want."
+   },
+   {
+    "question": "Does the calculator show days until my next birthday?",
+    "answer": "Yes. It shows the next birthday, days until it, and the day of the week."
+   },
+   {
+    "question": "Can the birth date be in the future?",
+    "answer": "No. The birth date cannot be in the future."
+   }
+  ]
+ },
+ "/knowledge/calculators/habit-formation-calculator": {
+  "title": "Habit Formation Calculator: How Long to Build a Habit",
+  "description": "Estimate how many days it takes to form a habit based on motivation, complexity, previous attempts and daily time, with a range and success probability. Free.",
+  "keywords": [
+   "habit formation calculator",
+   "how long does it take to form a habit",
+   "habit tracker calculator",
+   "66 days habit"
+  ],
+  "summary": "Research suggests forming a habit takes about 66 days on average. This habit formation calculator adjusts that baseline for motivation, complexity, previous attempts and daily time to estimate how long your habit may take.",
+  "aboutHeading": "Habit Formation Calculator: Estimate Days to Build a Habit",
+  "overview": [
+   "Enter the habit you want to form, daily time commitment in minutes (1 to 120), motivation level, habit complexity and whether you have tried the habit before.",
+   "The estimate starts from a baseline of 66 days, based on research by Lally et al. (2010). It multiplies by factors: motivation low 1.3, medium 1.0, high 0.8; complexity simple 0.8, medium 1.0, complex 1.4; previous attempts first attempt 1.0, tried before 0.9; daily time under 5 minutes 1.2, 5-30 minutes 1.0, over 30 minutes 0.9.",
+   "The result shows estimated days, a range of 85% to 115% of the estimate, a target date, and a success probability starting at 70% and adjusted by motivation, complexity and previous attempts. The journey visual shows initiation, adaptation and automaticity, with personalized tips."
+  ],
+  "howToHeading": "How to Estimate Habit Formation Time",
+  "howTo": [
+   "Enter the habit you want to form.",
+   "Enter daily time commitment in minutes.",
+   "Choose motivation level and habit complexity.",
+   "Choose whether you have tried this habit before.",
+   "Click Calculate Habit Formation Time and review the estimate, range and success probability."
+  ],
+  "exampleHeading": "Example: Estimating Time to Build an Exercise Habit",
+  "example": [
+   "Habit: exercise, 20 minutes per day, high motivation, medium complexity, first attempt.",
+   "Factors: motivation 0.8, complexity 1.0, previous attempts 1.0, daily time 1.0.",
+   "Estimated days = 66 x 0.8 = 52.8, rounded to 53 days. Range = about 45 to 61 days.",
+   "Success probability = 70 + 15 (high motivation) = 85%."
+  ],
+  "featuresHeading": "Habit Formation Calculator Features",
+  "features": [
+   "Baseline of 66 days adjusted by personal factors.",
+   "Estimated days, range and target date.",
+   "Success probability.",
+   "Journey visual, factor breakdown and personalized tips."
+  ],
+  "tipsHeading": "Tips for Building Habits",
+  "tips": [
+   "Start with a very small version of the habit.",
+   "Set up reminders and track progress daily.",
+   "Missing one day occasionally is normal, but try not to miss two days in a row."
+  ],
+  "faqHeading": "Habit Formation Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How long does it take to form a habit?",
+    "answer": "A study by Lally et al. (2010) found an average of about 66 days, with wide variation between people. This calculator adjusts 66 days based on your inputs."
+   },
+   {
+    "question": "Is 21 days enough to form a habit?",
+    "answer": "The 21-day idea is a popular myth. Research suggests habit formation usually takes longer, often around two months or more."
+   },
+   {
+    "question": "How is success probability calculated?",
+    "answer": "It starts at 70%, adds or subtracts for motivation and complexity, and adds 5% if you have tried the habit before."
+   },
+   {
+    "question": "Does daily time affect the estimate?",
+    "answer": "Yes. Less than 5 minutes per day increases the estimate by 20%, while more than 30 minutes per day reduces it by 10%."
+   }
+  ]
+ },
+ "/knowledge/calculators/language-level-calculator": {
+  "title": "Language Level Test: Estimate Your CEFR Level",
+  "description": "Take a short grammar test in English, Spanish, French, German, Arabic or Swiss German and see an estimated CEFR level from beginner to advanced. Free online.",
+  "keywords": [
+   "language level test",
+   "cefr level test",
+   "english level test",
+   "language proficiency test online"
+  ],
+  "summary": "A language level test estimates how well you know a language. This language level calculator uses a short multiple-choice grammar quiz to estimate your level on the CEFR scale, from beginner (A1-A2) to advanced (C1-C2).",
+  "aboutHeading": "Language Level Calculator and CEFR Proficiency Test",
+  "overview": [
+   "The Common European Framework of Reference (CEFR) describes language ability from A1 (beginner) to C2 (proficient). This tool offers a short quiz to estimate your level.",
+   "Choose a language: English (UK), English (US), English (General), Spanish, French, German, Arabic or Swiss German. Answer the multiple-choice questions, which test grammar such as verb tenses, conditionals and agreement.",
+   "Score percentage = correct answers / total questions x 100. 80% or more is Advanced (C1-C2), 60% to 79% is Intermediate (B1-B2), and below 60% is Beginner (A1-A2). The CEFR proficiency ladder shows your level, with recommendations. This is a quick estimate, not an official certification."
+  ],
+  "howToHeading": "How to Test Your Language Level",
+  "howTo": [
+   "Select the language to test.",
+   "Start the assessment.",
+   "Answer each multiple-choice question.",
+   "Finish the quiz to see your score and estimated level.",
+   "Read the recommendations, or take another test."
+  ],
+  "exampleHeading": "Example: Estimating an English Level",
+  "example": [
+   "Suppose a quiz has 10 questions and you answer 7 correctly.",
+   "Score = 7 / 10 x 100 = 70%.",
+   "70% is between 60% and 79%, so the estimated level is Intermediate (B1-B2).",
+   "Recommendations suggest working on complex grammar, idioms and vocabulary."
+  ],
+  "featuresHeading": "Language Level Calculator Features",
+  "features": [
+   "Quizzes in English, Spanish, French, German, Arabic and Swiss German.",
+   "Multiple-choice grammar questions.",
+   "Estimated CEFR level: beginner, intermediate or advanced.",
+   "Proficiency ladder, score summary and recommendations."
+  ],
+  "tipsHeading": "Tips for Language Level Tests",
+  "tips": [
+   "Answer without looking up answers for a realistic estimate.",
+   "A short quiz cannot measure speaking or listening skills.",
+   "For official results, take a certified proficiency exam."
+  ],
+  "faqHeading": "Language Level Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How is my language level estimated?",
+    "answer": "The percentage of correct answers determines the level: 80% or more is Advanced (C1-C2), 60% to 79% is Intermediate (B1-B2), and below 60% is Beginner (A1-A2)."
+   },
+   {
+    "question": "Which languages can I test?",
+    "answer": "English (UK, US or General), Spanish, French, German, Arabic and Swiss German."
+   },
+   {
+    "question": "Is this an official CEFR test?",
+    "answer": "No. It is a quick estimate based on a short grammar quiz, not an official certification."
+   },
+   {
+    "question": "What does CEFR mean?",
+    "answer": "CEFR is the Common European Framework of Reference for Languages, which describes language ability from A1 to C2."
+   }
+  ]
+ },
+ "/knowledge/calculators/fuel-calculator": {
+  "title": "Fuel Cost Calculator: Trip Fuel Cost & Fuel Needed",
+  "description": "Calculate trip fuel cost and fuel needed from distance, fuel efficiency and fuel price, in miles or km, with round trip and cost per person. Free online.",
+  "keywords": [
+   "fuel cost calculator",
+   "trip fuel calculator",
+   "gas cost calculator",
+   "fuel consumption calculator"
+  ],
+  "summary": "A fuel cost calculator estimates how much fuel a trip needs and what it costs. This fuel calculator uses distance, fuel efficiency and fuel price, and can split the cost between passengers.",
+  "aboutHeading": "Fuel Cost Calculator for Trip Fuel and Cost per Person",
+  "overview": [
+   "Planning a road trip is easier when you know the fuel cost. Enter the distance (miles or kilometers), fuel efficiency (MPG or km/L), fuel price, currency, number of passengers (1 to 20), and whether the trip is a round trip.",
+   "The calculator converts units as needed. Fuel needed = total distance / fuel efficiency. Total cost = fuel needed x fuel price. Cost per person = total cost / passengers. For a round trip, the distance is doubled.",
+   "Currencies include USD, EUR, GBP, PKR and INR. The trip fuel visualizer shows the route, distance, fuel and cost, and fuel saving tips are listed."
+  ],
+  "howToHeading": "How to Calculate Trip Fuel Cost",
+  "howTo": [
+   "Enter the distance and choose miles or kilometers.",
+   "Enter fuel efficiency and choose MPG or km/L.",
+   "Enter the fuel price and choose the currency and fuel unit.",
+   "Set passengers and round trip if applicable.",
+   "Click Calculate Fuel Cost."
+  ],
+  "exampleHeading": "Example: Fuel Cost for a 300-Mile Trip",
+  "example": [
+   "Distance: 300 miles. Efficiency: 30 MPG. Fuel price: $3.50 per gallon. Passengers: 3.",
+   "Fuel needed = 300 / 30 = 10 gallons.",
+   "Total cost = 10 x $3.50 = $35.00.",
+   "Cost per person = $35.00 / 3 = about $11.67. For a round trip, fuel and cost double to 20 gallons and $70.00."
+  ],
+  "featuresHeading": "Fuel Cost Calculator Features",
+  "features": [
+   "Miles or kilometers, MPG or km/L.",
+   "Round trip option.",
+   "Cost per person for up to 20 passengers.",
+   "Multiple currencies and trip visualizer."
+  ],
+  "tipsHeading": "Tips to Save Fuel",
+  "tips": [
+   "Maintain steady speeds and avoid aggressive acceleration.",
+   "Keep tires properly inflated and the vehicle maintained.",
+   "Remove unnecessary weight from the vehicle."
+  ],
+  "faqHeading": "Fuel Cost Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How do I calculate fuel cost for a trip?",
+    "answer": "Divide distance by fuel efficiency to get fuel needed, then multiply by the fuel price."
+   },
+   {
+    "question": "Can I calculate a round trip?",
+    "answer": "Yes. Enable Round Trip to double the distance."
+   },
+   {
+    "question": "Can I split fuel cost between passengers?",
+    "answer": "Yes. Enter the number of passengers to see the cost per person."
+   },
+   {
+    "question": "Does it support kilometers and liters?",
+    "answer": "Yes. You can use miles or kilometers, MPG or km/L, and gallons or liters."
+   }
+  ]
+ },
+ "/knowledge/calculators/average-time-calculator": {
+  "title": "Average Time Calculator: Mean, Median & Mode of Times",
+  "description": "Calculate the mean, median and mode of multiple time entries in hours, minutes, seconds and milliseconds, with outlier detection and standard deviation. Free.",
+  "keywords": [
+   "average time calculator",
+   "average time of multiple times",
+   "mean time calculator",
+   "calculate average lap time"
+  ],
+  "summary": "An average time calculator finds the typical time from several time entries. This tool calculates the mean, median and mode of times, detects outliers, and shows standard deviation and range.",
+  "aboutHeading": "Average Time Calculator for Mean, Median and Mode",
+  "overview": [
+   "Averaging times is useful for lap times, race results, task durations and experiments. Add time entries in hours, minutes, seconds and optionally milliseconds.",
+   "Choose the calculation method: Mean (Average), Median, Mode or All Methods. Optionally exclude outliers using a Z-score threshold; entries whose Z-score is above the threshold are excluded.",
+   "Results include the chosen statistic, total and valid entries, outliers, minimum and maximum time, time range and standard deviation. A scatter view shows entries with central tendency markers. The mean is most affected by outliers, while the median is more robust."
+  ],
+  "howToHeading": "How to Calculate Average Time",
+  "howTo": [
+   "Add time entries using hours, minutes, seconds and milliseconds.",
+   "Choose Mean, Median, Mode or All Methods.",
+   "Optionally enable outlier exclusion and set the Z-score threshold.",
+   "Click Calculate Average.",
+   "Review the result, statistics and distribution."
+  ],
+  "exampleHeading": "Example: Average of Four Lap Times",
+  "example": [
+   "Lap times: 1:02, 1:05, 1:03 and 1:10, which are 62, 65, 63 and 70 seconds.",
+   "Mean = (62 + 65 + 63 + 70) / 4 = 260 / 4 = 65 seconds, or 1:05.",
+   "Sorted times: 62, 63, 65, 70. Median = (63 + 65) / 2 = 64 seconds, or 1:04.",
+   "The median is slightly lower because the 1:10 lap pulls the mean up."
+  ],
+  "featuresHeading": "Average Time Calculator Features",
+  "features": [
+   "Mean, median, mode or all methods.",
+   "Milliseconds support.",
+   "Outlier detection with Z-score threshold.",
+   "Standard deviation, range and distribution view."
+  ],
+  "tipsHeading": "Tips for Averaging Times",
+  "tips": [
+   "Use median when a few times are unusually high or low.",
+   "Include more entries for more reliable results.",
+   "Use standard deviation to see how consistent times are."
+  ],
+  "faqHeading": "Average Time Calculator FAQs",
+  "faqs": [
+   {
+    "question": "How do I calculate the average of multiple times?",
+    "answer": "Add the times together and divide by the number of entries. For example, 62, 65, 63 and 70 seconds average 65 seconds."
+   },
+   {
+    "question": "What is the difference between mean and median time?",
+    "answer": "The mean is the sum divided by the count, while the median is the middle value when times are sorted. The median is less affected by outliers."
+   },
+   {
+    "question": "Can I exclude outliers?",
+    "answer": "Yes. Enable Exclude Outliers and set a Z-score threshold."
+   },
+   {
+    "question": "Does it support milliseconds?",
+    "answer": "Yes. Enable Show Milliseconds to enter milliseconds."
+   }
+  ]
+ },
+ "/knowledge/calculators/career-assessment-calculator": {
+  "title": "Career Assessment Test: Holland Code (RIASEC)",
+  "description": "Take a Holland Code (RIASEC) career assessment, rate activities you like or dislike, and see your top interest profile and matched careers. Free online.",
+  "keywords": [
+   "career assessment test",
+   "holland code test",
+   "riasec test",
+   "career interest test"
+  ],
+  "summary": "A career assessment helps identify interests that match certain careers. This career assessment uses the Holland Code (RIASEC) model to score six interest areas and suggest careers that match your top interests.",
+  "aboutHeading": "Career Assessment Test Based on the Holland Code (RIASEC)",
+  "overview": [
+   "The Holland Code model groups career interests into six types: Realistic (Doers), Investigative (Thinkers), Artistic (Creators), Social (Helpers), Enterprising (Persuaders) and Conventional (Organizers).",
+   "Start the assessment and rate each activity statement from Strongly Dislike to Strongly Like. You can skip a statement as neutral, and numeric hotkeys are enabled. Each answer adds to the score of its interest area.",
+   "The result shows your Holland Code, made of the top three interest letters (for example IAS), a RIASEC interest radar graph, interest dimension scores, and top matched career recommendations. This is a self-assessment for exploration, not a professional career evaluation."
+  ],
+  "howToHeading": "How to Take the Career Assessment",
+  "howTo": [
+   "Click Start Sourcing Assessment.",
+   "Read each activity statement.",
+   "Rate how much you like it, from Strongly Dislike to Strongly Like.",
+   "Continue until all statements are answered.",
+   "Review your Holland Code, interest scores and matched careers."
+  ],
+  "exampleHeading": "Example: Interpreting a Holland Code",
+  "example": [
+   "Suppose your highest scores are Investigative, Artistic and Social.",
+   "Your Holland Code is IAS.",
+   "This suggests interests in research and problem solving, creative work, and helping people.",
+   "The matched careers list shows roles that fit these interests, which you can explore further."
+  ],
+  "featuresHeading": "Career Assessment Features",
+  "features": [
+   "RIASEC Holland Code model.",
+   "Rating scale from Strongly Dislike to Strongly Like.",
+   "Interest radar graph and dimension scores.",
+   "Top matched career recommendations."
+  ],
+  "tipsHeading": "Tips for Career Assessments",
+  "tips": [
+   "Answer honestly based on what you enjoy, not what you think you should like.",
+   "Use results as a starting point for career research.",
+   "Consider skills, values and opportunities alongside interests."
+  ],
+  "faqHeading": "Career Assessment FAQs",
+  "faqs": [
+   {
+    "question": "What is a Holland Code?",
+    "answer": "A Holland Code is a combination of letters representing your top career interest types in the RIASEC model, such as IAS."
+   },
+   {
+    "question": "What does RIASEC stand for?",
+    "answer": "RIASEC stands for Realistic, Investigative, Artistic, Social, Enterprising and Conventional."
+   },
+   {
+    "question": "How is the Holland Code determined?",
+    "answer": "Your ratings are added up for each interest area, and the three highest-scoring areas form your code."
+   },
+   {
+    "question": "Is this career assessment professional advice?",
+    "answer": "No. It is a self-assessment for exploring interests and should not replace advice from a career counselor."
+   }
+  ]
+ },
+ "/knowledge/calculators/trauma-assessment-calculator": {
+  "title": "Trauma Assessment Screener: Symptom Self-Check",
+  "description": "Take a private trauma symptom self-check across five categories, see a total score out of 80 and a severity level. For reflection, not a diagnosis.",
+  "keywords": [
+   "trauma assessment",
+   "trauma screening test",
+   "ptsd symptom checker",
+   "trauma self assessment"
+  ],
+  "summary": "A trauma assessment screener helps you reflect on trauma-related symptoms. This self-check scores symptoms across five categories and shows a severity level, but it is not a diagnosis.",
+  "aboutHeading": "Trauma Assessment Screener for Self-Reflection",
+  "overview": [
+   "This screener asks about experiences in five categories: anxiety (constant alertness, being easily startled, sleeping difficulties), intrusive symptoms (unwanted memories, flashbacks, nightmares), avoidance, negative mood (negative beliefs, self-blame) and functional impact (work, relationships, focus).",
+   "Rate each item as Not at all, A little bit, Moderately, Quite a bit or Extremely. The total score is out of 80. Severity is based on the percentage of the maximum: below 25% Minimal, 25% to 49% Mild, 50% to 74% Moderate, and 75% or more Significant.",
+   "Results include category scores and an optional AI coping and grounding narrative. The page includes a clinical safety disclaimer. If you are in crisis or feel unsafe, contact local emergency services or a crisis line."
+  ],
+  "howToHeading": "How to Take the Trauma Screener",
+  "howTo": [
+   "Read the clinical safety disclaimer.",
+   "Click Start Screener Assessment.",
+   "Answer each item based on how much it applies to you.",
+   "Finish the screener to see your total score and severity level.",
+   "Review category scores and consider speaking with a professional if symptoms affect you."
+  ],
+  "exampleHeading": "Example: Understanding a Screener Score",
+  "example": [
+   "Suppose your total score is 32 out of 80.",
+   "Percentage = 32 / 80 x 100 = 40%.",
+   "40% falls between 25% and 49%, so the severity level is Mild.",
+   "This suggests some difficulties that could benefit from support. A screener cannot diagnose trauma or PTSD."
+  ],
+  "featuresHeading": "Trauma Assessment Features",
+  "features": [
+   "Five symptom categories.",
+   "Total score out of 80 and severity level.",
+   "Category score breakdown.",
+   "Optional AI coping and grounding support."
+  ],
+  "tipsHeading": "Important Notes About This Screener",
+  "tips": [
+   "This tool is for self-reflection and is not a diagnosis.",
+   "Consider speaking with a mental health professional if symptoms affect daily life.",
+   "If you are in immediate danger, contact emergency services."
+  ],
+  "faqHeading": "Trauma Assessment FAQs",
+  "faqs": [
+   {
+    "question": "Can this trauma assessment diagnose PTSD?",
+    "answer": "No. It is a self-check for reflection. Only a qualified professional can diagnose trauma-related conditions."
+   },
+   {
+    "question": "How is the severity level determined?",
+    "answer": "The total score is divided by 80. Below 25% is Minimal, 25% to 49% Mild, 50% to 74% Moderate, and 75% or more Significant."
+   },
+   {
+    "question": "What categories does the screener cover?",
+    "answer": "Anxiety, intrusive symptoms, avoidance, negative mood and functional impact."
+   },
+   {
+    "question": "What should I do if I am struggling?",
+    "answer": "Reach out to a mental health professional or someone you trust. If you are in crisis, contact local emergency services or a crisis line."
+   }
+  ]
+ },
+ "/knowledge/calculators/anxiety-assessment-calculator": {
+  "title": "Anxiety Assessment Test: Symptom Self-Check",
+  "description": "Take a private anxiety self-check across psychological, physical, behavioral, social and cognitive symptoms, with a score out of 63 and severity level.",
+  "keywords": [
+   "anxiety assessment",
+   "anxiety test online",
+   "anxiety symptom checker",
+   "anxiety self assessment"
+  ],
+  "summary": "An anxiety assessment helps you reflect on anxiety symptoms. This self-check scores symptoms across five categories and shows a severity level, but it is not a diagnosis.",
+  "aboutHeading": "Anxiety Assessment Test for Self-Reflection",
+  "overview": [
+   "This screener asks about five areas: psychological symptoms (nervousness, panic, difficulty relaxing, persistent worries), physical symptoms (racing heart, shortness of breath, tension, sweating), behavioral changes (restlessness, avoidance), social impact (interference with work, study and relationships) and cognitive symptoms (difficulty concentrating, overthinking).",
+   "Rate each item as Not at all, Several days, More than half the days or Nearly every day. The total score is out of 63. Severity is based on the percentage of the maximum: below 25% Minimal, 25% to 49% Mild, 50% to 74% Moderate, and 75% or more Severe.",
+   "Results include category scores and optional AI coping and grounding support. The page includes a clinical safety disclaimer. If anxiety is affecting your life, consider talking to a healthcare professional."
+  ],
+  "howToHeading": "How to Take the Anxiety Assessment",
+  "howTo": [
+   "Read the clinical safety disclaimer at the top of the anxiety screener.",
+   "Click Start Screener Assessment to begin the anxiety questions.",
+   "Answer each item based on how often it applies to you.",
+   "Finish the anxiety screener to see your total score out of 63 and severity level.",
+   "Review category scores and consider professional support if needed."
+  ],
+  "exampleHeading": "Example: Understanding an Anxiety Score",
+  "example": [
+   "Suppose your total score is 35 out of 63.",
+   "Percentage = 35 / 63 x 100 = about 55.6%.",
+   "55.6% falls between 50% and 74%, so the severity level is Moderate Anxiety.",
+   "This suggests anxiety may be affecting you, and speaking with a professional could help. A screener cannot diagnose an anxiety disorder."
+  ],
+  "featuresHeading": "Anxiety Assessment Features",
+  "features": [
+   "Five anxiety symptom categories.",
+   "Total score out of 63 and severity level.",
+   "Anxiety category score breakdown.",
+   "Optional AI coping and grounding support for anxiety."
+  ],
+  "tipsHeading": "Important Notes About This Assessment",
+  "tips": [
+   "This anxiety self-check is for reflection and is not a diagnosis.",
+   "Consider speaking with a healthcare professional if anxiety affects daily life.",
+   "If you are in crisis, contact local emergency services or a crisis line."
+  ],
+  "faqHeading": "Anxiety Assessment FAQs",
+  "faqs": [
+   {
+    "question": "Can this anxiety test diagnose an anxiety disorder?",
+    "answer": "No. It is a self-check for reflection. Only a qualified professional can diagnose anxiety disorders."
+   },
+   {
+    "question": "How is anxiety severity determined?",
+    "answer": "The total score is divided by 63. Below 25% is Minimal, 25% to 49% Mild, 50% to 74% Moderate, and 75% or more Severe."
+   },
+   {
+    "question": "What categories does the assessment cover?",
+    "answer": "Psychological, physical, behavioral, social impact and cognitive symptoms."
+   },
+   {
+    "question": "What should I do if my score is high?",
+    "answer": "Consider talking to a healthcare professional or someone you trust. If you are in crisis, contact local emergency services or a crisis line."
+   }
+  ]
+ },
+ "/knowledge/calculators/mbti-calculator": {
+  "title": "MBTI Test: Myers-Briggs Personality Type Assessment",
+  "description": "Take a Myers-Briggs style personality test across E/I, S/N, T/F and J/P, and see your four-letter type, strengths, cognitive functions and careers. Free.",
+  "keywords": [
+   "mbti test",
+   "myers briggs personality test",
+   "personality type test",
+   "mbti calculator"
+  ],
+  "summary": "The MBTI describes personality using four preferences that combine into 16 types. This MBTI calculator asks you to rate statements and shows your four-letter type with strengths, cognitive functions, compatibility and careers.",
+  "aboutHeading": "MBTI Personality Test: Find Your Myers-Briggs Type",
+  "overview": [
+   "The Myers-Briggs framework uses four dimensions: Extraversion (E) vs Introversion (I), Sensing (S) vs Intuition (N), Thinking (T) vs Feeling (F), and Judging (J) vs Perceiving (P).",
+   "Start the assessment and rate each statement. You can skip a statement as neutral, and shortcut hotkeys are available. Answers add to the score for each side of a dimension, and the higher side determines each letter of your type.",
+   "Results include a profile overview, dimension preferences breakdown, key strengths, growth opportunities, cognitive functions stack (dominant, auxiliary, tertiary and inferior), relationship compatibility and recommended careers, plus an optional AI analysis. This is for self-reflection and entertainment, not a clinical assessment."
+  ],
+  "howToHeading": "How to Take the MBTI Test",
+  "howTo": [
+   "Read the assessment disclaimer.",
+   "Click Start Personality Assessment.",
+   "Rate each statement honestly.",
+   "Continue until every personality statement is answered.",
+   "Review your personality type and profile details."
+  ],
+  "exampleHeading": "Example: Understanding an MBTI Type",
+  "example": [
+   "Suppose your scores favor Introversion, Intuition, Feeling and Judging.",
+   "Your type is INFJ.",
+   "The cognitive functions stack for INFJ lists dominant Introverted Intuition, auxiliary Extraverted Feeling, tertiary Introverted Thinking and inferior Extraverted Sensing.",
+   "The profile also shows strengths, growth opportunities and careers that may suit this type."
+  ],
+  "featuresHeading": "MBTI Calculator Features",
+  "features": [
+   "Four personality dimensions.",
+   "Dimension preference breakdown.",
+   "Cognitive functions stack.",
+   "Compatibility, careers, strengths and growth opportunities."
+  ],
+  "tipsHeading": "Tips for Personality Tests",
+  "tips": [
+   "Answer based on how you usually are, not how you want to be.",
+   "Personality can vary by situation, so results may change over time.",
+   "Use results for reflection, not as a fixed label."
+  ],
+  "faqHeading": "MBTI Calculator FAQs",
+  "faqs": [
+   {
+    "question": "What are the 16 MBTI personality types?",
+    "answer": "They are combinations of E or I, S or N, T or F, and J or P, such as INFJ, ENFP and ISTJ."
+   },
+   {
+    "question": "How is my MBTI type determined?",
+    "answer": "Your ratings add to each side of the four dimensions, and the higher-scoring side determines each letter."
+   },
+   {
+    "question": "Is the MBTI scientifically validated?",
+    "answer": "The MBTI is widely used but has been criticized for reliability. Treat results as a reflection tool rather than a definitive measure."
+   },
+   {
+    "question": "What are cognitive functions?",
+    "answer": "Cognitive functions describe how a type gathers information and makes decisions, arranged as dominant, auxiliary, tertiary and inferior functions."
+   }
+  ]
+ },
+ "/knowledge/calculators/carbon-footprint-calculator": {
+  "title": "Carbon Footprint Calculator: Annual CO2e Estimate",
+  "description": "Estimate your annual carbon footprint in metric tons CO2e from car travel, flights, home energy, diet and waste, compared with the US average. Free online.",
+  "keywords": [
+   "carbon footprint calculator",
+   "co2 footprint calculator",
+   "calculate carbon emissions",
+   "personal carbon footprint"
+  ],
+  "summary": "A carbon footprint measures the greenhouse gas emissions caused by a person's activities. This carbon footprint calculator estimates annual emissions in metric tons CO2e from transport, home energy, food and waste.",
+  "aboutHeading": "Carbon Footprint Calculator for Transport, Energy, Food and Waste",
+  "overview": [
+   "Enter weekly car miles and car MPG, weekly public transit miles, short and long flights per year, monthly electricity (kWh), monthly natural gas (therms), renewable energy percentage and household size. Also enter diet type (meat-heavy, average, vegetarian or vegan), local food percentage, weekly food waste, weekly waste, recycling rate and composting.",
+   "Transport: car emissions = (weekly miles x 52 / MPG) x 0.404; transit = weekly miles x 52 x 0.14 / 1000; flights = (short flights x 223 + long flights x 986) / 1000. Home energy: electricity = monthly kWh x 12 x 0.42 x (1 - renewable %), gas = monthly therms x 12 x 5.3, divided by 1000 and by household size.",
+   "Food: diet base is 2500 kg for meat-heavy, 1800 kg average, 1300 kg vegetarian and 1000 kg vegan, reduced by up to 20% for local food, plus food waste x 52 x 2.5 / 1000. Waste: weekly waste x 52 x 0.57, reduced by recycling (up to 70%) and composting (30%). The total is compared with the US average of 16 tons."
+  ],
+  "howToHeading": "How to Calculate Your Carbon Footprint",
+  "howTo": [
+   "Enter transport details: car miles, MPG, transit and flights.",
+   "Enter home energy use, renewable percentage and household size.",
+   "Choose diet type and enter local food and food waste.",
+   "Enter waste, recycling rate and composting.",
+   "Click Calculate Carbon Footprint and compare with the US average."
+  ],
+  "exampleHeading": "Example: Estimating a Carbon Footprint",
+  "example": [
+   "Car: 150 miles per week at 25 MPG. Car emissions = (150 x 52 / 25) x 0.404 = 312 x 0.404 = about 126 kg, or 0.126 tons.",
+   "Flights: 2 short flights = 446 kg, or 0.446 tons.",
+   "Electricity: 500 kWh per month, no renewables, household of 2. Emissions = 500 x 12 x 0.42 / 1000 / 2 = 1.26 tons.",
+   "Diet: average = 1.8 tons. Adding these gives about 3.63 tons before transit, gas, food waste and waste, which is much lower than the 16-ton US average."
+  ],
+  "featuresHeading": "Carbon Footprint Calculator Features",
+  "features": [
+   "Transport, home energy, food and waste categories.",
+   "Diet types and local food adjustment.",
+   "Recycling and composting reductions.",
+   "Comparison with the US average of 16 tons and reduction tips."
+  ],
+  "tipsHeading": "Tips to Reduce Your Carbon Footprint",
+  "tips": [
+   "Carpool, use public transit, or combine trips.",
+   "Switch to LED bulbs and energy-efficient appliances.",
+   "Try meatless days and buy local, seasonal foods."
+  ],
+  "faqHeading": "Carbon Footprint Calculator FAQs",
+  "faqs": [
+   {
+    "question": "What is a carbon footprint?",
+    "answer": "A carbon footprint is the total greenhouse gas emissions caused by activities, usually measured in tons of CO2 equivalent (CO2e)."
+   },
+   {
+    "question": "What is the average carbon footprint in the US?",
+    "answer": "This calculator compares your result with a US average of 16 tons per year."
+   },
+   {
+    "question": "How does diet affect carbon footprint?",
+    "answer": "Meat-heavy diets have higher estimated emissions (2500 kg) than average (1800 kg), vegetarian (1300 kg) or vegan (1000 kg) diets."
+   },
+   {
+    "question": "Is this carbon footprint exact?",
+    "answer": "No. It is an estimate based on simplified emission factors and your inputs."
+   }
+  ]
+ },
+ "/knowledge/calculators/zodiac-moon-phase": {
+  "title": "Zodiac Sign & Moon Phase Calculator by Birth Date",
+  "description": "Find your zodiac sign, element, quality, ruling planet, personality traits and best matches from your birth date, plus the moon phase on that date. Free online.",
+  "keywords": [
+   "zodiac sign calculator",
+   "moon phase calculator",
+   "what is my zodiac sign",
+   "moon phase on my birthday"
+  ],
+  "summary": "A zodiac sign calculator finds your star sign from your birth date. This tool shows your zodiac sign, element, quality, ruling planet, traits and best matches, and the moon phase on your birth date.",
+  "aboutHeading": "Zodiac Sign Calculator and Moon Phase on Your Birthday",
+  "overview": [
+   "Western astrology divides the year into 12 zodiac signs based on the Sun's position. This tool determines your sign from the month and day of birth using traditional tropical astrology date boundaries.",
+   "Select your birth date and click discover. The birth chart shows your sign, element (fire, earth, air or water), quality (cardinal, fixed or mutable), ruling planet, personality traits and best matches.",
+   "It also shows the moon phase on your birth date, such as New Moon, Waxing Crescent, First Quarter, Waxing Gibbous, Full Moon, Waning Gibbous, Last Quarter or Waning Crescent. Astrology is for entertainment and reflection, not scientific prediction."
+  ],
+  "howToHeading": "How to Find Your Zodiac Sign and Moon Phase",
+  "howTo": [
+   "Select your birth date.",
+   "Click discover.",
+   "Read your zodiac sign, element, quality and ruling planet.",
+   "Review personality traits and best matches.",
+   "Check the moon phase on your birth date."
+  ],
+  "exampleHeading": "Example: Finding the Sign for April 10",
+  "example": [
+   "A birth date of April 10 falls between March 21 and April 19, which is Aries.",
+   "Aries is a fire sign with cardinal quality, ruled by Mars.",
+   "The tool also calculates the moon phase for April 10 in the birth year, such as Waxing Gibbous.",
+   "People born near the boundary dates may want to check the exact date range for their sign."
+  ],
+  "featuresHeading": "Zodiac and Moon Phase Features",
+  "features": [
+   "Zodiac sign from birth date.",
+   "Element, quality and ruling planet.",
+   "Personality traits and best matches.",
+   "Moon phase on the birth date."
+  ],
+  "tipsHeading": "Tips for Zodiac Signs",
+  "tips": [
+   "Sign boundaries can vary slightly by year.",
+   "Moon phase depends on the year as well as the date.",
+   "Treat astrology results as entertainment."
+  ],
+  "faqHeading": "Zodiac Sign FAQs",
+  "faqs": [
+   {
+    "question": "How is my zodiac sign determined?",
+    "answer": "The zodiac sign is determined by the month and day of birth based on traditional tropical astrology date boundaries."
+   },
+   {
+    "question": "What zodiac sign is April 10?",
+    "answer": "April 10 is Aries, which runs from about March 21 to April 19."
+   },
+   {
+    "question": "Can I find the moon phase on my birthday?",
+    "answer": "Yes. The tool shows the moon phase on your birth date."
+   },
+   {
+    "question": "What are the zodiac elements?",
+    "answer": "The four elements are fire, earth, air and water, each shared by three signs."
+   }
+  ]
+ }
+}

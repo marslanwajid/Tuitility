@@ -1,6 +1,7 @@
 import { allTools } from './allTools';
 import { SITE_NAME, SITE_URL } from './siteConfig';
 import { toolCategories } from './toolCategories';
+import { getToolGuide, getRelatedToolPaths } from './guides';
 
 const CATEGORY_PLAYBOOK = {
   Math: {
@@ -861,9 +862,14 @@ export const getToolContent = (tool: any) => {
 
   const categoryKey = (tool.category in CATEGORY_PLAYBOOK ? tool.category : 'Utility') as keyof typeof CATEGORY_PLAYBOOK;
   const priority = getPriorityProfile(tool);
-  const relatedTools = allTools
-    .filter((candidate) => candidate.category === tool.category && candidate.url !== tool.url)
-    .slice(0, 6);
+  const topicalRelated = getRelatedToolPaths(tool.url)
+    .map((relatedPath) => allTools.find((candidate) => candidate.url === relatedPath))
+    .filter((candidate) => candidate && candidate.url !== tool.url);
+  const relatedTools = topicalRelated.length > 0
+    ? topicalRelated
+    : allTools
+        .filter((candidate) => candidate.category === tool.category && candidate.url !== tool.url)
+        .slice(0, 6);
   const kind = detectToolKind(tool);
   const functionality = FUNCTIONALITY_PLAYBOOK[kind] || FUNCTIONALITY_PLAYBOOK.calculator;
 
@@ -2617,13 +2623,16 @@ export const getToolContent = (tool: any) => {
     ];
   }
 
+  const guide = getToolGuide(tool.url);
+
   return {
     ...tool,
     kind,
-    seoTitle: buildToolTitle(tool),
-    seoDescription: buildToolDescription(tool),
-    seoKeywords: buildToolKeywords(tool),
-    overview,
+    guide,
+    seoTitle: guide ? guide.title : buildToolTitle(tool),
+    seoDescription: guide ? guide.description : buildToolDescription(tool),
+    seoKeywords: guide ? Array.from(new Set([...guide.keywords, tool.name])) : buildToolKeywords(tool),
+    overview: guide ? guide.overview : overview,
     functionalitySummary: buildFunctionalitySummary(tool),
     capabilities: buildCapabilities(tool),
     howToSteps: buildHowToSteps(tool),
@@ -2635,7 +2644,7 @@ export const getToolContent = (tool: any) => {
     tips: buildTips(tool),
     mistakes: buildMistakes(tool),
     searchIntent: buildSearchIntent(tool),
-    faqs,
+    faqs: guide ? guide.faqs : faqs,
     relatedTools,
     priority,
     schema: {

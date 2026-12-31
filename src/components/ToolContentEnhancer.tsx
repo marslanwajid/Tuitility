@@ -19,7 +19,27 @@ interface Faq {
   answer: string;
 }
 
+interface ToolGuide {
+  title: string;
+  description: string;
+  keywords: string[];
+  summary: string;
+  aboutHeading: string;
+  overview: string[];
+  howToHeading: string;
+  howTo: string[];
+  exampleHeading: string;
+  example: string[];
+  featuresHeading: string;
+  features: string[];
+  tipsHeading: string;
+  tips: string[];
+  faqHeading: string;
+  faqs: Faq[];
+}
+
 interface ToolContent {
+  guide?: ToolGuide | null;
   name: string;
   desc: string;
   url: string;
@@ -1193,7 +1213,20 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
     return parts.length > 0 ? parts : text;
   };
 
-  const sections = [
+  const guide = toolContent.guide || null;
+
+  const sections = guide ? [
+    { id: 'about', label: 'About the Tool' },
+    ...(formulas.length > 0 ? [{ id: 'formulas', label: 'Formulas & Theory' }] : []),
+    { id: 'how-to', label: 'How to Use' },
+    { id: 'example', label: 'Worked Example' },
+    { id: 'features', label: 'Features' },
+    { id: 'tips', label: 'Tips' },
+    { id: 'faqs', label: 'FAQs' },
+    { id: 'categories', label: 'Explore Categories' },
+    { id: 'feedback', label: 'Feedback' },
+    ...(toolContent.relatedTools.length > 0 ? [{ id: 'related', label: 'Related Tools' }] : []),
+  ] : [
     { id: 'about', label: 'About the Tool' },
     ...(formulas.length > 0 ? [{ id: 'formulas', label: 'Formulas & Theory' }] : []),
     { id: 'functionality', label: 'What It Does' },
@@ -1481,11 +1514,8 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
           <section id="about" className="bg-slate-50/50 border border-slate-100 rounded-3xl p-8 md:p-10 shadow-sm space-y-5 scroll-mt-24 animate-fade-in-up">
             <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-200/60">
               <h2 className="text-2xl font-extrabold text-slate-900 tracking-tight">
-                About the {toolContent.name}
+                {guide ? guide.aboutHeading : <>About the {toolContent.name}</>}
               </h2>
-              <span className="text-[10px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full bg-white text-slate-800 border border-slate-200 shadow-sm">
-                {toolContent.priority.outlook}
-              </span>
             </div>
             <div className="space-y-4 text-sm text-slate-550 font-medium leading-relaxed">
               {toolContent.overview.map((paragraph, index) => (
@@ -1519,6 +1549,78 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
             </section>
           )}
 
+          {guide ? (
+            <>
+              {/* How to Use (tool-specific) */}
+              <section id="how-to" className="bg-white border border-slate-100 rounded-3xl p-8 md:p-10 shadow-sm space-y-5 scroll-mt-24 animate-fade-in-up">
+                <div className="pb-4 border-b border-slate-200/60">
+                  <h2 className="text-2xl font-extrabold text-slate-900 tracking-tight flex items-center">
+                    <i className="fas fa-list-ol text-slate-900 mr-2.5 text-lg"></i>
+                    {guide.howToHeading}
+                  </h2>
+                </div>
+                <ol className="space-y-3.5">
+                  {guide.howTo.map((step, index) => (
+                    <li key={index} className="flex items-start text-sm font-medium text-slate-550 leading-relaxed">
+                      <span className="flex items-center justify-center w-6 h-6 bg-slate-550/10 text-slate-800 border border-slate-200 rounded-full mr-3 shrink-0 text-[11px] font-bold">
+                        {index + 1}
+                      </span>
+                      <span>{renderParagraphWithLinks(step)}</span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+
+              {/* Worked Example */}
+              <section id="example" className="bg-slate-50/50 border border-slate-100 rounded-3xl p-8 md:p-10 shadow-sm space-y-5 scroll-mt-24 animate-fade-in-up">
+                <div className="pb-4 border-b border-slate-200/60">
+                  <h2 className="text-2xl font-extrabold text-slate-900 tracking-tight flex items-center">
+                    <i className="fas fa-calculator text-slate-900 mr-2.5 text-lg"></i>
+                    {guide.exampleHeading}
+                  </h2>
+                </div>
+                <div className="space-y-3 text-sm text-slate-550 font-medium leading-relaxed">
+                  {guide.example.map((paragraph, index) => (
+                    <p key={index}>{renderParagraphWithLinks(paragraph)}</p>
+                  ))}
+                </div>
+              </section>
+
+              {/* Features and Tips */}
+              <div id="features" className="grid grid-cols-1 md:grid-cols-2 gap-8 scroll-mt-24">
+                <section className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4">
+                  <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
+                    <i className="fas fa-star text-slate-900 mr-2.5 text-base"></i>
+                    {guide.featuresHeading}
+                  </h3>
+                  <ul className="space-y-3">
+                    {guide.features.map((item, index) => (
+                      <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
+                        <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
+                        <span>{renderParagraphWithLinks(item)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+
+                <section id="tips" className="bg-white border border-slate-100 rounded-3xl p-7 md:p-8 shadow-sm space-y-4 scroll-mt-24">
+                  <h3 className="text-lg font-bold text-slate-900 tracking-tight flex items-center">
+                    <i className="fas fa-lightbulb text-slate-900 mr-2.5 text-base"></i>
+                    {guide.tipsHeading}
+                  </h3>
+                  <ul className="space-y-3">
+                    {guide.tips.map((tip, index) => (
+                      <li key={index} className="flex items-start text-xs font-medium text-slate-555 leading-relaxed">
+                        <span className="w-1.5 h-1.5 bg-slate-950 rounded-full mr-2.5 mt-2 shrink-0"></span>
+                        <span>{renderParagraphWithLinks(tip)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              </div>
+            </>
+          ) : (
+            <>
           {/* 3. Functionality Grid */}
           <div id="functionality" className="grid grid-cols-1 md:grid-cols-2 gap-8 scroll-mt-24">
             {/* What This Tool Does */}
@@ -1674,11 +1776,14 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
             </section>
           </div>
 
+            </>
+          )}
+
           {/* 7. FAQs */}
           <section id="faqs" className="bg-slate-50/50 border border-slate-100 rounded-3xl p-8 md:p-10 shadow-sm space-y-6 scroll-mt-24">
             <h3 className="text-xl font-extrabold text-slate-900 tracking-tight flex items-center">
               <i className="fas fa-question-circle text-slate-900 mr-2.5 text-lg"></i>
-              Frequently Asked Questions
+              {guide ? guide.faqHeading : 'Frequently Asked Questions'}
             </h3>
             <div className="space-y-4">
               {toolContent.faqs.map((faq, index) => (
@@ -1741,7 +1846,7 @@ export default function ToolContentEnhancer({ toolContent }: ToolContentEnhancer
             <section id="related" className="space-y-6 scroll-mt-24">
               <div className="pb-3 border-b border-slate-150">
                 <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight font-display">
-                  Related {toolContent.category} Tools
+                  {guide ? 'Related Tools' : <>Related {toolContent.category} Tools</>}
                 </h3>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
